@@ -16,6 +16,8 @@
     "sync": "node scripts/sync-vault.mjs",
     "build": "node ./quartz/bootstrap-cli.mjs build",
     "preview": "npm run sync && npm run build && node scripts/serve.mjs",
+    "preview:local": "npm run sync && npm run build && node scripts/serve.mjs --no-deploy",
+    "auto-deploy": "node scripts/serve.mjs --no-serve",
     "deploy": "node scripts/publish.mjs",
     "docs": "npx quartz build --serve -d docs",
     "check": "tsc --noEmit && npx prettier . --check",
