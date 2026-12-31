@@ -7,7 +7,7 @@ This workspace contains the **Quartz v5** static site that publishes selected Ob
 - **Live site**: https://usmle-notes.pages.dev/
 - **GitHub repository**: `https://sirajhaseeb720-hue@github.com/sirajhaseeb720-hue/usmle-notes.git` (branch `main`, per-repo macOS Keychain credential via `credential.useHttpPath = true`)
 - **Source Obsidian vault**: `/Users/sirajhaseeb/Documents/USMLE/Notes` *(do not edit study notes here unless the user asks — study/note-making happens in the separate `USMLE` project)*
-- **Quartz site project (this repo)**: `/Users/sirajhaseeb/.gemini/antigravity/scratch/usmle-notes-site`
+- **Quartz site project (this repo)**: `/Users/sirajhaseeb/Documents/usmle-notes`
 - **Node binary on this Mac**: `/usr/local/bin/node` (ensure `/usr/local/bin` is on `PATH` in non-interactive shells)
 
 ## Publishing Architecture

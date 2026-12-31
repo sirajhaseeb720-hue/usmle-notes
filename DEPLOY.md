@@ -5,7 +5,7 @@
 1. Create a **new empty GitHub repository** (private is fine — Cloudflare Pages deploys from private repos) at https://github.com/new (do **not** initialize with a README or `.gitignore`).
 2. Push this project to your new repo:
    ```bash
-   cd /Users/sirajhaseeb/.gemini/antigravity/scratch/usmle-notes-site
+   cd /Users/sirajhaseeb/Documents/usmle-notes
    git remote add origin https://github.com/somnorific/<your-repo-name>.git
    git push -u origin main
    ```
@@ -25,7 +25,7 @@
 2. *(Optional)* Preview live as you toggle with `npm run preview` (`http://localhost:8080`).
 3. Publish all current `publish: true` notes to Cloudflare Pages in one command:
    ```bash
-   cd /Users/sirajhaseeb/.gemini/antigravity/scratch/usmle-notes-site
+   cd /Users/sirajhaseeb/Documents/usmle-notes
    npm run deploy
    ```
    Cloudflare Pages automatically rebuilds and updates your live site within ~1 minute.
