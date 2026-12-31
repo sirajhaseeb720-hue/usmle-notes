@@ -19,11 +19,81 @@ declare const fetchData: Promise<
 type ReadingStyle = "focus" | "balanced" | "textbook"
 type MotionStyle = "calm" | "tactile" | "expressive"
 type TextSize = "small" | "default" | "large"
+type PaletteId =
+  | "ocean-ember"
+  | "sand-teal"
+  | "arctic-signal"
+  | "crimson-noir"
+  | "royal-orchid"
+  | "navy-crimson"
+  | "velvet-rose"
+  | "charcoal-citrus"
+
+interface PaletteDefinition {
+  id: PaletteId
+  name: string
+  polarity: "light" | "dark"
+  swatches: readonly [string, string, string, string]
+}
+
+const COLOR_PALETTES: readonly PaletteDefinition[] = [
+  {
+    id: "ocean-ember",
+    name: "Ocean Ember",
+    polarity: "dark",
+    swatches: ["#157a7a", "#0b4352", "#0f1c38", "#fa932c"],
+  },
+  {
+    id: "sand-teal",
+    name: "Sand & Ember",
+    polarity: "light",
+    swatches: ["#efe8dd", "#76abae", "#303841", "#ff5722"],
+  },
+  {
+    id: "arctic-signal",
+    name: "Arctic Signal",
+    polarity: "light",
+    swatches: ["#f5f5f5", "#dff1f1", "#bbd5da", "#ff0000"],
+  },
+  {
+    id: "crimson-noir",
+    name: "Crimson Noir",
+    polarity: "dark",
+    swatches: ["#000000", "#830000", "#bc0202", "#ff0000"],
+  },
+  {
+    id: "royal-orchid",
+    name: "Royal Orchid",
+    polarity: "dark",
+    swatches: ["#290044", "#500071", "#8a2a78", "#eee3b0"],
+  },
+  {
+    id: "navy-crimson",
+    name: "Maritime Ruby",
+    polarity: "dark",
+    swatches: ["#bf092f", "#132440", "#16476a", "#3b9797"],
+  },
+  {
+    id: "velvet-rose",
+    name: "Velvet Rose",
+    polarity: "dark",
+    swatches: ["#f7374f", "#88304e", "#522546", "#2c2c2c"],
+  },
+  {
+    id: "charcoal-citrus",
+    name: "Graphite Citrus",
+    polarity: "dark",
+    swatches: ["#454040", "#605b51", "#d8d365", "#e6f082"],
+  },
+]
+
+const DEFAULT_PALETTE: PaletteId = "ocean-ember"
 
 const PREF_KEYS = {
   reading: "m3-reading-style",
   motion: "m3-motion-style",
   textSize: "m3-text-size",
+  palette: "m3-color-palette",
 }
 
 const READING_DESCRIPTIONS: Record<ReadingStyle, string> = {
@@ -46,12 +116,11 @@ const TEXT_SIZE_DESCRIPTIONS: Record<TextSize, string> = {
 
 const ICONS = {
   tune: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M2 14h4"/><path d="M10 8h4"/><path d="M18 16h4"/></svg>`,
+  palette: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>`,
   close: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>`,
   menu: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>`,
   search: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>`,
   toc: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg>`,
-  sun: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>`,
-  moon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>`,
   reader: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>`,
   chevron: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>`,
   zoomIn: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>`,
@@ -107,6 +176,44 @@ function showSnackbar(message: string) {
 // ============================================================================
 // 2. Preference Helpers
 // ============================================================================
+
+function findPalette(id: string | null | undefined): PaletteDefinition {
+  return COLOR_PALETTES.find((p) => p.id === id) ?? COLOR_PALETTES[0]
+}
+
+function getPalette(): PaletteId {
+  const attr = document.documentElement.getAttribute("data-palette")
+  if (attr && COLOR_PALETTES.some((p) => p.id === attr)) {
+    return attr as PaletteId
+  }
+  try {
+    const saved = localStorage.getItem(PREF_KEYS.palette)
+    if (saved && COLOR_PALETTES.some((p) => p.id === saved)) {
+      return saved as PaletteId
+    }
+  } catch {}
+  return DEFAULT_PALETTE
+}
+
+function setPalette(id: PaletteId, announce = true) {
+  const palette = findPalette(id)
+  const root = document.documentElement
+  root.setAttribute("data-palette", palette.id)
+  root.setAttribute("saved-theme", palette.polarity)
+  try {
+    localStorage.setItem(PREF_KEYS.palette, palette.id)
+    localStorage.setItem("theme", palette.polarity)
+  } catch {}
+  document.dispatchEvent(
+    new CustomEvent("themechange", {
+      detail: { theme: palette.polarity, palette: palette.id },
+    }),
+  )
+  syncAppearanceSheetState()
+  if (announce) {
+    showSnackbar(`Palette: ${palette.name}`)
+  }
+}
 
 function getReadingStyle(): ReadingStyle {
   const v = document.documentElement.getAttribute("data-reading-style")
@@ -180,19 +287,36 @@ function ensureAppearanceSheet(): HTMLElement {
   sheet.setAttribute("aria-modal", "true")
   sheet.setAttribute("aria-labelledby", "m3-appearance-title")
 
+  const paletteCardsHtml = COLOR_PALETTES.map(
+    (p) => `
+          <button type="button" class="m3-palette-card" role="radio" data-palette-id="${p.id}" aria-checked="false" aria-label="${p.name}">
+            <span class="m3-palette-swatches" aria-hidden="true">${p.swatches.map((hex) => `<span class="m3-palette-swatch" style="background-color:${hex}"></span>`).join("")}</span>
+            <span class="m3-palette-meta"><span class="m3-palette-name">${p.name}</span><span class="m3-palette-check">${ICONS.check}</span></span>
+          </button>`,
+  ).join("")
+
   sheet.innerHTML = `
     <div class="m3-sheet-handle" aria-hidden="true"><span></span></div>
     <div class="m3-sheet-header">
       <div class="m3-sheet-title-group">
-        <span class="m3-sheet-title-icon">${ICONS.tune}</span>
-        <h2 id="m3-appearance-title" class="m3-sheet-title">Display &amp; Feel</h2>
+        <span class="m3-sheet-title-icon">${ICONS.palette}</span>
+        <h2 id="m3-appearance-title" class="m3-sheet-title">Themes &amp; Display</h2>
       </div>
-      <button type="button" class="m3-icon-close-btn m3-appearance-close" aria-label="Close display settings">
+      <button type="button" class="m3-icon-close-btn m3-appearance-close" aria-label="Close themes and display settings">
         ${ICONS.close}
       </button>
     </div>
 
     <div class="m3-sheet-body">
+      <div class="m3-pref-group">
+        <div class="m3-pref-label-row">
+          <span class="m3-pref-label">Color Palette</span>
+        </div>
+        <div class="m3-palette-grid" role="radiogroup" aria-label="Color Palette" data-pref-group="palette">
+          ${paletteCardsHtml}
+        </div>
+      </div>
+
       <div class="m3-pref-group">
         <div class="m3-pref-label-row">
           <span class="m3-pref-label">Reading Style</span>
@@ -242,6 +366,13 @@ function ensureAppearanceSheet(): HTMLElement {
     closeAppearanceSheet()
   })
 
+  sheet.querySelectorAll<HTMLButtonElement>(".m3-palette-card").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const id = btn.dataset.paletteId as PaletteId | undefined
+      if (id) setPalette(id, true)
+    })
+  })
+
   sheet.querySelectorAll<HTMLElement>(".m3-segmented-group").forEach((group) => {
     const kind = group.dataset.prefGroup as "reading" | "motion" | "textSize"
     group.querySelectorAll<HTMLButtonElement>(".m3-seg-btn").forEach((btn) => {
@@ -259,6 +390,13 @@ function ensureAppearanceSheet(): HTMLElement {
 function syncAppearanceSheetState() {
   const sheet = document.getElementById("m3-appearance-sheet")
   if (!sheet) return
+
+  const activePalette = getPalette()
+  sheet.querySelectorAll<HTMLButtonElement>(".m3-palette-card").forEach((btn) => {
+    const selected = btn.dataset.paletteId === activePalette
+    btn.classList.toggle("is-selected", selected)
+    btn.setAttribute("aria-checked", String(selected))
+  })
 
   const current: Record<"reading" | "motion" | "textSize", string> = {
     reading: getReadingStyle(),
@@ -295,8 +433,8 @@ function positionAppearancePopover(anchor: HTMLElement | null) {
     return
   }
 
-  const sheetWidth = 332
-  const sheetHeight = sheet.offsetHeight || 340
+  const sheetWidth = 368
+  const sheetHeight = sheet.offsetHeight || 520
   const pad = 16
 
   if (anchor && anchor.isConnected) {
@@ -309,7 +447,8 @@ function positionAppearancePopover(anchor: HTMLElement | null) {
 
     let top = rect.bottom + 10
     if (top + sheetHeight > window.innerHeight - pad) {
-      top = Math.max(pad, rect.top - sheetHeight - 10)
+      const aboveTop = rect.top - sheetHeight - 10
+      top = aboveTop >= pad ? aboveTop : Math.max(pad, window.innerHeight - sheetHeight - pad)
     }
 
     sheet.style.left = `${Math.round(left)}px`
@@ -317,7 +456,7 @@ function positionAppearancePopover(anchor: HTMLElement | null) {
     sheet.style.right = "auto"
   } else {
     sheet.style.left = `${pad}px`
-    sheet.style.top = "72px"
+    sheet.style.top = `${Math.max(pad, Math.min(72, window.innerHeight - sheetHeight - pad))}px`
     sheet.style.right = "auto"
   }
 }
@@ -377,11 +516,11 @@ function setupSidebarTuneButton(): () => void {
   const btn = document.createElement("button")
   btn.type = "button"
   btn.className = "m3-tune-btn m3-tune-trigger"
-  btn.setAttribute("aria-label", "Display & feel settings")
+  btn.setAttribute("aria-label", "Themes & display settings")
   btn.setAttribute("aria-expanded", "false")
   btn.setAttribute("aria-controls", "m3-appearance-sheet")
-  btn.title = "Display & feel (Reading Style · Motion · Text Size)"
-  btn.innerHTML = ICONS.tune
+  btn.title = "Color palettes & display"
+  btn.innerHTML = ICONS.palette
 
   const onClick = (e: MouseEvent) => {
     e.stopPropagation()
@@ -562,10 +701,10 @@ function setupMobileFloatingDock(): () => void {
     })
   }
 
-  // 4. Tune / Appearance
+  // 4. Palettes / Display
   addButton({
-    icon: ICONS.tune,
-    label: "Display & feel",
+    icon: ICONS.palette,
+    label: "Themes & display",
     className: "m3-tune-trigger",
     onClick: (btn, e) => {
       e.stopPropagation()
@@ -573,23 +712,7 @@ function setupMobileFloatingDock(): () => void {
     },
   })
 
-  // 5. Light / Dark Mode
-  const isDark = () => document.documentElement.getAttribute("saved-theme") === "dark"
-  const themeBtn = addButton({
-    icon: isDark() ? ICONS.sun : ICONS.moon,
-    label: "Toggle light or dark mode",
-    onClick: () => {
-      document.querySelector<HTMLButtonElement>(".darkmode")?.click()
-    },
-  })
-
-  const onThemeChange = () => {
-    themeBtn.innerHTML = isDark() ? ICONS.sun : ICONS.moon
-  }
-  document.addEventListener("themechange", onThemeChange)
-  cleanups.push(() => document.removeEventListener("themechange", onThemeChange))
-
-  // 6. Reader Mode (when available on page)
+  // 5. Reader Mode (when available on page)
   if (document.querySelector(".readermode")) {
     addButton({
       icon: ICONS.reader,
@@ -1350,6 +1473,14 @@ function setupHomeAndFolderPolish(): () => void {
 // ============================================================================
 
 function setupM3Experience() {
+  const activePalette = findPalette(getPalette())
+  if (document.documentElement.getAttribute("data-palette") !== activePalette.id) {
+    document.documentElement.setAttribute("data-palette", activePalette.id)
+  }
+  if (document.documentElement.getAttribute("saved-theme") !== activePalette.polarity) {
+    document.documentElement.setAttribute("saved-theme", activePalette.polarity)
+  }
+
   closeAppearanceSheet(false)
   closeMobileTocSheet()
   closeImageLightbox(false)
@@ -1372,13 +1503,6 @@ function setupM3Experience() {
 document.addEventListener("m3:toggle-appearance", (e) => {
   const detail = (e as CustomEvent<{ anchor?: HTMLElement }>).detail
   toggleAppearanceSheet(detail?.anchor ?? null)
-})
-
-document.addEventListener("themechange", (e) => {
-  const mode = (e as CustomEvent<{ theme?: string }>).detail?.theme
-  if (mode === "dark" || mode === "light") {
-    showSnackbar(mode === "dark" ? "Dark theme enabled" : "Light theme enabled")
-  }
 })
 
 document.addEventListener("keydown", (e) => {

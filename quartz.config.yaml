@@ -34,25 +34,25 @@ configuration:
         includeItalic: false
     colors:
       lightMode:
-        light: "#f4f9f9"
-        lightgray: "#d8e5e5"
-        gray: "#5e7071"
-        darkgray: "#2a3637"
-        dark: "#141d1e"
-        secondary: "#00686c"
-        tertiary: "#b8502c"
-        highlight: "rgba(0, 104, 108, 0.11)"
-        textHighlight: "rgba(255, 206, 115, 0.48)"
+        light: "#efe8dd"
+        lightgray: "#d8cfc2"
+        gray: "#6c737c"
+        darkgray: "#303841"
+        dark: "#1f252c"
+        secondary: "#4f8488"
+        tertiary: "#d94616"
+        highlight: "rgba(118, 171, 174, 0.22)"
+        textHighlight: "rgba(255, 87, 34, 0.24)"
       darkMode:
-        light: "#0e1415"
-        lightgray: "#293536"
-        gray: "#849697"
-        darkgray: "#c7d6d7"
-        dark: "#e6f0f0"
-        secondary: "#6ad5d9"
-        tertiary: "#ffb596"
-        highlight: "rgba(106, 213, 217, 0.14)"
-        textHighlight: "rgba(255, 193, 102, 0.28)"
+        light: "#0f1c38"
+        lightgray: "#1f3954"
+        gray: "#849db8"
+        darkgray: "#c8d8e6"
+        dark: "#e6eff5"
+        secondary: "#46c7c7"
+        tertiary: "#fa932c"
+        highlight: "rgba(21, 122, 122, 0.28)"
+        textHighlight: "rgba(250, 147, 44, 0.30)"
   links:
     markdownLinkResolution: shortest
   contentIndex:
@@ -194,7 +194,7 @@ plugins:
       position: left
       priority: 10
   - source: "@quartz-community/darkmode"
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 30

@@ -12,11 +12,23 @@ const KEYS = {
   readingStyle: "m3-reading-style",
   motionStyle: "m3-motion-style",
   textSize: "m3-text-size",
+  palette: "m3-color-palette",
 }
 
 const VALID_READING = new Set(["focus", "balanced", "textbook"])
 const VALID_MOTION = new Set(["calm", "tactile", "expressive"])
 const VALID_TEXT_SIZE = new Set(["small", "default", "large"])
+const VALID_PALETTES = new Set([
+  "ocean-ember",
+  "sand-teal",
+  "arctic-signal",
+  "crimson-noir",
+  "royal-orchid",
+  "navy-crimson",
+  "velvet-rose",
+  "charcoal-citrus",
+])
+const LIGHT_PALETTES = new Set(["sand-teal", "arctic-signal"])
 
 function parseWidth(raw: string | null, min: number, max: number, fallback: number): number {
   if (!raw) return fallback
@@ -67,6 +79,14 @@ try {
     "data-text-size",
     savedTextSize && VALID_TEXT_SIZE.has(savedTextSize) ? savedTextSize : "default",
   )
+
+  const savedPalette = localStorage.getItem(KEYS.palette)
+  const activePalette =
+    savedPalette && VALID_PALETTES.has(savedPalette) ? savedPalette : "ocean-ember"
+  const palettePolarity = LIGHT_PALETTES.has(activePalette) ? "light" : "dark"
+  root.setAttribute("data-palette", activePalette)
+  root.setAttribute("saved-theme", palettePolarity)
+  localStorage.setItem("theme", palettePolarity)
 } catch {
   // Ignore storage errors (e.g. private browsing restrictions)
 }

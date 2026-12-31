@@ -51,9 +51,7 @@ const HOME_ICON = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16
 
 const SEARCH_ICON = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>`
 
-const TUNE_ICON = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M2 14h4"/><path d="M10 8h4"/><path d="M18 16h4"/></svg>`
-
-const THEME_ICON = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>`
+const PALETTE_ICON = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>`
 
 const storedWidths: Record<Side, number> = {
   left: readStoredWidth("left"),
@@ -372,7 +370,7 @@ function createToggleButton(side: Side, container: HTMLElement): () => void {
   }
 }
 
-/** Compact floating utility buttons (Home, Search, Theme) shown when the left sidebar is collapsed. */
+/** Compact floating utility buttons (Home, Search, Themes & Display) shown when the left sidebar is collapsed. */
 function createCollapsedUtilities(container: HTMLElement): () => void {
   document.querySelectorAll(".sidebar-collapsed-utils").forEach((el) => el.remove())
 
@@ -406,10 +404,10 @@ function createCollapsedUtilities(container: HTMLElement): () => void {
   const tuneBtn = document.createElement("button")
   tuneBtn.type = "button"
   tuneBtn.className = "sidebar-util-btn m3-tune-trigger"
-  tuneBtn.setAttribute("aria-label", "Display & feel settings")
+  tuneBtn.setAttribute("aria-label", "Themes & display")
   tuneBtn.setAttribute("aria-expanded", "false")
-  tuneBtn.title = "Display & feel"
-  tuneBtn.innerHTML = TUNE_ICON
+  tuneBtn.title = "Themes & display"
+  tuneBtn.innerHTML = PALETTE_ICON
   const onTuneClick = (e: MouseEvent) => {
     e.stopPropagation()
     document.dispatchEvent(new CustomEvent("m3:toggle-appearance", { detail: { anchor: tuneBtn } }))
@@ -417,24 +415,11 @@ function createCollapsedUtilities(container: HTMLElement): () => void {
   tuneBtn.addEventListener("click", onTuneClick)
   bar.appendChild(tuneBtn)
 
-  const themeBtn = document.createElement("button")
-  themeBtn.type = "button"
-  themeBtn.className = "sidebar-util-btn"
-  themeBtn.setAttribute("aria-label", "Toggle theme")
-  themeBtn.title = "Toggle light / dark mode"
-  themeBtn.innerHTML = THEME_ICON
-  const onThemeClick = () => {
-    document.querySelector<HTMLButtonElement>(".darkmode")?.click()
-  }
-  themeBtn.addEventListener("click", onThemeClick)
-  bar.appendChild(themeBtn)
-
   container.appendChild(bar)
 
   return () => {
     searchBtn.removeEventListener("click", onSearchClick)
     tuneBtn.removeEventListener("click", onTuneClick)
-    themeBtn.removeEventListener("click", onThemeClick)
     bar.remove()
   }
 }

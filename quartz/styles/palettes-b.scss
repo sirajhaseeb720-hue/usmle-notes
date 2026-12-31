@@ -1,0 +1,479 @@
+// ============================================================================
+// Fixed Self-Contained Color Palettes — Part B (Palettes 5–8)
+// Royal Orchid · Navy Crimson · Velvet Rose · Charcoal Citrus
+// ============================================================================
+// Each palette uses doubled attribute specificity (:root[data-palette="..."],
+// :root[saved-theme][data-palette="..."]) so it cleanly overrides Quartz's
+// built-in :root[saved-theme="dark"] (0,2,0) regardless of saved-theme state.
+
+// ============================================================================
+// 5. Royal Orchid (Innate Dark)
+// Swatches: #290044 (41%) · #500071 (26%) · #8a2a78 (18%) · #eee3b0 (15%)
+// ============================================================================
+
+:root[data-palette="royal-orchid"],
+:root[saved-theme][data-palette="royal-orchid"] {
+  // Quartz core variables
+  --light: #290044;
+  --lightgray: #4a1e62;
+  --gray: #b997c4;
+  --darkgray: #e4d5ec;
+  --dark: #f6f0e2;
+  --secondary: #eee3b0;
+  --tertiary: #e69cd6;
+  --highlight: rgba(138, 42, 120, 0.38);
+  --textHighlight: rgba(238, 227, 176, 0.28);
+
+  // Primary (Warm Champagne Gold — #eee3b0)
+  --md-sys-color-primary: #eee3b0;
+  --md-sys-color-on-primary: #290044;
+  --md-sys-color-primary-container: #500071;
+  --md-sys-color-on-primary-container: #f6f0e2;
+  --md-sys-color-primary-hover: #f8f1cf;
+
+  // Secondary (Orchid Magenta — #8a2a78)
+  --md-sys-color-secondary: #e69cd6;
+  --md-sys-color-on-secondary: #290044;
+  --md-sys-color-secondary-container: #8a2a78;
+  --md-sys-color-on-secondary-container: #fbf2f9;
+
+  // Tertiary (Warm Gold Highlight — derived from #eee3b0)
+  --md-sys-color-tertiary: #f3e096;
+  --md-sys-color-on-tertiary: #290044;
+  --md-sys-color-tertiary-container: #66205d;
+  --md-sys-color-on-tertiary-container: #fdf4d2;
+
+  // Error / Danger
+  --md-sys-color-error: #ffb4ab;
+  --md-sys-color-on-error: #690005;
+  --md-sys-color-error-container: #6e1429;
+  --md-sys-color-on-error-container: #ffdad6;
+
+  // Tonal Surfaces (Imperial Violet — #290044 & Royal Purple — #500071)
+  --md-sys-color-surface: #290044;
+  --md-sys-color-surface-dim: #1b002e;
+  --md-sys-color-surface-container-lowest: #200036;
+  --md-sys-color-surface-container-low: #360a52;
+  --md-sys-color-surface-container: #430060;
+  --md-sys-color-surface-container-high: #500071;
+  --md-sys-color-surface-container-highest: #641478;
+
+  // Canonical Multi-Pane semantic surfaces
+  --m3-workspace-bg: #1b002e;
+  --m3-sheet-bg: #290044;
+  --m3-sheet-border: rgba(238, 227, 176, 0.18);
+  --m3-card-bg: #3c0a58;
+
+  // Ink & Outlines
+  --md-sys-color-on-surface: #f6f0e2;
+  --md-sys-color-on-surface-variant: #d2bfd9;
+  --md-sys-color-outline: #b997c4;
+  --md-sys-color-outline-variant: #5f2775;
+
+  // Inverse
+  --md-sys-color-inverse-surface: #f6f0e2;
+  --md-sys-color-inverse-on-surface: #290044;
+  --md-sys-color-inverse-primary: #6c1a73;
+
+  // Scrim & Elevation Shadows
+  --md-sys-color-scrim: rgba(15, 0, 26, 0.76);
+  --md-sys-elevation-1: 0 1px 3px rgba(12, 0, 22, 0.48), 0 1px 2px rgba(12, 0, 22, 0.34);
+  --md-sys-elevation-2: 0 3px 10px rgba(12, 0, 22, 0.54), 0 1px 3px rgba(12, 0, 22, 0.38);
+  --md-sys-elevation-3: 0 8px 24px rgba(12, 0, 22, 0.62), 0 2px 8px rgba(12, 0, 22, 0.42);
+  --md-sys-elevation-4: 0 16px 42px rgba(12, 0, 22, 0.72), 0 4px 14px rgba(12, 0, 22, 0.48);
+
+  // Discipline Tonal Palettes (harmonized with Imperial Violet & Orchid)
+  --disc-pharm-bg: #361354;
+  --disc-pharm-badge: #5c2a85;
+  --disc-pharm-ink: #b8f0ec;
+  --disc-pharm-pill: rgba(184, 240, 236, 0.16);
+
+  --disc-micro-bg: #2c1b4d;
+  --disc-micro-badge: #453573;
+  --disc-micro-ink: #aef0d0;
+  --disc-micro-pill: rgba(174, 240, 208, 0.16);
+
+  --disc-neuro-bg: #37155e;
+  --disc-neuro-badge: #5b2e8f;
+  --disc-neuro-ink: #d4cbff;
+  --disc-neuro-pill: rgba(212, 203, 255, 0.17);
+
+  --disc-forensic-bg: #46174a;
+  --disc-forensic-badge: #7a2d57;
+  --disc-forensic-ink: #f6e09f;
+  --disc-forensic-pill: rgba(246, 224, 159, 0.18);
+
+  --disc-dch-bg: #4a144e;
+  --disc-dch-badge: #8a2a78;
+  --disc-dch-ink: #ffc9d9;
+  --disc-dch-pill: rgba(255, 201, 217, 0.17);
+
+  --disc-clinical-bg: #321652;
+  --disc-clinical-badge: #502b7a;
+  --disc-clinical-ink: #b6e3f7;
+  --disc-clinical-pill: rgba(182, 227, 247, 0.16);
+
+  --disc-plum-bg: #440d5c;
+  --disc-plum-badge: #732087;
+  --disc-plum-ink: #f0c2ff;
+  --disc-plum-pill: rgba(240, 194, 255, 0.17);
+
+  --disc-olive-bg: #382047;
+  --disc-olive-badge: #5c436b;
+  --disc-olive-ink: #e4efb3;
+  --disc-olive-pill: rgba(228, 239, 179, 0.16);
+}
+
+// ============================================================================
+// 6. Navy Crimson (Innate Dark)
+// Swatches: #bf092f (41%) · #132440 (26%) · #16476a (18%) · #3b9797 (15%)
+// ============================================================================
+
+:root[data-palette="navy-crimson"],
+:root[saved-theme][data-palette="navy-crimson"] {
+  // Quartz core variables
+  --light: #132440;
+  --lightgray: #1f4263;
+  --gray: #92adc2;
+  --darkgray: #cedee9;
+  --dark: #eaf2f6;
+  --secondary: #59c2c2;
+  --tertiary: #f05a74;
+  --highlight: rgba(59, 151, 151, 0.28);
+  --textHighlight: rgba(191, 9, 47, 0.36);
+
+  // Primary (Luminous Ruby Crimson — derived from #bf092f for AA on navy & ocean slate)
+  --md-sys-color-primary: #ff94a6;
+  --md-sys-color-on-primary: #2d040d;
+  --md-sys-color-primary-container: #bf092f;
+  --md-sys-color-on-primary-container: #fff2f4;
+  --md-sys-color-primary-hover: #ffadb9;
+
+  // Secondary (Sea Teal — #3b9797 / luminous #59c2c2)
+  --md-sys-color-secondary: #59c2c2;
+  --md-sys-color-on-secondary: #082429;
+  --md-sys-color-secondary-container: #1f646b;
+  --md-sys-color-on-secondary-container: #e3f7f7;
+
+  // Tertiary (Ruby Accent — derived from #bf092f)
+  --md-sys-color-tertiary: #f05a74;
+  --md-sys-color-on-tertiary: #2b030c;
+  --md-sys-color-tertiary-container: #751329;
+  --md-sys-color-on-tertiary-container: #ffdfe5;
+
+  // Error / Danger
+  --md-sys-color-error: #ffb4ab;
+  --md-sys-color-on-error: #690005;
+  --md-sys-color-error-container: #7d1122;
+  --md-sys-color-on-error-container: #ffdad6;
+
+  // Tonal Surfaces (Maritime Navy — #132440 & Ocean Slate — #16476a)
+  --md-sys-color-surface: #132440;
+  --md-sys-color-surface-dim: #0c172b;
+  --md-sys-color-surface-container-lowest: #0f1d35;
+  --md-sys-color-surface-container-low: #152d4e;
+  --md-sys-color-surface-container: #163759;
+  --md-sys-color-surface-container-high: #16476a;
+  --md-sys-color-surface-container-highest: #1f567d;
+
+  // Canonical Multi-Pane semantic surfaces
+  --m3-workspace-bg: #0c172b;
+  --m3-sheet-bg: #132440;
+  --m3-sheet-border: rgba(89, 194, 194, 0.2);
+  --m3-card-bg: #163c5e;
+
+  // Ink & Outlines
+  --md-sys-color-on-surface: #eaf2f6;
+  --md-sys-color-on-surface-variant: #b8cde0;
+  --md-sys-color-outline: #92adc2;
+  --md-sys-color-outline-variant: #2a4e70;
+
+  // Inverse
+  --md-sys-color-inverse-surface: #eaf2f6;
+  --md-sys-color-inverse-on-surface: #132440;
+  --md-sys-color-inverse-primary: #bf092f;
+
+  // Scrim & Elevation Shadows
+  --md-sys-color-scrim: rgba(6, 12, 24, 0.76);
+  --md-sys-elevation-1: 0 1px 3px rgba(5, 10, 22, 0.44), 0 1px 2px rgba(5, 10, 22, 0.3);
+  --md-sys-elevation-2: 0 3px 10px rgba(5, 10, 22, 0.5), 0 1px 3px rgba(5, 10, 22, 0.35);
+  --md-sys-elevation-3: 0 8px 24px rgba(5, 10, 22, 0.58), 0 2px 8px rgba(5, 10, 22, 0.4);
+  --md-sys-elevation-4: 0 16px 42px rgba(5, 10, 22, 0.68), 0 4px 14px rgba(5, 10, 22, 0.46);
+
+  // Discipline Tonal Palettes (harmonized with Maritime Navy, Teal & Crimson)
+  --disc-pharm-bg: #11354a;
+  --disc-pharm-badge: #1d5e63;
+  --disc-pharm-ink: #8ce8e8;
+  --disc-pharm-pill: rgba(89, 194, 194, 0.18);
+
+  --disc-micro-bg: #10353e;
+  --disc-micro-badge: #1e6357;
+  --disc-micro-ink: #92e6c8;
+  --disc-micro-pill: rgba(146, 230, 200, 0.16);
+
+  --disc-neuro-bg: #173054;
+  --disc-neuro-badge: #255080;
+  --disc-neuro-ink: #bed8ff;
+  --disc-neuro-pill: rgba(190, 216, 255, 0.16);
+
+  --disc-forensic-bg: #361d31;
+  --disc-forensic-badge: #7a2138;
+  --disc-forensic-ink: #ffb3c1;
+  --disc-forensic-pill: rgba(240, 90, 116, 0.2);
+
+  --disc-dch-bg: #381e2c;
+  --disc-dch-badge: #8c1f35;
+  --disc-dch-ink: #ffc4b8;
+  --disc-dch-pill: rgba(255, 196, 184, 0.17);
+
+  --disc-clinical-bg: #133652;
+  --disc-clinical-badge: #1f5c82;
+  --disc-clinical-ink: #9cdbf2;
+  --disc-clinical-pill: rgba(156, 219, 242, 0.16);
+
+  --disc-plum-bg: #26254a;
+  --disc-plum-badge: #523978;
+  --disc-plum-ink: #dcc8ff;
+  --disc-plum-pill: rgba(220, 200, 255, 0.16);
+
+  --disc-olive-bg: #1a333b;
+  --disc-olive-badge: #3b634f;
+  --disc-olive-ink: #c6e6a8;
+  --disc-olive-pill: rgba(198, 230, 168, 0.16);
+}
+
+// ============================================================================
+// 7. Velvet Rose (Innate Dark)
+// Swatches: #f7374f (41%) · #88304e (26%) · #522546 (18%) · #2c2c2c (15%)
+// ============================================================================
+
+:root[data-palette="velvet-rose"],
+:root[saved-theme][data-palette="velvet-rose"] {
+  // Quartz core variables
+  --light: #2c2c2c;
+  --lightgray: #4a3342;
+  --gray: #b5a3ad;
+  --darkgray: #e3d5dc;
+  --dark: #f5edf0;
+  --secondary: #ff7385;
+  --tertiary: #f0a4bc;
+  --highlight: rgba(136, 48, 78, 0.42);
+  --textHighlight: rgba(247, 55, 79, 0.28);
+
+  // Primary (Electric Rose — luminous tint of #f7374f for dark surfaces)
+  --md-sys-color-primary: #ff7385;
+  --md-sys-color-on-primary: #2e060e;
+  --md-sys-color-primary-container: #88304e;
+  --md-sys-color-on-primary-container: #fff0f3;
+  --md-sys-color-primary-hover: #ff94a2;
+
+  // Secondary (Mulberry Blush — derived from #88304e)
+  --md-sys-color-secondary: #eba3ba;
+  --md-sys-color-on-secondary: #361020;
+  --md-sys-color-secondary-container: #522546;
+  --md-sys-color-on-secondary-container: #f7e8ee;
+
+  // Tertiary (Vibrant Electric Rose — #f7374f accent)
+  --md-sys-color-tertiary: #ff8596;
+  --md-sys-color-on-tertiary: #2e060e;
+  --md-sys-color-tertiary-container: #731d32;
+  --md-sys-color-on-tertiary-container: #ffe6ea;
+
+  // Error / Danger
+  --md-sys-color-error: #ffb4ab;
+  --md-sys-color-on-error: #690005;
+  --md-sys-color-error-container: #751923;
+  --md-sys-color-on-error-container: #ffdad6;
+
+  // Tonal Surfaces (Charcoal — #2c2c2c & Deep Plum — #522546)
+  --md-sys-color-surface: #2c2c2c;
+  --md-sys-color-surface-dim: #201e22;
+  --md-sys-color-surface-container-lowest: #252326;
+  --md-sys-color-surface-container-low: #352831;
+  --md-sys-color-surface-container: #422639;
+  --md-sys-color-surface-container-high: #522546;
+  --md-sys-color-surface-container-highest: #692949;
+
+  // Canonical Multi-Pane semantic surfaces
+  --m3-workspace-bg: #201e22;
+  --m3-sheet-bg: #2c2c2c;
+  --m3-sheet-border: rgba(247, 55, 79, 0.22);
+  --m3-card-bg: #3c2435;
+
+  // Ink & Outlines
+  --md-sys-color-on-surface: #f5edf0;
+  --md-sys-color-on-surface-variant: #d4c0ca;
+  --md-sys-color-outline: #b5a3ad;
+  --md-sys-color-outline-variant: #5e384f;
+
+  // Inverse
+  --md-sys-color-inverse-surface: #f5edf0;
+  --md-sys-color-inverse-on-surface: #2c2c2c;
+  --md-sys-color-inverse-primary: #b81d38;
+
+  // Scrim & Elevation Shadows
+  --md-sys-color-scrim: rgba(18, 12, 16, 0.76);
+  --md-sys-elevation-1: 0 1px 3px rgba(14, 10, 14, 0.44), 0 1px 2px rgba(14, 10, 14, 0.3);
+  --md-sys-elevation-2: 0 3px 10px rgba(14, 10, 14, 0.5), 0 1px 3px rgba(14, 10, 14, 0.35);
+  --md-sys-elevation-3: 0 8px 24px rgba(14, 10, 14, 0.58), 0 2px 8px rgba(14, 10, 14, 0.4);
+  --md-sys-elevation-4: 0 16px 42px rgba(14, 10, 14, 0.68), 0 4px 14px rgba(14, 10, 14, 0.46);
+
+  // Discipline Tonal Palettes (harmonized with Charcoal, Plum & Mulberry Rose)
+  --disc-pharm-bg: #332c38;
+  --disc-pharm-badge: #5c3a61;
+  --disc-pharm-ink: #b2ebe7;
+  --disc-pharm-pill: rgba(178, 235, 231, 0.16);
+
+  --disc-micro-bg: #2e3032;
+  --disc-micro-badge: #455e57;
+  --disc-micro-ink: #a6e8cb;
+  --disc-micro-pill: rgba(166, 232, 203, 0.16);
+
+  --disc-neuro-bg: #342942;
+  --disc-neuro-badge: #583e75;
+  --disc-neuro-ink: #d1ccff;
+  --disc-neuro-pill: rgba(209, 204, 255, 0.16);
+
+  --disc-forensic-bg: #452333;
+  --disc-forensic-badge: #88304e;
+  --disc-forensic-ink: #ffbdc7;
+  --disc-forensic-pill: rgba(247, 55, 79, 0.22);
+
+  --disc-dch-bg: #472630;
+  --disc-dch-badge: #8c3442;
+  --disc-dch-ink: #ffc9b8;
+  --disc-dch-pill: rgba(255, 201, 184, 0.17);
+
+  --disc-clinical-bg: #302d3b;
+  --disc-clinical-badge: #4c4e6b;
+  --disc-clinical-ink: #b8ddf5;
+  --disc-clinical-pill: rgba(184, 221, 245, 0.16);
+
+  --disc-plum-bg: #42223d;
+  --disc-plum-badge: #753160;
+  --disc-plum-ink: #f0c2e6;
+  --disc-plum-pill: rgba(240, 194, 230, 0.17);
+
+  --disc-olive-bg: #38332c;
+  --disc-olive-badge: #635542;
+  --disc-olive-ink: #e2e8ad;
+  --disc-olive-pill: rgba(226, 232, 173, 0.16);
+}
+
+// ============================================================================
+// 8. Charcoal Citrus (Innate Dark)
+// Swatches: #454040 (41%) · #605b51 (26%) · #d8d365 (18%) · #e6f082 (15%)
+// ============================================================================
+
+:root[data-palette="charcoal-citrus"],
+:root[saved-theme][data-palette="charcoal-citrus"] {
+  // Quartz core variables
+  --light: #454040;
+  --lightgray: #605b51;
+  --gray: #ccc8ba;
+  --darkgray: #e8e5d8;
+  --dark: #f5f4eb;
+  --secondary: #e6f082;
+  --tertiary: #d8d365;
+  --highlight: rgba(216, 211, 101, 0.22);
+  --textHighlight: rgba(230, 240, 130, 0.26);
+
+  // Primary (Chartreuse — luminous #e0dc6e derived from #d8d365 for AA on olive stone)
+  --md-sys-color-primary: #e0dc6e;
+  --md-sys-color-on-primary: #2a2720;
+  --md-sys-color-primary-container: #605b51;
+  --md-sys-color-on-primary-container: #f4f6cf;
+  --md-sys-color-primary-hover: #e6f082;
+
+  // Secondary (Olive Stone — #605b51)
+  --md-sys-color-secondary: #ded99e;
+  --md-sys-color-on-secondary: #2b291f;
+  --md-sys-color-secondary-container: #5c5749;
+  --md-sys-color-on-secondary-container: #f4f2e1;
+
+  // Tertiary (Luminous Lemon-Lime — #e6f082)
+  --md-sys-color-tertiary: #e6f082;
+  --md-sys-color-on-tertiary: #272b16;
+  --md-sys-color-tertiary-container: #54592c;
+  --md-sys-color-on-tertiary-container: #f6fac8;
+
+  // Error / Danger
+  --md-sys-color-error: #ffb8b0;
+  --md-sys-color-on-error: #5c0f0b;
+  --md-sys-color-error-container: #732924;
+  --md-sys-color-on-error-container: #ffdad6;
+
+  // Tonal Surfaces (Warm Graphite — #454040 & Olive Stone — #605b51)
+  --md-sys-color-surface: #454040;
+  --md-sys-color-surface-dim: #353131;
+  --md-sys-color-surface-container-lowest: #3b3737;
+  --md-sys-color-surface-container-low: #4d4845;
+  --md-sys-color-surface-container: #56514b;
+  --md-sys-color-surface-container-high: #605b51;
+  --md-sys-color-surface-container-highest: #6e695c;
+
+  // Canonical Multi-Pane semantic surfaces
+  --m3-workspace-bg: #353131;
+  --m3-sheet-bg: #454040;
+  --m3-sheet-border: rgba(216, 211, 101, 0.22);
+  --m3-card-bg: #524d47;
+
+  // Ink & Outlines
+  --md-sys-color-on-surface: #f5f4eb;
+  --md-sys-color-on-surface-variant: #dcd8ca;
+  --md-sys-color-outline: #ccc8ba;
+  --md-sys-color-outline-variant: #736d60;
+
+  // Inverse
+  --md-sys-color-inverse-surface: #f5f4eb;
+  --md-sys-color-inverse-on-surface: #353131;
+  --md-sys-color-inverse-primary: #5e5c14;
+
+  // Scrim & Elevation Shadows
+  --md-sys-color-scrim: rgba(28, 25, 25, 0.72);
+  --md-sys-elevation-1: 0 1px 3px rgba(24, 21, 21, 0.4), 0 1px 2px rgba(24, 21, 21, 0.28);
+  --md-sys-elevation-2: 0 3px 10px rgba(24, 21, 21, 0.46), 0 1px 3px rgba(24, 21, 21, 0.32);
+  --md-sys-elevation-3: 0 8px 24px rgba(24, 21, 21, 0.54), 0 2px 8px rgba(24, 21, 21, 0.36);
+  --md-sys-elevation-4: 0 16px 42px rgba(24, 21, 21, 0.64), 0 4px 14px rgba(24, 21, 21, 0.42);
+
+  // Discipline Tonal Palettes (harmonized with Warm Graphite, Olive Stone & Citrus)
+  --disc-pharm-bg: #3b4a48;
+  --disc-pharm-badge: #4c6e69;
+  --disc-pharm-ink: #b8f2ea;
+  --disc-pharm-pill: rgba(184, 242, 234, 0.16);
+
+  --disc-micro-bg: #3c4a3f;
+  --disc-micro-badge: #48634d;
+  --disc-micro-ink: #bcf2c8;
+  --disc-micro-pill: rgba(188, 242, 200, 0.16);
+
+  --disc-neuro-bg: #404452;
+  --disc-neuro-badge: #59607a;
+  --disc-neuro-ink: #d4dcff;
+  --disc-neuro-pill: rgba(212, 220, 255, 0.16);
+
+  --disc-forensic-bg: #524739;
+  --disc-forensic-badge: #695a42;
+  --disc-forensic-ink: #f5df9f;
+  --disc-forensic-pill: rgba(245, 223, 159, 0.18);
+
+  --disc-dch-bg: #52413e;
+  --disc-dch-badge: #78564e;
+  --disc-dch-ink: #ffd1c2;
+  --disc-dch-pill: rgba(255, 209, 194, 0.17);
+
+  --disc-clinical-bg: #3d4852;
+  --disc-clinical-badge: #4a5e6d;
+  --disc-clinical-ink: #c2e6fc;
+  --disc-clinical-pill: rgba(194, 230, 252, 0.16);
+
+  --disc-plum-bg: #4b4152;
+  --disc-plum-badge: #6c5978;
+  --disc-plum-ink: #ebd1ff;
+  --disc-plum-pill: rgba(235, 209, 255, 0.16);
+
+  --disc-olive-bg: #4a4c38;
+  --disc-olive-badge: #696b42;
+  --disc-olive-ink: #eaf299;
+  --disc-olive-pill: rgba(230, 240, 130, 0.2);
+}
