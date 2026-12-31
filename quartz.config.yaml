@@ -16,30 +16,43 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
-      code: IBM Plex Mono
+      title:
+        name: Google Sans Flex
+        weights: [500, 600, 700]
+        includeItalic: false
+      header:
+        name: Google Sans Flex
+        weights: [400, 500, 600, 700]
+        includeItalic: false
+      body:
+        name: Inter
+        weights: [400, 500, 600, 700]
+        includeItalic: true
+      code:
+        name: JetBrains Mono
+        weights: [400, 500, 600]
+        includeItalic: false
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#f4f9f9"
+        lightgray: "#d8e5e5"
+        gray: "#5e7071"
+        darkgray: "#2a3637"
+        dark: "#141d1e"
+        secondary: "#00686c"
+        tertiary: "#b8502c"
+        highlight: "rgba(0, 104, 108, 0.11)"
+        textHighlight: "rgba(255, 206, 115, 0.48)"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "rgba(245, 200, 66, 0.28)"
+        light: "#0e1415"
+        lightgray: "#293536"
+        gray: "#849697"
+        darkgray: "#c7d6d7"
+        dark: "#e6f0f0"
+        secondary: "#6ad5d9"
+        tertiary: "#ffb596"
+        highlight: "rgba(106, 213, 217, 0.14)"
+        textHighlight: "rgba(255, 193, 102, 0.28)"
   links:
     markdownLinkResolution: shortest
   contentIndex:
@@ -192,6 +205,7 @@ plugins:
       position: left
       priority: 35
       group: toolbar
+      condition: not-index
   - source: "@quartz-community/breadcrumbs"
     enabled: true
     layout:

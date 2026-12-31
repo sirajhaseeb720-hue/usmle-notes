@@ -1,0 +1,2276 @@
+@use "sass:map";
+@use "./variables.scss" as *;
+
+// ============================================================================
+// Material 3 Expressive — Canonical Multi-Pane Workspace, Navigation & Chrome
+// ============================================================================
+
+html {
+  width: 100%;
+  overflow-x: clip;
+  background-color: var(--m3-workspace-bg);
+}
+
+body {
+  background-color: var(--m3-workspace-bg);
+  color: var(--md-sys-color-on-surface-variant);
+  font-family: var(--m3-body-font);
+  font-size: var(--m3-body-size);
+  line-height: var(--m3-body-line-height);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.page,
+#quartz-body,
+.center {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+.mermaid-diagram,
+.mermaid,
+.mermaid svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.graph-container canvas {
+  max-width: 100%;
+}
+
+.sidebar.right > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+// ============================================================================
+// Canonical Multi-Pane Layout + Resizable & Collapsible Sidebars
+// ============================================================================
+
+:root {
+  --left-sidebar-width: #{$sidePanelWidth};
+  --right-sidebar-width: #{$sidePanelWidth};
+  --sidebar-page-max: calc(#{map.get($breakpoints, desktop)} + 300px);
+}
+
+// Center Reading Sheet (M3 Surface Container Lowest, 28px corner radius)
+.page:not([data-frame="full-width"]):not([data-frame="minimal"]) > #quartz-body > main.center {
+  position: relative;
+  background-color: var(--m3-sheet-bg);
+  border: 1px solid var(--m3-sheet-border);
+  border-radius: var(--md-sys-shape-xl);
+  box-shadow: var(--md-sys-elevation-1);
+  overflow-x: clip;
+  transition:
+    background-color var(--m3-duration-medium) var(--m3-ease-standard),
+    border-color var(--m3-duration-medium) var(--m3-ease-standard),
+    box-shadow var(--m3-duration-medium) var(--m3-ease-standard);
+
+  & > .page-header {
+    margin-top: 0;
+  }
+
+  & > hr:last-of-type {
+    display: none;
+  }
+}
+
+// Desktop (> 1200px)
+@media all and ($desktop) {
+  .page:not([data-frame="full-width"]):not([data-frame="minimal"]) > #quartz-body {
+    --left-col: var(--left-sidebar-width);
+    --right-col: var(--right-sidebar-width);
+    grid-template-columns: var(--left-col) minmax(0, 1fr) var(--right-col);
+    column-gap: 0.35rem;
+    padding: 0 0.75rem 1.5rem;
+    transition: grid-template-columns var(--m3-duration-medium) var(--m3-ease-standard);
+
+    & > .sidebar.left,
+    & > .sidebar.right {
+      width: 100%;
+      min-width: 0;
+      padding: 4.5rem 1rem 1.75rem;
+      background: transparent;
+    }
+
+    & > main.center {
+      grid-column: 2;
+      grid-row: 1 / 3;
+      margin-top: 1rem;
+      padding: 2.25rem clamp(1.75rem, 3.6vw, 3.25rem) 2.75rem;
+      min-height: calc(100dvh - 5.75rem);
+    }
+
+    & > footer {
+      grid-column: 2;
+      grid-row: 3;
+      box-sizing: border-box;
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+      padding: 0.75rem 0.5rem 0;
+      margin: 0 0 1.5rem;
+    }
+
+    & > .sidebar.left .search {
+      max-width: 100%;
+    }
+
+    // Reclaim empty right column on Home, Folder, Tag, and 404 pages
+    &:has(> .sidebar.right:empty) {
+      --right-col: 0px;
+
+      & > .sidebar.right:empty {
+        display: none;
+      }
+
+      & > main.center {
+        margin-right: 0.5rem;
+        padding-inline: clamp(2rem, 4.5vw, 4rem);
+      }
+
+      & > main.center > article,
+      & > main.center > .page-header,
+      & > main.center > .page-footer,
+      & > main.center > [data-quartz-component="FolderPage"],
+      & > main.center > [data-quartz-component="TagPage"] {
+        max-width: 920px;
+        margin-inline: auto;
+      }
+    }
+  }
+
+  // Collapsed Left Sidebar
+  :root[data-left-sidebar="collapsed"]
+    .page:not([data-frame="full-width"]):not([data-frame="minimal"])
+    > #quartz-body {
+    --left-col: 0px;
+
+    & > .sidebar.left {
+      width: 0;
+      min-width: 0;
+      padding: 0;
+      overflow: hidden;
+      visibility: hidden;
+      pointer-events: none;
+
+      .search-container.active {
+        visibility: visible;
+        pointer-events: auto;
+      }
+    }
+
+    & > main.center {
+      margin-left: 0.5rem;
+      padding-top: 4.5rem;
+    }
+
+    & > main.center > article,
+    & > main.center > .page-header,
+    & > main.center > .page-footer,
+    & > main.center > [data-quartz-component="FolderPage"],
+    & > main.center > [data-quartz-component="TagPage"] {
+      max-width: 900px;
+      margin-inline: auto;
+    }
+  }
+
+  // Collapsed Right Sidebar
+  :root[data-right-sidebar="collapsed"]
+    .page:not([data-frame="full-width"]):not([data-frame="minimal"])
+    > #quartz-body {
+    --right-col: 0px;
+
+    & > .sidebar.right {
+      width: 0;
+      min-width: 0;
+      padding: 0;
+      overflow: hidden;
+      visibility: hidden;
+      pointer-events: none;
+
+      & > :not(.graph),
+      .graph > h3,
+      .graph > .graph-outer {
+        display: none;
+      }
+
+      .global-graph-outer.active {
+        visibility: visible;
+        pointer-events: auto;
+      }
+    }
+
+    & > main.center {
+      margin-right: 0.5rem;
+    }
+
+    & > main.center > article,
+    & > main.center > .page-header,
+    & > main.center > .page-footer,
+    & > main.center > [data-quartz-component="FolderPage"],
+    & > main.center > [data-quartz-component="TagPage"] {
+      max-width: 900px;
+      margin-inline: auto;
+    }
+  }
+}
+
+// Tablet (801px – 1200px)
+@media all and ($tablet) {
+  .page:not([data-frame="full-width"]):not([data-frame="minimal"]) > #quartz-body {
+    --left-col: var(--left-sidebar-width);
+    grid-template-columns: var(--left-col) minmax(0, 1fr);
+    column-gap: 0.5rem;
+    padding: 0 0.85rem 1.5rem;
+    transition: grid-template-columns var(--m3-duration-medium) var(--m3-ease-standard);
+
+    & > .sidebar.left {
+      width: 100%;
+      min-width: 0;
+      padding: 4.25rem 0.75rem 1.5rem 0.5rem;
+
+      .search {
+        max-width: 100%;
+      }
+    }
+
+    & > main.center {
+      grid-column: 2;
+      grid-row: 1 / 3;
+      margin-top: 0.85rem;
+      padding: 1.75rem 1.85rem 2.25rem;
+      border-radius: 24px;
+    }
+
+    & > .sidebar.right {
+      grid-column: 2;
+      margin-top: 1rem;
+      gap: 0.85rem;
+    }
+
+    & > footer {
+      grid-column: 2;
+      box-sizing: border-box;
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+      margin: 0 0 1.5rem;
+    }
+  }
+
+  :root[data-left-sidebar="collapsed"]
+    .page:not([data-frame="full-width"]):not([data-frame="minimal"])
+    > #quartz-body {
+    --left-col: 0px;
+
+    & > .sidebar.left {
+      width: 0;
+      min-width: 0;
+      padding: 0;
+      overflow: hidden;
+      visibility: hidden;
+      pointer-events: none;
+
+      .search-container.active {
+        visibility: visible;
+        pointer-events: auto;
+      }
+    }
+
+    & > main.center {
+      padding-top: 4.25rem;
+    }
+
+    & > main.center > article,
+    & > main.center > .page-header,
+    & > main.center > .page-footer {
+      max-width: 860px;
+      margin-inline: auto;
+    }
+  }
+}
+
+// Active resize state
+:root[data-sidebar-resizing] {
+  cursor: col-resize;
+  user-select: none;
+  -webkit-user-select: none;
+
+  * {
+    cursor: col-resize !important;
+  }
+
+  .page > #quartz-body {
+    transition: none;
+  }
+}
+
+// Resize handles (pill grab indicator on hover/drag)
+.sidebar-resize-handle {
+  position: absolute;
+  top: 1rem;
+  bottom: 1rem;
+  width: 11px;
+  cursor: col-resize;
+  z-index: 5;
+  touch-action: none;
+  outline: none;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 4px;
+    width: 3px;
+    height: 44px;
+    transform: translateY(-50%);
+    border-radius: 9999px;
+    background-color: transparent;
+    transition:
+      background-color var(--m3-duration-fast) var(--m3-ease-standard),
+      height var(--m3-duration-fast) var(--m3-ease-spring),
+      width var(--m3-duration-fast) var(--m3-ease-standard);
+  }
+
+  &:hover::after,
+  &:focus-visible::after {
+    height: 76px;
+    width: 4px;
+    left: 3.5px;
+    background-color: var(--md-sys-color-primary);
+  }
+}
+
+.sidebar-resize-handle-left {
+  right: -5px;
+}
+
+.sidebar-resize-handle-right {
+  left: -5px;
+}
+
+:root[data-sidebar-resizing="left"] .sidebar-resize-handle-left::after,
+:root[data-sidebar-resizing="right"] .sidebar-resize-handle-right::after {
+  height: 120px;
+  width: 4px;
+  left: 3.5px;
+  background-color: var(--md-sys-color-primary);
+}
+
+// ============================================================================
+// Floating M3 Expressive Sidebar Toggle & Collapsed Utility Pill Cluster
+// ============================================================================
+
+.sidebar-toggle-btn,
+.sidebar-util-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 55%, transparent);
+  border-radius: var(--md-sys-shape-full);
+  background-color: color-mix(in srgb, var(--md-sys-color-surface-container-high) 88%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: var(--md-sys-color-on-surface-variant);
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: var(--md-sys-elevation-1);
+  transition:
+    background-color var(--m3-duration-fast) var(--m3-ease-standard),
+    border-color var(--m3-duration-fast) var(--m3-ease-standard),
+    color var(--m3-duration-fast) var(--m3-ease-standard),
+    border-radius var(--m3-duration-fast) var(--m3-ease-spring),
+    transform var(--m3-duration-fast) var(--m3-ease-spring),
+    opacity var(--m3-duration-fast) var(--m3-ease-standard);
+
+  svg {
+    display: block;
+    width: 18px;
+    height: 18px;
+  }
+
+  &:hover {
+    background-color: var(--md-sys-color-secondary-container);
+    border-color: transparent;
+    color: var(--md-sys-color-on-secondary-container);
+    border-radius: var(--m3-morph-radius);
+  }
+
+  &:active {
+    transform: scale(var(--m3-press-scale));
+    border-radius: var(--m3-morph-radius);
+  }
+
+  &.is-active {
+    background-color: var(--md-sys-color-primary-container);
+    border-color: transparent;
+    color: var(--md-sys-color-on-primary-container);
+    border-radius: var(--m3-morph-radius);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--md-sys-color-primary);
+    outline-offset: 2px;
+  }
+}
+
+.sidebar-toggle-btn {
+  position: fixed;
+  top: 1.1rem;
+  z-index: 20;
+
+  .sidebar-pane-fill {
+    fill: currentColor;
+    opacity: 0.25;
+    transition: opacity var(--m3-duration-fast) var(--m3-ease-standard);
+  }
+
+  &.is-collapsed .sidebar-pane-fill {
+    opacity: 0;
+  }
+}
+
+.sidebar-toggle-left {
+  left: max(1rem, calc((100vw - var(--sidebar-page-max)) / 2 + 1.25rem));
+}
+
+.sidebar-toggle-right {
+  right: max(1rem, calc((100vw - var(--sidebar-page-max)) / 2 + 1.25rem));
+}
+
+// Floating M3 Expressive Pill Toolbar when left sidebar is collapsed
+.sidebar-collapsed-utils {
+  position: fixed;
+  top: 1.1rem;
+  left: max(3.6rem, calc((100vw - var(--sidebar-page-max)) / 2 + 3.85rem));
+  z-index: 20;
+  display: none;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.2rem;
+  border-radius: var(--md-sys-shape-full);
+  background-color: color-mix(in srgb, var(--md-sys-color-surface-container-high) 92%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 50%, transparent);
+  box-shadow: var(--md-sys-elevation-2);
+
+  .sidebar-util-btn {
+    width: 32px;
+    height: 32px;
+    border-color: transparent;
+    background-color: transparent;
+    box-shadow: none;
+
+    svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    &:hover {
+      background-color: var(--md-sys-color-secondary-container);
+      color: var(--md-sys-color-on-secondary-container);
+    }
+  }
+}
+
+:root[data-left-sidebar="collapsed"] .sidebar-collapsed-utils {
+  display: inline-flex;
+}
+
+@media all and ($tablet) {
+  .sidebar-toggle-left {
+    left: 1rem;
+  }
+
+  .sidebar-collapsed-utils {
+    left: 3.6rem;
+  }
+
+  .sidebar-toggle-right,
+  .sidebar-resize-handle-right {
+    display: none;
+  }
+}
+
+@media all and ($mobile) {
+  .sidebar-toggle-btn,
+  .sidebar-collapsed-utils,
+  .sidebar-resize-handle {
+    display: none !important;
+  }
+}
+
+// ============================================================================
+// Left Sidebar — Brand Title, M3 Pill Search Bar, Connected Toolbar, Nav Drawer
+// ============================================================================
+
+.sidebar.left {
+  gap: 0.9rem !important;
+
+  .page-title {
+    margin: 0;
+    font-family: var(--m3-display-font);
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    line-height: 1.2;
+    font-variation-settings: "ROND" var(--m3-heading-rond);
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      color: var(--md-sys-color-on-surface);
+      text-decoration: none;
+
+      &::before {
+        content: "";
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        border-radius: 4px;
+        background: linear-gradient(
+          135deg,
+          var(--md-sys-color-primary),
+          var(--md-sys-color-tertiary)
+        );
+        transform: rotate(12deg);
+        transition: transform var(--m3-duration-medium) var(--m3-ease-spring);
+      }
+
+      &:hover {
+        color: var(--md-sys-color-primary);
+
+        &::before {
+          transform: rotate(45deg) scale(1.15);
+        }
+      }
+    }
+  }
+
+  // Toolbar row (Search pill + Dark Mode + Reader Mode + Tune)
+  & > .flex-component {
+    gap: 0.35rem !important;
+    align-items: center;
+
+    & > div {
+      display: flex;
+      align-items: center;
+    }
+  }
+
+  // M3 Pill Search Bar
+  .search {
+    min-width: 0;
+    max-width: 100%;
+
+    & > .search-button {
+      height: 40px;
+      padding: 0 0.7rem 0 0.85rem;
+      border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 55%, transparent);
+      border-radius: var(--md-sys-shape-full);
+      background-color: var(--md-sys-color-surface-container-highest);
+      color: var(--md-sys-color-on-surface-variant);
+      gap: 0.45rem;
+      transition:
+        background-color var(--m3-duration-fast) var(--m3-ease-standard),
+        border-color var(--m3-duration-fast) var(--m3-ease-standard),
+        box-shadow var(--m3-duration-fast) var(--m3-ease-standard),
+        transform var(--m3-duration-fast) var(--m3-ease-spring);
+
+      svg {
+        width: 16px;
+        min-width: 16px;
+        margin: 0;
+
+        .search-path {
+          stroke: var(--md-sys-color-on-surface-variant);
+          stroke-width: 1.9px;
+        }
+      }
+
+      & > p {
+        margin: 0;
+        font-size: 0.88rem;
+        font-weight: 500;
+        color: var(--md-sys-color-on-surface-variant);
+        flex: 1;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .m3-search-kbd {
+        font-family: var(--m3-code-font);
+        font-size: 0.7rem;
+        font-weight: 600;
+        padding: 0.14rem 0.42rem;
+        border-radius: var(--md-sys-shape-full);
+        background-color: var(--md-sys-color-surface-container-lowest);
+        color: var(--md-sys-color-on-surface-variant);
+        border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 60%, transparent);
+        line-height: 1.2;
+        flex-shrink: 0;
+      }
+
+      &:hover {
+        background-color: var(--md-sys-color-surface-container-lowest);
+        border-color: var(--md-sys-color-primary);
+        box-shadow: var(--md-sys-elevation-1);
+      }
+
+      &:active {
+        transform: scale(0.985);
+      }
+    }
+  }
+
+  // M3 Expressive Icon Buttons (Darkmode, ReaderMode, Tune — uniform 40px height)
+  .darkmode,
+  .readermode,
+  .m3-tune-btn {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 1px solid transparent;
+    border-radius: var(--md-sys-shape-full);
+    background-color: var(--md-sys-color-surface-container-high);
+    color: var(--md-sys-color-on-surface-variant);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+    transition:
+      background-color var(--m3-duration-fast) var(--m3-ease-standard),
+      color var(--m3-duration-fast) var(--m3-ease-standard),
+      border-radius var(--m3-duration-fast) var(--m3-ease-spring),
+      transform var(--m3-duration-fast) var(--m3-ease-spring);
+
+    svg {
+      width: 18px;
+      height: 18px;
+      position: static;
+      fill: none;
+      stroke: currentColor;
+    }
+
+    &:hover {
+      background-color: var(--md-sys-color-secondary-container);
+      color: var(--md-sys-color-on-secondary-container);
+      border-radius: var(--m3-morph-radius);
+    }
+
+    &:active {
+      transform: scale(var(--m3-press-scale));
+      border-radius: var(--m3-morph-radius);
+    }
+
+    &.is-active {
+      background-color: var(--md-sys-color-primary-container);
+      color: var(--md-sys-color-on-primary-container);
+      border-radius: var(--m3-morph-radius);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--md-sys-color-primary);
+      outline-offset: 2px;
+    }
+  }
+
+  // Quartz darkmode & readermode SVGs use fill
+  .darkmode svg,
+  .readermode svg {
+    fill: currentColor;
+    stroke: none;
+    position: absolute;
+    left: calc(50% - 9px);
+    top: calc(50% - 9px);
+    width: 18px;
+    height: 18px;
+  }
+
+  // Explorer as M3 Navigation Drawer
+  .explorer {
+    margin-top: 0.25rem;
+
+    button.desktop-explorer {
+      padding: 0.35rem 0.65rem;
+      border-radius: var(--md-sys-shape-full);
+      color: var(--md-sys-color-on-surface-variant);
+      transition: background-color var(--m3-duration-fast) var(--m3-ease-standard);
+
+      h2 {
+        font-family: var(--m3-display-font);
+        font-size: 0.78rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--md-sys-color-on-surface-variant);
+      }
+
+      &:hover {
+        background-color: var(--md-sys-color-surface-container-high);
+      }
+    }
+
+    .explorer-content {
+      margin-top: 0.45rem;
+      padding-top: 0.35rem;
+      padding-right: 0.15rem;
+      border-top: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 35%, transparent);
+      scroll-padding-top: 0.5rem;
+
+      .folder-container {
+        padding: 0.32rem 0.6rem;
+        border-radius: var(--md-sys-shape-full);
+        font-family: var(--m3-display-font);
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--md-sys-color-on-surface);
+        transition:
+          background-color var(--m3-duration-fast) var(--m3-ease-standard),
+          color var(--m3-duration-fast) var(--m3-ease-standard);
+
+        &:hover {
+          background-color: var(--md-sys-color-surface-container-high);
+          color: var(--md-sys-color-primary);
+        }
+
+        .folder-icon {
+          color: var(--md-sys-color-primary);
+          margin-right: 0.4rem;
+        }
+      }
+
+      .folder-outer > ul {
+        border-left: 1.5px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 65%, transparent);
+        margin-left: 0.95rem;
+        padding-left: 0.55rem;
+      }
+
+      ul li > a {
+        display: flex;
+        align-items: center;
+        padding: 0.38rem 0.75rem;
+        margin: 0.1rem 0;
+        border-radius: var(--md-sys-shape-full);
+        font-size: 0.87rem;
+        font-weight: 500;
+        line-height: 1.35;
+        color: var(--md-sys-color-on-surface-variant);
+        opacity: 1;
+        background-color: transparent;
+        transition:
+          background-color var(--m3-duration-fast) var(--m3-ease-standard),
+          color var(--m3-duration-fast) var(--m3-ease-standard),
+          padding-left var(--m3-duration-fast) var(--m3-ease-spring);
+
+        &:hover {
+          background-color: var(--md-sys-color-surface-container-high);
+          color: var(--md-sys-color-on-surface);
+        }
+
+        &.active {
+          background-color: var(--md-sys-color-secondary-container);
+          color: var(--md-sys-color-on-secondary-container);
+          font-weight: 600;
+        }
+      }
+    }
+  }
+}
+
+// ============================================================================
+// Right Sidebar — M3 Tonal Cards (Local Graph, Table of Contents, Backlinks)
+// ============================================================================
+
+.sidebar.right {
+  gap: 0.9rem !important;
+
+  & > .graph,
+  & > .toc,
+  & > .backlinks {
+    background-color: var(--m3-card-bg);
+    border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 42%, transparent);
+    border-radius: 22px;
+    padding: 0.95rem 1rem;
+    box-sizing: border-box;
+    box-shadow: var(--md-sys-elevation-1);
+    transition:
+      background-color var(--m3-duration-medium) var(--m3-ease-standard),
+      border-color var(--m3-duration-medium) var(--m3-ease-standard);
+  }
+
+  & > .graph {
+    flex: 0 0 auto;
+  }
+
+  & > .toc {
+    flex: 1 1 0;
+    min-height: 140px;
+  }
+
+  & > .backlinks {
+    flex: 0 1 auto;
+    min-height: 0;
+    max-height: 220px;
+    display: flex;
+    flex-direction: column;
+
+    &:has(> ul:not(:has(li:not(.overflow-end)))) {
+      display: none;
+    }
+  }
+
+  .graph > h3,
+  .toc button.toc-header h3,
+  .backlinks > h3 {
+    font-family: var(--m3-display-font);
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--md-sys-color-on-surface-variant);
+    margin: 0;
+  }
+
+  .graph {
+    .graph-outer {
+      height: 210px;
+      margin: 0.65rem 0 0;
+      border-radius: 16px;
+      border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 50%, transparent);
+      background-color: var(--m3-sheet-bg);
+
+      .global-graph-icon {
+        width: 30px;
+        height: 30px;
+        margin: 0.4rem;
+        padding: 0.32rem;
+        border-radius: var(--md-sys-shape-full);
+        background-color: var(--md-sys-color-surface-container-high);
+        color: var(--md-sys-color-on-surface-variant);
+        opacity: 0.9;
+        transition:
+          background-color var(--m3-duration-fast) var(--m3-ease-standard),
+          color var(--m3-duration-fast) var(--m3-ease-standard),
+          transform var(--m3-duration-fast) var(--m3-ease-spring);
+
+        &:hover {
+          background-color: var(--md-sys-color-primary-container);
+          color: var(--md-sys-color-on-primary-container);
+          opacity: 1;
+          transform: scale(1.06);
+        }
+      }
+    }
+  }
+
+  .toc {
+    button.toc-header {
+      width: 100%;
+      justify-content: space-between;
+      padding: 0;
+
+      .fold {
+        width: 16px;
+        height: 16px;
+        color: var(--md-sys-color-on-surface-variant);
+      }
+    }
+
+    ul.toc-content.overflow {
+      margin: 0.6rem 0 0;
+
+      & > li > a {
+        display: block;
+        position: relative;
+        padding: 0.28rem 0.55rem 0.28rem 0.8rem;
+        border-radius: 10px;
+        font-size: 0.84rem;
+        line-height: 1.38;
+        font-weight: 500;
+        color: var(--md-sys-color-on-surface-variant);
+        opacity: 0.85;
+        transition:
+          background-color var(--m3-duration-fast) var(--m3-ease-standard),
+          color var(--m3-duration-fast) var(--m3-ease-standard),
+          opacity var(--m3-duration-fast) var(--m3-ease-standard);
+
+        &::before {
+          content: "";
+          position: absolute;
+          left: 0;
+          top: 50%;
+          width: 3px;
+          height: 0;
+          border-radius: 9999px;
+          background-color: var(--md-sys-color-primary);
+          transform: translateY(-50%);
+          transition: height var(--m3-duration-fast) var(--m3-ease-spring);
+        }
+
+        &:hover {
+          background-color: var(--md-sys-color-surface-container-high);
+          color: var(--md-sys-color-on-surface);
+          opacity: 1;
+        }
+
+        &.in-view {
+          background-color: transparent;
+          color: var(--md-sys-color-on-surface-variant);
+          font-weight: 500;
+          opacity: 0.78;
+        }
+
+        &.m3-toc-active {
+          background-color: color-mix(in srgb, var(--md-sys-color-secondary-container) 78%, transparent);
+          color: var(--md-sys-color-on-secondary-container);
+          font-weight: 650;
+          opacity: 1;
+
+          &::before {
+            height: 62%;
+          }
+        }
+      }
+    }
+  }
+
+  .backlinks {
+    ul.overflow {
+      margin: 0.55rem 0 0;
+
+      & > li > a {
+        display: block;
+        padding: 0.34rem 0.6rem;
+        border-radius: 12px;
+        font-size: 0.86rem;
+        font-weight: 500;
+        color: var(--md-sys-color-on-surface-variant);
+        background-color: transparent;
+        transition:
+          background-color var(--m3-duration-fast) var(--m3-ease-standard),
+          color var(--m3-duration-fast) var(--m3-ease-standard);
+
+        &:hover {
+          background-color: var(--md-sys-color-surface-container-high);
+          color: var(--md-sys-color-primary);
+        }
+      }
+    }
+  }
+}
+
+// ============================================================================
+// Footer
+// ============================================================================
+
+footer {
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 0.84rem;
+  opacity: 0.92;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+
+  p {
+    margin: 0.25rem 0;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  a {
+    color: var(--md-sys-color-primary);
+    font-weight: 600;
+  }
+}
+
+// ============================================================================
+// M3 Appearance Popover (Desktop) / Bottom Sheet (Mobile) & Connected Segmented Buttons
+// ============================================================================
+
+.m3-appearance-backdrop,
+.m3-toc-sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1050;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  background-color: transparent;
+  transition:
+    opacity var(--m3-duration-fast) var(--m3-ease-standard),
+    visibility var(--m3-duration-fast) var(--m3-ease-standard);
+
+  &.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+}
+
+.m3-appearance-sheet {
+  position: fixed;
+  width: 332px;
+  max-width: calc(100vw - 24px);
+  background-color: var(--md-sys-color-surface-container-lowest);
+  border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 65%, transparent);
+  border-radius: 26px;
+  box-shadow: var(--md-sys-elevation-4);
+  padding: 1rem 1.1rem 1.15rem;
+  box-sizing: border-box;
+  transform: translateY(-8px) scale(0.96);
+  transform-origin: top left;
+  transition:
+    transform var(--m3-duration-medium) var(--m3-ease-spring),
+    opacity var(--m3-duration-fast) var(--m3-ease-standard);
+}
+
+.m3-appearance-backdrop.is-open .m3-appearance-sheet {
+  transform: translateY(0) scale(1);
+}
+
+.m3-sheet-handle {
+  display: none;
+  justify-content: center;
+  padding: 0 0 0.65rem;
+
+  span {
+    width: 36px;
+    height: 4px;
+    border-radius: 9999px;
+    background-color: var(--md-sys-color-outline-variant);
+  }
+}
+
+.m3-sheet-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.m3-sheet-title-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.m3-sheet-title-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 11px;
+  background-color: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  svg {
+    width: 17px;
+    height: 17px;
+  }
+}
+
+.m3-sheet-title {
+  margin: 0 !important;
+  font-family: var(--m3-display-font);
+  font-size: 1.05rem !important;
+  font-weight: 700;
+  color: var(--md-sys-color-on-surface);
+  letter-spacing: -0.015em;
+}
+
+.m3-icon-close-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: none;
+  border-radius: var(--md-sys-shape-full);
+  background-color: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface-variant);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition:
+    background-color var(--m3-duration-fast) var(--m3-ease-standard),
+    color var(--m3-duration-fast) var(--m3-ease-standard),
+    border-radius var(--m3-duration-fast) var(--m3-ease-spring),
+    transform var(--m3-duration-fast) var(--m3-ease-spring);
+
+  svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  &:hover {
+    background-color: var(--md-sys-color-surface-container-highest);
+    color: var(--md-sys-color-on-surface);
+    border-radius: var(--m3-morph-radius);
+  }
+
+  &:active {
+    transform: scale(var(--m3-press-scale));
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--md-sys-color-primary);
+    outline-offset: 2px;
+  }
+}
+
+.m3-sheet-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.m3-pref-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.m3-pref-label {
+  font-family: var(--m3-display-font);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+// M3 Connected Segmented Button Group
+.m3-segmented-group {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3px;
+  padding: 3px;
+  border-radius: var(--md-sys-shape-full);
+  background-color: var(--md-sys-color-surface-container);
+  border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 50%, transparent);
+}
+
+.m3-seg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.28rem;
+  min-height: 36px;
+  padding: 0.25rem 0.45rem;
+  border: none;
+  border-radius: 9999px;
+  background-color: transparent;
+  color: var(--md-sys-color-on-surface-variant);
+  font-family: var(--m3-display-font);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background-color var(--m3-duration-fast) var(--m3-ease-standard),
+    color var(--m3-duration-fast) var(--m3-ease-standard),
+    border-radius var(--m3-duration-fast) var(--m3-ease-spring),
+    transform var(--m3-duration-fast) var(--m3-ease-spring);
+
+  .m3-seg-check {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition:
+      width var(--m3-duration-fast) var(--m3-ease-spring),
+      opacity var(--m3-duration-fast) var(--m3-ease-standard);
+
+    svg {
+      width: 13px;
+      height: 13px;
+      flex-shrink: 0;
+    }
+  }
+
+  &:hover:not(.is-selected) {
+    background-color: color-mix(in srgb, var(--md-sys-color-on-surface) 7%, transparent);
+    color: var(--md-sys-color-on-surface);
+  }
+
+  &:active {
+    transform: scale(var(--m3-press-scale));
+  }
+
+  &.is-selected {
+    background-color: var(--md-sys-color-secondary-container);
+    color: var(--md-sys-color-on-secondary-container);
+    box-shadow: var(--md-sys-elevation-1);
+
+    .m3-seg-check {
+      width: 14px;
+      opacity: 1;
+    }
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--md-sys-color-primary);
+    outline-offset: -2px;
+  }
+}
+
+.m3-pref-caption {
+  margin: 0.08rem 0 0 !important;
+  font-size: 0.76rem;
+  line-height: 1.38 !important;
+  color: var(--md-sys-color-outline);
+}
+
+// ============================================================================
+// M3 Mobile Floating Bottom Toolbar & Bottom Sheets (<= 800px)
+// ============================================================================
+
+.m3-mobile-dock {
+  display: none;
+}
+
+@media all and ($mobile) {
+  html {
+    scroll-padding-top: 4.25rem;
+  }
+
+  article :is(h1, h2, h3, h4, h5, h6)[id] {
+    scroll-margin-top: 4.25rem;
+  }
+
+  .page > #quartz-body {
+    padding: 0 0.65rem 5.75rem !important;
+  }
+
+  .page:not([data-frame="full-width"]):not([data-frame="minimal"]) > #quartz-body > main.center {
+    border-radius: 22px;
+    padding: 1.25rem 1.05rem 1.75rem;
+    margin-top: 0.35rem;
+  }
+
+  // Minimal Top App Bar on Mobile (Opaque surface so dense article text never bleeds behind brand mark)
+  .page > #quartz-body > .sidebar.left {
+    position: sticky;
+    top: 0;
+    z-index: 15;
+    background-color: var(--m3-workspace-bg);
+    padding: 0.65rem 0.25rem;
+    border-bottom: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 42%, transparent);
+    justify-content: space-between;
+
+    .page-title {
+      font-size: 1.2rem;
+      line-height: 1.2;
+      margin: 0;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    // Hide duplicate desktop toolbar icons on mobile (handled by the M3 Floating Bottom Dock),
+    // while keeping .search-container and .explorer-content mount points functional!
+    & > .flex-component {
+      gap: 0 !important;
+
+      .search > .search-button,
+      .darkmode,
+      .readermode,
+      .m3-tune-slot {
+        display: none;
+      }
+    }
+
+    // IMPORTANT: Keep .mobile-explorer visually hidden WITHOUT display:none so Quartz Explorer
+    // detects mobile mode (getComputedStyle !== "none") and defaults to collapsed on cold load!
+    .explorer {
+      flex: 0 0 auto;
+      order: 2;
+
+      & > .mobile-explorer {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        opacity: 0;
+        pointer-events: none;
+      }
+    }
+  }
+
+  // Mobile Explorer Full-Height M3 Modal Sheet
+  .explorer .explorer-content {
+    background-color: var(--md-sys-color-surface-container-low) !important;
+    padding-top: 0 !important;
+    border-radius: 0;
+
+    .mobile-explorer-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      padding: 0.9rem 1.1rem;
+      margin-bottom: 0.5rem;
+      background-color: var(--md-sys-color-surface-container-low);
+      border-bottom: 1px solid var(--md-sys-color-outline-variant);
+    }
+
+    .mobile-explorer-title {
+      font-family: var(--m3-display-font);
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--md-sys-color-on-surface);
+    }
+
+    .explorer-ul {
+      padding: 0.25rem 0.85rem 3rem;
+      box-sizing: border-box;
+
+      a,
+      .folder-container {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+      }
+    }
+  }
+
+  // Detached M3 Expressive Floating Bottom Toolbar (opaque tonal pill so icons stay crisp over text)
+  .m3-mobile-dock {
+    position: fixed;
+    left: 50%;
+    bottom: max(0.85rem, env(safe-area-inset-bottom, 0.85rem));
+    transform: translate(-50%, 0);
+    z-index: 45;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.28rem;
+    padding: 0.35rem 0.45rem;
+    border-radius: var(--md-sys-shape-full);
+    background-color: var(--md-sys-color-surface-container-high);
+    border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 75%, transparent);
+    box-shadow: var(--md-sys-elevation-4);
+    max-width: calc(100vw - 1.25rem);
+    transition:
+      transform var(--m3-duration-medium) var(--m3-ease-spring),
+      opacity var(--m3-duration-fast) var(--m3-ease-standard);
+
+    &.is-hidden {
+      transform: translate(-50%, calc(100% + 28px));
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .m3-dock-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: none;
+      border-radius: var(--md-sys-shape-full);
+      background-color: transparent;
+      color: var(--md-sys-color-on-surface-variant);
+      cursor: pointer;
+      flex-shrink: 0;
+      transition:
+        background-color var(--m3-duration-fast) var(--m3-ease-standard),
+        color var(--m3-duration-fast) var(--m3-ease-standard),
+        border-radius var(--m3-duration-fast) var(--m3-ease-spring),
+        transform var(--m3-duration-fast) var(--m3-ease-spring);
+
+      svg {
+        width: 20px;
+        height: 20px;
+      }
+
+      &:active {
+        transform: scale(var(--m3-press-scale));
+        border-radius: var(--m3-morph-radius);
+      }
+
+      &.is-active {
+        background-color: var(--md-sys-color-secondary-container);
+        color: var(--md-sys-color-on-secondary-container);
+        border-radius: var(--m3-morph-radius);
+      }
+
+      &.m3-dock-btn-primary {
+        width: 52px;
+        background-color: var(--md-sys-color-primary-container);
+        color: var(--md-sys-color-on-primary-container);
+
+        &:active {
+          border-radius: var(--m3-morph-radius);
+        }
+      }
+
+      &:focus-visible {
+        outline: 2px solid var(--md-sys-color-primary);
+        outline-offset: 2px;
+      }
+    }
+  }
+
+  // Appearance & TOC become true M3 Bottom Sheets on Mobile
+  .m3-appearance-backdrop,
+  .m3-toc-sheet-backdrop {
+    background-color: var(--md-sys-color-scrim);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+  }
+
+  .m3-appearance-sheet,
+  .m3-toc-sheet {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: auto;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 28px 28px 0 0;
+    border: none;
+    border-top: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 50%, transparent);
+    background-color: var(--md-sys-color-surface-container-low);
+    padding: 0.75rem 1.25rem max(1.5rem, env(safe-area-inset-bottom, 1.5rem));
+    box-sizing: border-box;
+    box-shadow: var(--md-sys-elevation-4);
+    transform: translateY(100%);
+    transform-origin: bottom center;
+    transition: transform var(--m3-duration-medium) var(--m3-ease-spring-soft);
+
+    .m3-sheet-handle {
+      display: flex;
+    }
+  }
+
+  .m3-appearance-backdrop.is-open .m3-appearance-sheet,
+  .m3-toc-sheet-backdrop.is-open .m3-toc-sheet {
+    transform: translateY(0);
+  }
+
+  .m3-toc-sheet {
+    max-height: 72dvh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .m3-toc-sheet-list {
+    list-style: none;
+    margin: 0;
+    padding: 0.25rem 0 0.5rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+
+    li {
+      margin: 0;
+
+      &.depth-1 {
+        padding-left: 0.9rem;
+      }
+      &.depth-2 {
+        padding-left: 1.7rem;
+      }
+      &.depth-3,
+      &.depth-4 {
+        padding-left: 2.4rem;
+      }
+    }
+
+    a {
+      display: block;
+      padding: 0.55rem 0.75rem;
+      border-radius: 14px;
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--md-sys-color-on-surface-variant);
+      text-decoration: none;
+
+      &:hover,
+      &:active {
+        background-color: var(--md-sys-color-secondary-container);
+        color: var(--md-sys-color-on-secondary-container);
+      }
+    }
+  }
+
+  // Hide mobile floating dock while full-screen mobile Explorer drawer is open
+  body:has(.explorer:not(.collapsed)) .m3-mobile-dock {
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+
+  // Right sidebar (Graph + Backlinks below content on mobile)
+  .page > #quartz-body > .sidebar.right {
+    margin-top: 0.9rem;
+    gap: 0.75rem !important;
+  }
+}
+
+// ============================================================================
+// Reader Mode Exit Extended FAB & Focus Chrome Hiding
+// ============================================================================
+
+.reader-mode-exit-pill {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 40;
+  display: none;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0 1.15rem;
+  border: 1px solid transparent;
+  border-radius: var(--md-sys-shape-full);
+  background-color: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  font-family: var(--m3-display-font);
+  font-size: 0.88rem;
+  font-weight: 600;
+  box-shadow: var(--md-sys-elevation-3);
+  cursor: pointer;
+  transition:
+    background-color var(--m3-duration-fast) var(--m3-ease-standard),
+    border-radius var(--m3-duration-fast) var(--m3-ease-spring),
+    transform var(--m3-duration-fast) var(--m3-ease-spring);
+
+  &:hover {
+    filter: brightness(0.96);
+    border-radius: 16px;
+    transform: translateY(var(--m3-hover-lift));
+  }
+
+  &:active {
+    transform: scale(var(--m3-press-scale));
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--md-sys-color-primary);
+    outline-offset: 2px;
+  }
+}
+
+:root[reader-mode="on"] {
+  .reader-mode-exit-pill {
+    display: inline-flex;
+  }
+
+  .sidebar-toggle-btn,
+  .sidebar-collapsed-utils,
+  .sidebar-resize-handle,
+  .m3-mobile-dock,
+  .mobile-toc,
+  .m3-sections-toolbar {
+    opacity: 0 !important;
+    pointer-events: none !important;
+    visibility: hidden !important;
+  }
+
+  .mobile-toc,
+  .m3-sections-toolbar {
+    display: none !important;
+  }
+
+  @media all and ($desktop) {
+    .page:not([data-frame="full-width"]):not([data-frame="minimal"]) > #quartz-body {
+      --left-col: 0px;
+      --right-col: 0px;
+
+      & > .sidebar.left,
+      & > .sidebar.right {
+        width: 0;
+        min-width: 0;
+        padding: 0;
+        overflow: hidden;
+        visibility: hidden;
+        pointer-events: none;
+        opacity: 0;
+      }
+
+      & > main.center {
+        min-width: 0;
+        max-width: 900px;
+        width: 100%;
+        margin-inline: auto;
+        padding-top: 3.5rem;
+
+        & > .page-header,
+        & > article,
+        & > .page-footer {
+          max-width: 760px;
+          margin-inline: auto;
+        }
+      }
+
+      & > footer {
+        max-width: 860px;
+        margin-inline: auto;
+      }
+    }
+  }
+
+  @media all and ($tablet) {
+    .page:not([data-frame="full-width"]):not([data-frame="minimal"]) > #quartz-body {
+      --left-col: 0px;
+
+      & > .sidebar.left,
+      & > .sidebar.right {
+        display: none;
+      }
+
+      & > main.center {
+        max-width: 820px;
+        width: 100%;
+        margin-inline: auto;
+        padding-top: 3.75rem;
+      }
+    }
+  }
+
+  @media all and ($mobile) {
+    .page > #quartz-body > .sidebar.left {
+      display: none;
+    }
+
+    .page:not([data-frame="full-width"]):not([data-frame="minimal"]) > #quartz-body > main.center {
+      padding-top: 4.35rem;
+    }
+  }
+}
+
+// Hide floating chrome while any full-screen modal, lightbox, or sheet is active
+body:has(.search-container.active, .global-graph-outer.active, #mermaid-container.active),
+body.m3-lightbox-open,
+body.m3-sheet-open,
+body.m3-toc-open {
+  .sidebar-toggle-btn,
+  .sidebar-collapsed-utils,
+  .reader-mode-exit-pill,
+  .m3-mobile-dock {
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+}
+
+// ============================================================================
+// M3 Expressive Modals — Search, Global Graph, Mermaid Lightbox, Image Lightbox
+// ============================================================================
+
+.modal-close-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: none;
+  border-radius: var(--md-sys-shape-full);
+  background-color: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface-variant);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition:
+    background-color var(--m3-duration-fast) var(--m3-ease-standard),
+    color var(--m3-duration-fast) var(--m3-ease-standard),
+    border-radius var(--m3-duration-fast) var(--m3-ease-spring),
+    transform var(--m3-duration-fast) var(--m3-ease-spring);
+
+  &:hover {
+    background-color: var(--md-sys-color-secondary-container);
+    color: var(--md-sys-color-on-secondary-container);
+    border-radius: var(--m3-morph-radius);
+  }
+
+  &:active {
+    transform: scale(var(--m3-press-scale));
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--md-sys-color-primary);
+    outline-offset: 2px;
+  }
+}
+
+// Search Modal (M3 Expressive Pill Bar + 28px Results Dialog)
+.search > .search-container {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
+  contain: none;
+  background-color: var(--md-sys-color-scrim);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+
+  & > .search-space {
+    width: min(74%, 980px);
+    margin-top: 9vh;
+
+    @media (max-width: 1200px) {
+      width: 92%;
+    }
+
+    @media all and ($mobile) {
+      width: calc(100% - 1.25rem);
+      margin-top: 1rem;
+    }
+
+    .search-prompt {
+      position: relative;
+
+      & > input.search-bar {
+        border: 1.5px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 70%, transparent);
+        background-color: var(--md-sys-color-surface-container-lowest);
+        color: var(--md-sys-color-on-surface);
+        border-radius: var(--md-sys-shape-full);
+        padding: 0.85rem 3.5rem 0.85rem 1.4rem;
+        font-family: var(--m3-body-font);
+        font-size: 1.05rem;
+        margin-bottom: 1rem;
+        box-shadow: var(--md-sys-elevation-4);
+        transition: border-color var(--m3-duration-fast) var(--m3-ease-standard);
+
+        &:focus {
+          border-color: var(--md-sys-color-primary);
+        }
+      }
+
+      .search-close-btn {
+        position: absolute;
+        top: 0.42rem;
+        right: 0.45rem;
+        z-index: 5;
+        width: 38px;
+        height: 38px;
+        background-color: var(--md-sys-color-surface-container);
+      }
+
+      & > .search-layout,
+      & > .search-preview {
+        border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 60%, transparent);
+        background-color: var(--md-sys-color-surface-container-lowest);
+        border-radius: 26px;
+        box-shadow: var(--md-sys-elevation-4);
+        overflow: hidden;
+      }
+
+      @media not ($mobile) {
+        & > .search-layout {
+          border-top-right-radius: 0;
+          border-bottom-right-radius: 0;
+        }
+        & > .search-preview {
+          border-top-left-radius: 0;
+          border-bottom-left-radius: 0;
+          border-left: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 45%, transparent);
+        }
+      }
+    }
+  }
+
+  .search-layout > .results-container {
+    padding: 0.45rem;
+
+    .result-card {
+      border-bottom: none;
+      border-radius: 16px;
+      padding: 0.85rem 1rem;
+      margin-bottom: 0.2rem;
+      transition:
+        background-color var(--m3-duration-fast) var(--m3-ease-standard),
+        transform var(--m3-duration-fast) var(--m3-ease-spring);
+
+      &:hover,
+      &:focus,
+      &.focus {
+        background-color: var(--md-sys-color-secondary-container);
+
+        & > h3 {
+          color: var(--md-sys-color-on-secondary-container);
+        }
+      }
+
+      & > h3 {
+        font-family: var(--m3-display-font);
+        font-size: 0.98rem;
+        font-weight: 700;
+        color: var(--md-sys-color-primary);
+      }
+
+      & > p.card-description {
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+    }
+  }
+}
+
+// Global Graph Modal (28px M3 Dialog)
+.graph > .global-graph-outer {
+  background-color: var(--md-sys-color-scrim);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+
+  & > .global-graph-container {
+    overflow: hidden;
+    border-radius: var(--md-sys-shape-xl);
+    border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 60%, transparent);
+    background-color: var(--m3-sheet-bg);
+    box-shadow: var(--md-sys-elevation-4);
+  }
+
+  & > .graph-close-btn {
+    position: fixed;
+    top: calc(10vh + 0.75rem);
+    right: calc(10vw + 0.75rem);
+    z-index: 10001;
+  }
+
+  & > .global-graph-hint {
+    position: fixed;
+    bottom: calc(10vh + 0.85rem);
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10001;
+    padding: 0.35rem 0.9rem;
+    border-radius: var(--md-sys-shape-full);
+    background-color: var(--md-sys-color-inverse-surface);
+    color: var(--md-sys-color-inverse-on-surface);
+    font-family: var(--m3-display-font);
+    font-size: 0.76rem;
+    font-weight: 500;
+    white-space: nowrap;
+    pointer-events: none;
+    box-shadow: var(--md-sys-elevation-2);
+  }
+
+  @media all and ($mobile) {
+    & > .global-graph-container {
+      width: calc(100vw - 1.25rem);
+      height: 76dvh;
+      border-radius: 24px;
+    }
+
+    & > .graph-close-btn {
+      top: calc(12dvh + 0.65rem);
+      right: 1.25rem;
+    }
+
+    & > .global-graph-hint {
+      bottom: calc(12dvh + 0.75rem);
+    }
+  }
+}
+
+// Mermaid Lightbox (28px M3 Dialog + Close Button)
+.mermaid-diagram #mermaid-container {
+  position: fixed;
+  inset: 0;
+  z-index: 1050;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  box-sizing: border-box;
+  background-color: var(--md-sys-color-scrim);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+
+  &.active {
+    display: flex !important;
+  }
+}
+
+.mermaid-diagram #mermaid-space {
+  position: relative;
+  display: block;
+  width: min(92vw, 1100px);
+  height: min(82dvh, 760px);
+  padding: 0;
+  box-sizing: border-box;
+  border-radius: var(--md-sys-shape-xl);
+  border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 60%, transparent);
+  background-color: var(--md-sys-color-surface-container-lowest);
+  box-shadow: var(--md-sys-elevation-4);
+  overflow: hidden;
+
+  .mermaid-content {
+    display: inline-block;
+    transform-origin: 0 0;
+
+    svg {
+      display: block;
+      max-width: min(84vw, 980px);
+      max-height: 70dvh;
+      width: auto;
+      height: auto;
+    }
+  }
+
+  .mermaid-close-btn {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    z-index: 10;
+  }
+}
+
+.mobile-explorer-header {
+  display: none;
+}
+
+// Click-to-Zoom M3 Image Lightbox
+.m3-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  box-sizing: border-box;
+  background-color: var(--md-sys-color-scrim);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity var(--m3-duration-fast) var(--m3-ease-standard),
+    visibility var(--m3-duration-fast) var(--m3-ease-standard);
+
+  &.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+
+    .m3-lightbox-surface {
+      transform: scale(1);
+    }
+  }
+}
+
+.m3-lightbox-surface {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(94vw, 1120px);
+  max-height: 90dvh;
+  background-color: var(--md-sys-color-surface-container-lowest);
+  border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 60%, transparent);
+  border-radius: var(--md-sys-shape-xl);
+  box-shadow: var(--md-sys-elevation-4);
+  overflow: hidden;
+  transform: scale(0.95);
+  transition: transform var(--m3-duration-medium) var(--m3-ease-spring);
+}
+
+.m3-lightbox-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  padding: 0.7rem 0.9rem;
+  background-color: var(--md-sys-color-surface-container-low);
+  border-bottom: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 45%, transparent);
+}
+
+.m3-lightbox-zoom-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  height: 34px;
+  padding: 0 0.85rem;
+  border: none;
+  border-radius: var(--md-sys-shape-full);
+  background-color: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+  font-family: var(--m3-display-font);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    filter var(--m3-duration-fast) var(--m3-ease-standard),
+    border-radius var(--m3-duration-fast) var(--m3-ease-spring);
+
+  svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  &:hover {
+    filter: brightness(0.96);
+    border-radius: var(--m3-morph-radius);
+  }
+}
+
+.m3-lightbox-stage {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  padding: 1.25rem;
+  background-color: var(--md-sys-color-surface-container-lowest);
+
+  .m3-lightbox-img {
+    max-width: 100%;
+    max-height: 68dvh;
+    width: auto;
+    height: auto;
+    margin: 0;
+    border-radius: 16px;
+    cursor: zoom-in;
+    filter: none !important;
+    transition: transform var(--m3-duration-medium) var(--m3-ease-spring);
+  }
+
+  &.is-zoomed {
+    align-items: flex-start;
+    justify-content: flex-start;
+
+    .m3-lightbox-img {
+      max-width: none;
+      max-height: none;
+      width: 155%;
+      cursor: zoom-out;
+    }
+  }
+}
+
+.m3-lightbox-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.75rem 1.15rem;
+  background-color: var(--md-sys-color-surface-container-low);
+  border-top: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 45%, transparent);
+}
+
+.m3-lightbox-caption {
+  margin: 0 !important;
+  font-size: 0.86rem;
+  line-height: 1.45 !important;
+  color: var(--md-sys-color-on-surface-variant);
+  flex: 1;
+  min-width: 200px;
+}
+
+.m3-lightbox-hint {
+  font-family: var(--m3-display-font);
+  font-size: 0.75rem;
+  color: var(--md-sys-color-outline);
+  white-space: nowrap;
+}
+
+// ============================================================================
+// Hover Popovers (M3 Expressive Surface Card)
+// ============================================================================
+
+.popover .popover-inner {
+  border-radius: 20px !important;
+  border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 65%, transparent) !important;
+  background-color: var(--md-sys-color-surface-container-lowest) !important;
+  box-shadow: var(--md-sys-elevation-3) !important;
+}
+
+.popover .popover-inner,
+.search .search-preview > .preview-container {
+  .breadcrumb-container,
+  .note-properties,
+  .content-meta,
+  .tags,
+  .mobile-toc,
+  .m3-sections-toolbar,
+  .m3-home-dashboard {
+    display: none;
+  }
+
+  h1.article-title {
+    font-size: 1.35rem;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+  }
+}
+
+// ============================================================================
+// M3 Snackbar / Toast
+// ============================================================================
+
+.m3-snackbar {
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  z-index: 1200;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--md-sys-shape-full);
+  background-color: var(--md-sys-color-inverse-surface);
+  color: var(--md-sys-color-inverse-on-surface);
+  font-family: var(--m3-display-font);
+  font-size: 0.86rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  box-shadow: var(--md-sys-elevation-3);
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, 16px) scale(0.94);
+  transition:
+    opacity var(--m3-duration-fast) var(--m3-ease-standard),
+    transform var(--m3-duration-medium) var(--m3-ease-spring);
+
+  &.is-visible {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+
+  @media all and ($mobile) {
+    bottom: 5.4rem;
+    max-width: calc(100vw - 2rem);
+  }
+}
+
+// ============================================================================
+// M3 Expressive 404 Page
+// ============================================================================
+
+.not-found-page {
+  display: flex;
+  justify-content: center;
+  padding: 2.5rem 0 3.5rem;
+
+  .not-found-card {
+    width: 100%;
+    max-width: 34rem;
+    padding: 2.5rem 2.25rem;
+    border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 50%, transparent);
+    border-radius: var(--md-sys-shape-xl);
+    background-color: var(--md-sys-color-surface-container-low);
+    text-align: center;
+    box-shadow: var(--md-sys-elevation-1);
+  }
+
+  .not-found-code {
+    margin: 0 0 0.35rem;
+    font-family: var(--m3-display-font);
+    font-size: 4rem;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    font-variation-settings: "ROND" 100;
+    background: linear-gradient(135deg, var(--md-sys-color-primary), var(--md-sys-color-tertiary));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  h1 {
+    margin: 0.25rem 0 0.65rem;
+    font-family: var(--m3-display-font);
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: var(--md-sys-color-on-surface);
+  }
+
+  .not-found-message {
+    margin: 0 0 1.65rem;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  .not-found-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.7rem;
+  }
+
+  .not-found-home-btn,
+  .not-found-search-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 1.35rem;
+    border-radius: var(--md-sys-shape-full);
+    font-family: var(--m3-display-font);
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition:
+      background-color var(--m3-duration-fast) var(--m3-ease-standard),
+      border-radius var(--m3-duration-fast) var(--m3-ease-spring),
+      transform var(--m3-duration-fast) var(--m3-ease-spring);
+
+    &:hover {
+      border-radius: var(--m3-morph-radius);
+      transform: translateY(var(--m3-hover-lift));
+    }
+
+    &:active {
+      transform: scale(var(--m3-press-scale));
+    }
+  }
+
+  .not-found-home-btn {
+    background-color: var(--md-sys-color-primary);
+    border: none;
+    color: var(--md-sys-color-on-primary);
+
+    &:hover {
+      background-color: var(--md-sys-color-primary-hover);
+      color: var(--md-sys-color-on-primary);
+    }
+  }
+
+  .not-found-search-btn {
+    background-color: var(--md-sys-color-secondary-container);
+    border: none;
+    color: var(--md-sys-color-on-secondary-container);
+
+    &:hover {
+      filter: brightness(0.96);
+    }
+  }
+}
+
+// Backlinks Overflow Fade Fix
+ul.overflow.gradient-active:not([data-scrollable="true"]),
+ol.overflow.gradient-active:not([data-scrollable="true"]) {
+  mask-image: none;
+  -webkit-mask-image: none;
+}
+
+ul.overflow.gradient-active[data-scrollable="true"],
+ol.overflow.gradient-active[data-scrollable="true"] {
+  mask-image: linear-gradient(to bottom, black calc(100% - min(36px, 30%)), transparent 100%);
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    black calc(100% - min(36px, 30%)),
+    transparent 100%
+  );
+}

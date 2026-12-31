@@ -51,6 +51,8 @@ const HOME_ICON = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16
 
 const SEARCH_ICON = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>`
 
+const TUNE_ICON = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M2 14h4"/><path d="M10 8h4"/><path d="M18 16h4"/></svg>`
+
 const THEME_ICON = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>`
 
 const storedWidths: Record<Side, number> = {
@@ -261,6 +263,9 @@ function createResizeHandle(side: Side, sidebar: HTMLElement): () => void {
   const stopDrag = () => {
     if (!dragging) return
     dragging = false
+    window.removeEventListener("pointermove", onPointerMove)
+    window.removeEventListener("pointerup", stopDrag)
+    window.removeEventListener("pointercancel", stopDrag)
     if (activePointerId !== null && handle.hasPointerCapture(activePointerId)) {
       try {
         handle.releasePointerCapture(activePointerId)
@@ -284,6 +289,9 @@ function createResizeHandle(side: Side, sidebar: HTMLElement): () => void {
     startX = e.clientX
     startWidth = sidebar.getBoundingClientRect().width || getAppliedWidth(side)
     document.documentElement.setAttribute("data-sidebar-resizing", side)
+    window.addEventListener("pointermove", onPointerMove)
+    window.addEventListener("pointerup", stopDrag)
+    window.addEventListener("pointercancel", stopDrag)
     try {
       handle.setPointerCapture(e.pointerId)
     } catch {}
@@ -395,6 +403,20 @@ function createCollapsedUtilities(container: HTMLElement): () => void {
   searchBtn.addEventListener("click", onSearchClick)
   bar.appendChild(searchBtn)
 
+  const tuneBtn = document.createElement("button")
+  tuneBtn.type = "button"
+  tuneBtn.className = "sidebar-util-btn m3-tune-trigger"
+  tuneBtn.setAttribute("aria-label", "Display & feel settings")
+  tuneBtn.setAttribute("aria-expanded", "false")
+  tuneBtn.title = "Display & feel"
+  tuneBtn.innerHTML = TUNE_ICON
+  const onTuneClick = (e: MouseEvent) => {
+    e.stopPropagation()
+    document.dispatchEvent(new CustomEvent("m3:toggle-appearance", { detail: { anchor: tuneBtn } }))
+  }
+  tuneBtn.addEventListener("click", onTuneClick)
+  bar.appendChild(tuneBtn)
+
   const themeBtn = document.createElement("button")
   themeBtn.type = "button"
   themeBtn.className = "sidebar-util-btn"
@@ -411,6 +433,7 @@ function createCollapsedUtilities(container: HTMLElement): () => void {
 
   return () => {
     searchBtn.removeEventListener("click", onSearchClick)
+    tuneBtn.removeEventListener("click", onTuneClick)
     themeBtn.removeEventListener("click", onThemeClick)
     bar.remove()
   }

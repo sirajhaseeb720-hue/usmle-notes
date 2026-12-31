@@ -326,8 +326,15 @@ function setupBrokenLinks(): () => void {
   const cleanups: Array<() => void> = []
 
   for (const link of document.querySelectorAll<HTMLAnchorElement>("a.internal.broken")) {
+    const rawHref = link.getAttribute("href")
+    if (rawHref) {
+      link.dataset.unpublishedHref = rawHref
+      link.removeAttribute("href")
+    }
+    link.setAttribute("role", "link")
     link.setAttribute("title", "Note not yet published")
     link.setAttribute("aria-disabled", "true")
+    link.setAttribute("tabindex", "-1")
     link.dataset.routerIgnore = "true"
     link.dataset.noPopover = "true"
 
@@ -361,6 +368,10 @@ function setupNotFoundSearchButton(): () => void {
 function setupSiteEnhancements() {
   const rootEl = document.getElementById("quartz-root")
   const cleanups: Array<() => void> = []
+
+  if (mobileMql.matches) {
+    closeMobileExplorer()
+  }
 
   if (rootEl) {
     cleanups.push(setupReaderModeExit(rootEl))

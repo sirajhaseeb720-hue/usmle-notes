@@ -9,7 +9,14 @@ const KEYS = {
   rightWidth: "quartz-sidebar-right-width",
   leftCollapsed: "quartz-sidebar-left-collapsed",
   rightCollapsed: "quartz-sidebar-right-collapsed",
+  readingStyle: "m3-reading-style",
+  motionStyle: "m3-motion-style",
+  textSize: "m3-text-size",
 }
+
+const VALID_READING = new Set(["focus", "balanced", "textbook"])
+const VALID_MOTION = new Set(["calm", "tactile", "expressive"])
+const VALID_TEXT_SIZE = new Set(["small", "default", "large"])
 
 function parseWidth(raw: string | null, min: number, max: number, fallback: number): number {
   if (!raw) return fallback
@@ -42,6 +49,24 @@ try {
   if (localStorage.getItem(KEYS.rightCollapsed) === "true") {
     root.setAttribute("data-right-sidebar", "collapsed")
   }
+
+  const savedReading = localStorage.getItem(KEYS.readingStyle)
+  root.setAttribute(
+    "data-reading-style",
+    savedReading && VALID_READING.has(savedReading) ? savedReading : "balanced",
+  )
+
+  const savedMotion = localStorage.getItem(KEYS.motionStyle)
+  root.setAttribute(
+    "data-motion-style",
+    savedMotion && VALID_MOTION.has(savedMotion) ? savedMotion : "tactile",
+  )
+
+  const savedTextSize = localStorage.getItem(KEYS.textSize)
+  root.setAttribute(
+    "data-text-size",
+    savedTextSize && VALID_TEXT_SIZE.has(savedTextSize) ? savedTextSize : "default",
+  )
 } catch {
   // Ignore storage errors (e.g. private browsing restrictions)
 }
