@@ -5,11 +5,20 @@ publish: true
 
 High-yield **USMLE & medical study notes**, organized by discipline with comparison tables, clinical vignettes, flowcharts, and self-test questions.
 
-## Browse by Subject
+## High-Yield General Principles
 
-- **[[Pharmacology/index|Pharmacology]]** — [[Cephalosporins]]
-- **[[Microbiology/index|Microbiology]]** — [[Staphylococcus aureus]], [[Staphylococcus epidermidis]], [[Staphylococcus saprophyticus]], [[Malaria (Plasmodium spp.)]]
-- **[[Neurology/index|Neurology]]** — [[Trigeminal Nerve (CN V)]]
+### [[General Principles/Microbiology/index|Microbiology]]
+- **[[General Principles/Microbiology/Clinical Bacteriology/index|Clinical Bacteriology]]** — [[Staphylococcus aureus]], [[Staphylococcus epidermidis]], [[Staphylococcus saprophyticus]]
+- **[[General Principles/Microbiology/Parasitology/index|Parasitology]]** — [[Malaria (Plasmodium spp.)]]
+- **[[General Principles/Microbiology/Antimicrobials/index|Antimicrobials]]** — [[Cephalosporins]]
+
+## High-Yield Organ Systems
+
+### [[Organ Systems/Neurology and Special Senses/index|Neurology and Special Senses]]
+- **[[Organ Systems/Neurology and Special Senses/Anatomy and Physiology/index|Anatomy and Physiology]]** — [[Trigeminal Nerve (CN V)]]
+
+## Medical School & Clinical Rotations
+
 - **[[Forensic Medicine/index|Forensic Medicine]]** — [[General Toxicology]], [[Diagnosing a Case of Poisoning]], [[Gastric Lavage]]
 - **[[DCH/index|DCH]]** — [[DCH OSPE Notes]], [[Community Medicine DCH Notes]]
 - **[[Clinical Skills/index|Clinical Skills]]** — [[Wound Dressing]]
