@@ -29,7 +29,7 @@ publish: true
 > [!abstract] High-Yield Snapshot
 > **Bactericidal β-lactam** cell wall synthesis inhibitors that are **less susceptible to penicillinases** than penicillins.
 > Organized into **5 generations** based on antimicrobial spectrum: advancing from **1st → 3rd generation** progressively ==expands Gram ⊝ coverage== (and adds **CNS penetration** at 3rd gen); **4th generation (cefepime)** combines broad Gram ⊕ and Gram ⊝ including ***Pseudomonas***; **5th generation (ceftaroline)** uniquely adds ==**MRSA**== (but loses *Pseudomonas*).
-> **1st–4th generations all miss LAME:** ***L**isteria*, **A**typicals, **M**RSA, and **E**nterococci.
+> **1st–4th generations all miss LAME:** *__L__isteria*, **A**typicals, **M**RSA, and **E**nterococci.
 
 ---
 
@@ -66,7 +66,7 @@ graph LR
 ## Detailed Differences & Clinical Uses by Generation
 
 ### 1st Generation — *Cefazolin (IV), Cephalexin (PO)*
-- **Mnemonic:** **⊕ PEcK** — Gram ⊕ cocci (*[[Staphylococcus aureus|MSSA]]*, *Streptococcus pyogenes*, *S. pneumoniae*) + ***P**roteus mirabilis*, ***E**. coli*, ***K**lebsiella pneumoniae*.
+- **Mnemonic:** **⊕ PEcK** — Gram ⊕ cocci (*[[Staphylococcus aureus|MSSA]]*, *Streptococcus pyogenes*, *S. pneumoniae*) + *__P__roteus mirabilis*, *__E__. coli*, *__K__lebsiella pneumoniae*.
 - **Clinical uses:**
   - **Surgical prophylaxis:** IV **cefazolin** given prior to incision is the drug of choice to prevent ***S. aureus*** surgical site infections.
   - **Skin & soft tissue infections:** Cellulitis, impetigo, and abscesses caused by MSSA or *S. pyogenes* (oral **cephalexin** for mild outpatient cases; IV **cefazolin** for severe MSSA infections including bacteremia/endocarditis — better tolerated than nafcillin).
@@ -76,7 +76,7 @@ graph LR
 ### 2nd Generation — *Cefuroxime, Cefaclor | Cephamycins: Cefoxitin, Cefotetan*
 - **Mnemonics:**
   - Drugs: *"2nd graders wear **fake** (cefaclor) **fox** (cefoxitin) **fur** (cefuroxime) to **tea** (cefotetan) parties."*
-  - Coverage: **⊕ HENS PEcK** — adds ***H**. influenzae*, ***E**nterobacter*, ***N**eisseria*, ***S**erratia* to 1st-gen coverage (slightly weaker anti-staphylococcal activity than 1st gen).
+  - Coverage: **⊕ HENS PEcK** — adds *__H__. influenzae*, *__E__nterobacter*, *__N__eisseria*, *__S__erratia* to 1st-gen coverage (slightly weaker anti-staphylococcal activity than 1st gen).
 - **Critical Subgroup Split (High-Yield Distinction):**
   - **True 2nd-generation agents (*cefuroxime*, *cefaclor*, *cefprozil*):** Active against β-lactamase–producing ***H. influenzae*** and ***Moraxella catarrhalis*** (NOT *B. fragilis* or *Serratia*).
     - *Uses:* **Otitis media, sinusitis, lower respiratory tract infections / CAP** (oral cefuroxime axetil or IV cefuroxime).

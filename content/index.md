@@ -3,11 +3,16 @@ title: USMLE Notes
 publish: true
 ---
 
-Welcome to my **USMLE Notes** digital garden.
+High-yield **USMLE & medical study notes**, organized by discipline with comparison tables, clinical vignettes, flowcharts, and self-test questions.
 
-## How to Publish Any Note
+## Browse by Subject
 
-1. Open any note in Obsidian (keep it in its existing folder!).
-2. Press `Cmd + ;` (or click **Add property** at the top of the note) to add a property named `publish`.
-3. Set its type to **Checkbox** and toggle it **on** (`publish: true`).
-4. Run `npm run sync` (or `npm run preview`) in the site project—only notes with `publish: true` and their embedded attachments are copied to the website.
+- **[[Pharmacology/index|Pharmacology]]** — [[Cephalosporins]]
+- **[[Microbiology/index|Microbiology]]** — [[Staphylococcus aureus]], [[Staphylococcus epidermidis]], [[Staphylococcus saprophyticus]], [[Malaria (Plasmodium spp.)]]
+- **[[Neurology/index|Neurology]]** — [[Trigeminal Nerve (CN V)]]
+- **[[Forensic Medicine/index|Forensic Medicine]]** — [[General Toxicology]], [[Diagnosing a Case of Poisoning]], [[Gastric Lavage]]
+- **[[DCH/index|DCH]]** — [[DCH OSPE Notes]], [[Community Medicine DCH Notes]]
+- **[[Clinical Skills/index|Clinical Skills]]** — [[Wound Dressing]]
+
+> [!tip] Quick Navigation
+> Press `⌘K` (`Ctrl+K`) anywhere to search notes, `⌘\` (`Ctrl+\`) to toggle the left sidebar, or `⌘⇧\` (`Ctrl+Shift+\`) to toggle the right sidebar.
