@@ -20,6 +20,7 @@ type ReadingStyle = "focus" | "balanced" | "textbook"
 type MotionStyle = "calm" | "tactile" | "expressive"
 type TextSize = "small" | "default" | "large"
 type PaletteId =
+  | "mono-red"
   | "ocean-ember"
   | "sand-teal"
   | "arctic-signal"
@@ -37,6 +38,12 @@ interface PaletteDefinition {
 }
 
 const COLOR_PALETTES: readonly PaletteDefinition[] = [
+  {
+    id: "mono-red",
+    name: "Monochrome Red",
+    polarity: "dark",
+    swatches: ["#121212", "#262626", "#e5e5e5", "#e62e2e"],
+  },
   {
     id: "ocean-ember",
     name: "Ocean Ember",
@@ -87,7 +94,7 @@ const COLOR_PALETTES: readonly PaletteDefinition[] = [
   },
 ]
 
-const DEFAULT_PALETTE: PaletteId = "ocean-ember"
+const DEFAULT_PALETTE: PaletteId = "mono-red"
 
 const PREF_KEYS = {
   reading: "m3-reading-style",

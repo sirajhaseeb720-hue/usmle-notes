@@ -19,6 +19,7 @@ const VALID_READING = new Set(["focus", "balanced", "textbook"])
 const VALID_MOTION = new Set(["calm", "tactile", "expressive"])
 const VALID_TEXT_SIZE = new Set(["small", "default", "large"])
 const VALID_PALETTES = new Set([
+  "mono-red",
   "ocean-ember",
   "sand-teal",
   "arctic-signal",
@@ -82,7 +83,7 @@ try {
 
   const savedPalette = localStorage.getItem(KEYS.palette)
   const activePalette =
-    savedPalette && VALID_PALETTES.has(savedPalette) ? savedPalette : "ocean-ember"
+    savedPalette && VALID_PALETTES.has(savedPalette) ? savedPalette : "mono-red"
   const palettePolarity = LIGHT_PALETTES.has(activePalette) ? "light" : "dark"
   root.setAttribute("data-palette", activePalette)
   root.setAttribute("saved-theme", palettePolarity)

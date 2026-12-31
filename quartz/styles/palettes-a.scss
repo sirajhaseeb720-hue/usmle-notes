@@ -1,15 +1,134 @@
 // ============================================================================
-// Fixed Theme Palettes A (Ocean Ember · Sand Teal · Arctic Signal · Crimson Noir)
+// Fixed Theme Palettes A (Monochrome Red · Ocean Ember · Sand Teal · Arctic Signal · Crimson Noir)
 // Each palette is completely self-contained and fixed to its innate polarity.
 // Specificity uses :root[saved-theme][data-palette="..."] (0,2,0+) to override
 // Quartz's built-in :root[saved-theme="dark"] rules reliably.
 // ============================================================================
 
 // ----------------------------------------------------------------------------
-// 1. Ocean Ember (Innate Dark — Default Fallback)
-// Swatches: #157a7a (41%) · #0b4352 (26%) · #0f1c38 (18%) · #fa932c (15%)
+// 0. Monochrome Red (Innate Dark — Default Fallback)
+// Swatches: #121212 (41%) · #262626 (26%) · #e5e5e5 (18%) · #e62e2e (15%)
 // ----------------------------------------------------------------------------
 :root,
+:root[data-palette="mono-red"],
+:root[saved-theme][data-palette="mono-red"] {
+  color-scheme: dark;
+
+  // Quartz Core
+  --light: #121212;
+  --lightgray: #2b2b2b;
+  --gray: #828282;
+  --darkgray: #c8c8c8;
+  --dark: #f2f2f2;
+  --secondary: #ff5252;
+  --tertiary: #ff3b3b;
+  --highlight: rgba(255, 255, 255, 0.08);
+  --textHighlight: rgba(230, 46, 46, 0.28);
+
+  // Primary (Surgical Signal Red Accent)
+  --md-sys-color-primary: #ff5252;
+  --md-sys-color-on-primary: #120404;
+  --md-sys-color-primary-container: #3d1416;
+  --md-sys-color-on-primary-container: #ffd0d0;
+  --md-sys-color-primary-hover: #ff6e6e;
+
+  // Secondary (Pure Monochrome Silver & Graphite)
+  --md-sys-color-secondary: #d6d6d6;
+  --md-sys-color-on-secondary: #121212;
+  --md-sys-color-secondary-container: #2a2a2a;
+  --md-sys-color-on-secondary-container: #ededed;
+
+  // Tertiary (Vivid Red Accent — Progress Bar, Badges, Highlights)
+  --md-sys-color-tertiary: #ff3b3b;
+  --md-sys-color-on-tertiary: #120404;
+  --md-sys-color-tertiary-container: #381113;
+  --md-sys-color-on-tertiary-container: #ffd6d6;
+
+  // Error / Danger
+  --md-sys-color-error: #ffb4ab;
+  --md-sys-color-on-error: #5c0005;
+  --md-sys-color-error-container: #5c1114;
+  --md-sys-color-on-error-container: #ffdad6;
+
+  // Tonal Surfaces (Pure Achromatic Matte Grayscale)
+  --md-sys-color-surface: #121212;
+  --md-sys-color-surface-dim: #0a0a0a;
+  --md-sys-color-surface-container-lowest: #0e0e0e;
+  --md-sys-color-surface-container-low: #181818;
+  --md-sys-color-surface-container: #1f1f1f;
+  --md-sys-color-surface-container-high: #262626;
+  --md-sys-color-surface-container-highest: #303030;
+
+  // Canonical Multi-Pane Semantic Surfaces
+  --m3-workspace-bg: #0a0a0a;
+  --m3-sheet-bg: #121212;
+  --m3-sheet-border: rgba(255, 255, 255, 0.08);
+  --m3-card-bg: #1a1a1a;
+
+  // Ink & Outlines (Crisp Monochrome)
+  --md-sys-color-on-surface: #f2f2f2;
+  --md-sys-color-on-surface-variant: #b3b3b3;
+  --md-sys-color-outline: #828282;
+  --md-sys-color-outline-variant: #2e2e2e;
+
+  // Inverse (Snackbar / Tooltips)
+  --md-sys-color-inverse-surface: #f2f2f2;
+  --md-sys-color-inverse-on-surface: #121212;
+  --md-sys-color-inverse-primary: #b81d1d;
+
+  // Scrim & Elevation Shadows
+  --md-sys-color-scrim: rgba(0, 0, 0, 0.76);
+  --md-sys-elevation-1: 0 1px 3px rgba(0, 0, 0, 0.45), 0 1px 2px rgba(0, 0, 0, 0.32);
+  --md-sys-elevation-2: 0 3px 10px rgba(0, 0, 0, 0.52), 0 1px 3px rgba(0, 0, 0, 0.36);
+  --md-sys-elevation-3: 0 8px 24px rgba(0, 0, 0, 0.6), 0 2px 8px rgba(0, 0, 0, 0.4);
+  --md-sys-elevation-4: 0 16px 42px rgba(0, 0, 0, 0.7), 0 4px 14px rgba(0, 0, 0, 0.44);
+
+  // Discipline Bento Card Palettes (Refined Monochrome with Red Accents)
+  --disc-pharm-bg: #1c1516;
+  --disc-pharm-badge: #3d1517;
+  --disc-pharm-ink: #ff8080;
+  --disc-pharm-pill: rgba(255, 82, 82, 0.16);
+
+  --disc-micro-bg: #1a1a1a;
+  --disc-micro-badge: #2e2e2e;
+  --disc-micro-ink: #ededed;
+  --disc-micro-pill: rgba(255, 255, 255, 0.1);
+
+  --disc-neuro-bg: #1d1d1d;
+  --disc-neuro-badge: #333333;
+  --disc-neuro-ink: #e5e5e5;
+  --disc-neuro-pill: rgba(255, 255, 255, 0.1);
+
+  --disc-forensic-bg: #1e1617;
+  --disc-forensic-badge: #45171a;
+  --disc-forensic-ink: #ff8a8a;
+  --disc-forensic-pill: rgba(255, 82, 82, 0.16);
+
+  --disc-dch-bg: #1b1b1b;
+  --disc-dch-badge: #303030;
+  --disc-dch-ink: #f0f0f0;
+  --disc-dch-pill: rgba(255, 255, 255, 0.1);
+
+  --disc-clinical-bg: #191919;
+  --disc-clinical-badge: #2c2c2c;
+  --disc-clinical-ink: #e8e8e8;
+  --disc-clinical-pill: rgba(255, 255, 255, 0.1);
+
+  --disc-plum-bg: #1d1517;
+  --disc-plum-badge: #3d161b;
+  --disc-plum-ink: #ff8c94;
+  --disc-plum-pill: rgba(255, 82, 82, 0.15);
+
+  --disc-olive-bg: #1c1c1c;
+  --disc-olive-badge: #323232;
+  --disc-olive-ink: #ebebeb;
+  --disc-olive-pill: rgba(255, 255, 255, 0.1);
+}
+
+// ----------------------------------------------------------------------------
+// 1. Ocean Ember (Innate Dark)
+// Swatches: #157a7a (41%) · #0b4352 (26%) · #0f1c38 (18%) · #fa932c (15%)
+// ----------------------------------------------------------------------------
 :root[data-palette="ocean-ember"],
 :root[saved-theme][data-palette="ocean-ember"] {
   color-scheme: dark;
