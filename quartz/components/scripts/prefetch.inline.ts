@@ -53,6 +53,7 @@ function constrained(): boolean {
 /** A same-site page link worth fetching ahead, or undefined. */
 function targetOf(a: HTMLAnchorElement): URL | undefined {
   if (!a.href || a.target === "_blank" || a.hasAttribute("download")) return
+  if (a.classList.contains("broken")) return
   if ("routerIgnore" in a.dataset || "noPrefetch" in a.dataset) return
   let url: URL
   try {

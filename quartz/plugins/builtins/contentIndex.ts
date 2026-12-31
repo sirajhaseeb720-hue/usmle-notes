@@ -184,6 +184,17 @@ export function dateIsFromFrontmatter(data: QuartzPluginData, date: Date | undef
 /** Pages whose date came from frontmatter (see dateIsFromFrontmatter). */
 const frontmatterDates = new WeakSet<Date>()
 
+const MERMAID_BLOCK_RE =
+  /^[ \t]*(?:(?:graph|flowchart)\s+(?:TD|TB|BT|RL|LR)|sequenceDiagram|stateDiagram(?:-v2)?|classDiagram|erDiagram|gantt|pie|mindmap|timeline)\b[^\n]*(?:\n(?![ \t]*\n)[^\n]*)*/gm
+
+function cleanSearchText(text: string | undefined): string {
+  if (!text) return ""
+  return text
+    .replace(MERMAID_BLOCK_RE, "")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim()
+}
+
 /** Build the index from processed content (also used by tests and potentially other emitters). */
 export function buildContentIndex(
   ctx: BuildCtx,
@@ -205,7 +216,7 @@ export function buildContentIndex(
       title: (frontmatter.title as string | undefined) ?? "",
       links: (data.links as SimpleSlug[] | undefined) ?? [],
       tags: (frontmatter.tags as string[] | undefined) ?? [],
-      content: text ?? "",
+      content: cleanSearchText(text),
       richContent:
         options.rssFullHtml && data.encrypted !== true
           ? escapeHTML(toHtml(tree as Root, { allowDangerousHtml: true }))

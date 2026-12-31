@@ -15,8 +15,11 @@ export default (() => {
     ctx,
   }: QuartzComponentProps) => {
     const titleSuffix = cfg.pageTitleSuffix ?? ""
+    const rawTitle = fileData.frontmatter?.title ?? i18n(cfg.locale).propertyDefaults.title
     const title =
-      (fileData.frontmatter?.title ?? i18n(cfg.locale).propertyDefaults.title) + titleSuffix
+      rawTitle === cfg.pageTitle || (titleSuffix && rawTitle.endsWith(titleSuffix))
+        ? rawTitle
+        : rawTitle + titleSuffix
     // A page without a description (pages generated from a .base or .canvas file, tag pages
     // without a note) gets no description tags: search engines then write a snippet from the
     // page, where a placeholder ("No description provided") was shown in results and previews.

@@ -6,12 +6,19 @@ import { popoverChain, popoverPlacement, scrollTopFor } from "./popover-layout"
 const p = new DOMParser()
 let activeAnchor: HTMLAnchorElement | null = null
 
+function shouldSkipPopover(link: HTMLAnchorElement): boolean {
+  if (link.classList.contains("broken")) return true
+  if (link.getAttribute("role") === "anchor") return true
+  if ("noPopover" in link.dataset && link.dataset.noPopover !== "false") return true
+  return false
+}
+
 async function mouseEnterHandler(
   this: HTMLAnchorElement,
   { clientX, clientY }: { clientX: number; clientY: number },
 ) {
   const link = (activeAnchor = this)
-  if (link.dataset.noPopover === "true") {
+  if (shouldSkipPopover(link)) {
     return
   }
 
@@ -73,7 +80,7 @@ async function mouseEnterHandler(
         console.error(err)
       })
 
-  if (!prefetched && !response) return
+  if (!prefetched && (!response || !response.ok)) return
   const rawContentType = prefetched?.contentType ?? response?.headers.get("Content-Type")
   if (!rawContentType) return
   const [contentType] = rawContentType.split(";")
@@ -165,6 +172,7 @@ function linkLeave(event: MouseEvent) {
 function setupPreview(popover: HTMLElement) {
   popover.addEventListener("mouseleave", (event) => keepOpen(previewAt(event.relatedTarget)))
   for (const link of popover.querySelectorAll<HTMLAnchorElement>("a.internal")) {
+    if (shouldSkipPopover(link)) continue
     link.addEventListener("mouseenter", mouseEnterHandler)
     link.addEventListener("mouseleave", linkLeave)
   }
@@ -174,6 +182,7 @@ function setupPopovers() {
   const links = [...document.querySelectorAll("a.internal")] as HTMLAnchorElement[]
   for (const link of links) {
     if (link.closest("body > .popover")) continue // set up with its preview
+    if (shouldSkipPopover(link)) continue
     link.addEventListener("mouseenter", mouseEnterHandler)
     link.addEventListener("mouseleave", linkLeave)
     window.addCleanup(() => {

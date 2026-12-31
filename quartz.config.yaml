@@ -39,7 +39,7 @@ configuration:
         secondary: "#7b97aa"
         tertiary: "#84a59d"
         highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        textHighlight: "rgba(245, 200, 66, 0.28)"
   links:
     markdownLinkResolution: shortest
   contentIndex:
@@ -124,16 +124,29 @@ plugins:
     enabled: true
   - source: "@quartz-community/tag-page"
     enabled: true
+    options:
+      prefixTags: true
   - source: "@quartz-community/explorer"
     enabled: true
+    options:
+      folderDefaultState: open
     layout:
       position: left
       priority: 50
   - source: "@quartz-community/graph"
     enabled: true
+    options:
+      globalGraph:
+        enableRadial: false
+        repelForce: 0.6
+        centerForce: 0.35
+        opacityScale: 1.6
+        scale: 0.85
+        fontSize: 0.65
     layout:
       position: right
       priority: 10
+      condition: not-index
   - source: "@quartz-community/search"
     enabled: true
     layout:
@@ -223,7 +236,7 @@ plugins:
         - tags
         - aliases
       excludedProperties: []
-      hidePropertiesView: false
+      hidePropertiesView: true
     order: 5
     layout:
       position: beforeBody
@@ -255,9 +268,14 @@ layout:
       gap: 0.5rem
   byPageType:
     "404":
+      template: default
+      exclude:
+        - reader-mode
+        - graph
+        - backlinks
+        - table-of-contents
       positions:
         beforeBody: []
-        left: []
         right: []
     content: {}
     folder:

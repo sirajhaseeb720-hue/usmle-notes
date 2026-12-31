@@ -7,10 +7,25 @@ const NotFound: QuartzComponent = ({ cfg, ctx }: QuartzComponentProps) => {
   const baseDir = ctx.argv.serve ? `${siteBasePath(ctx.argv)}/` : url.pathname
 
   return (
-    <article class="popover-hint">
-      <h1>404</h1>
-      <p>{i18n(cfg.locale).pages.error.notFound}</p>
-      <a href={baseDir}>{i18n(cfg.locale).pages.error.home}</a>
+    <article class="popover-hint not-found-page">
+      <div class="not-found-card">
+        <p class="not-found-code" aria-hidden="true">
+          404
+        </p>
+        <h1>Page not found</h1>
+        <p class="not-found-message">
+          {i18n(cfg.locale).pages.error.notFound} This note may not be published yet, or the link
+          may have moved.
+        </p>
+        <div class="not-found-actions">
+          <a href={baseDir} class="not-found-home-btn">
+            {i18n(cfg.locale).pages.error.home}
+          </a>
+          <button type="button" class="not-found-search-btn">
+            Search Notes
+          </button>
+        </div>
+      </div>
       <script
         dangerouslySetInnerHTML={{
           __html: `
