@@ -98,7 +98,17 @@ export default (() => {
             />
           </>
         )}
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+        <meta name="theme-color" content="#0a0a0a" data-persist="" />
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta
+          name="apple-mobile-web-app-status-bar-style"
+          content="black-translucent"
+          data-persist=""
+        />
+        <meta name="apple-mobile-web-app-title" content={cfg.pageTitle} />
+        <link rel="manifest" href={joinSegments(baseDir, "manifest.webmanifest")} />
 
         <meta property="og:site_name" content={cfg.pageTitle} />
         <meta property="og:title" content={title} />
@@ -132,7 +142,13 @@ export default (() => {
           </>
         )}
 
-        <link rel="icon" href={iconPath} />
+        <link rel="icon" type="image/svg+xml" href={joinSegments(baseDir, "static/icon.svg")} />
+        <link rel="icon" type="image/png" href={iconPath} />
+        <link
+          rel="apple-touch-icon"
+          sizes="180x180"
+          href={joinSegments(baseDir, "static/apple-touch-icon.png")}
+        />
         {description && <meta name="description" content={description} />}
         <meta name="generator" content="Quartz" />
 

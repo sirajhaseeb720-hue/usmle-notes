@@ -34,6 +34,7 @@ interface PaletteDefinition {
   id: PaletteId
   name: string
   polarity: "light" | "dark"
+  themeColor: string
   swatches: readonly [string, string, string, string]
 }
 
@@ -42,54 +43,63 @@ const COLOR_PALETTES: readonly PaletteDefinition[] = [
     id: "mono-red",
     name: "Monochrome Red",
     polarity: "dark",
+    themeColor: "#0a0a0a",
     swatches: ["#121212", "#262626", "#e5e5e5", "#e62e2e"],
   },
   {
     id: "ocean-ember",
     name: "Ocean Ember",
     polarity: "dark",
+    themeColor: "#091225",
     swatches: ["#157a7a", "#0b4352", "#0f1c38", "#fa932c"],
   },
   {
     id: "sand-teal",
     name: "Sand & Ember",
     polarity: "light",
+    themeColor: "#efe8dd",
     swatches: ["#efe8dd", "#76abae", "#303841", "#ff5722"],
   },
   {
     id: "arctic-signal",
     name: "Arctic Signal",
     polarity: "light",
+    themeColor: "#f5f5f5",
     swatches: ["#f5f5f5", "#dff1f1", "#bbd5da", "#ff0000"],
   },
   {
     id: "crimson-noir",
     name: "Crimson Noir",
     polarity: "dark",
+    themeColor: "#000000",
     swatches: ["#000000", "#830000", "#bc0202", "#ff0000"],
   },
   {
     id: "royal-orchid",
     name: "Royal Orchid",
     polarity: "dark",
+    themeColor: "#1b002e",
     swatches: ["#290044", "#500071", "#8a2a78", "#eee3b0"],
   },
   {
     id: "navy-crimson",
     name: "Maritime Ruby",
     polarity: "dark",
+    themeColor: "#0c172b",
     swatches: ["#bf092f", "#132440", "#16476a", "#3b9797"],
   },
   {
     id: "velvet-rose",
     name: "Velvet Rose",
     polarity: "dark",
+    themeColor: "#201e22",
     swatches: ["#f7374f", "#88304e", "#522546", "#2c2c2c"],
   },
   {
     id: "charcoal-citrus",
     name: "Graphite Citrus",
     polarity: "dark",
+    themeColor: "#353131",
     swatches: ["#454040", "#605b51", "#d8d365", "#e6f082"],
   },
 ]
@@ -134,6 +144,11 @@ const ICONS = {
   zoomOut: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M8 11h6"/></svg>`,
   foldAll: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg>`,
   check: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>`,
+  download: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>`,
+  install: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/><path d="M12 7v6"/><path d="m9.5 10.5 2.5 2.5 2.5-2.5"/></svg>`,
+  wifiOff: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="2" y1="2" x2="22" y2="22"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 4.17-2.65"/><path d="M10.66 5c4.01-.36 8.14.9 11.34 3.76"/><path d="M16.85 11.25a10 10 0 0 1 2.22 1.68"/><path d="M5 12.859a10 10 0 0 1 5.17-2.69"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>`,
+  refresh: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>`,
+  trash: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>`,
 }
 
 const IS_MAC =
@@ -152,9 +167,24 @@ function isArticlePage(): boolean {
 // 1. M3 Snackbar / Toast
 // ============================================================================
 
+interface SnackbarOptions {
+  actionLabel?: string
+  onAction?: () => void
+  durationMs?: number
+}
+
 let snackbarTimer: number | null = null
 
-function showSnackbar(message: string) {
+function hideSnackbar() {
+  const snackbar = document.getElementById("m3-snackbar")
+  snackbar?.classList.remove("is-visible")
+  if (snackbarTimer !== null) {
+    window.clearTimeout(snackbarTimer)
+    snackbarTimer = null
+  }
+}
+
+function showSnackbar(message: string, opts: SnackbarOptions = {}) {
   let snackbar = document.getElementById("m3-snackbar")
   if (!snackbar) {
     snackbar = document.createElement("div")
@@ -165,7 +195,27 @@ function showSnackbar(message: string) {
     document.body.appendChild(snackbar)
   }
 
-  snackbar.textContent = message
+  snackbar.innerHTML = ""
+  const textSpan = document.createElement("span")
+  textSpan.className = "m3-snackbar-text"
+  textSpan.textContent = message
+  snackbar.appendChild(textSpan)
+
+  const hasAction = Boolean(opts.actionLabel && opts.onAction)
+  snackbar.classList.toggle("has-action", hasAction)
+
+  if (opts.actionLabel && opts.onAction) {
+    const actionBtn = document.createElement("button")
+    actionBtn.type = "button"
+    actionBtn.className = "m3-snackbar-action"
+    actionBtn.textContent = opts.actionLabel
+    actionBtn.addEventListener("click", () => {
+      hideSnackbar()
+      opts.onAction?.()
+    })
+    snackbar.appendChild(actionBtn)
+  }
+
   snackbar.classList.remove("is-visible")
   // Force reflow so rapid consecutive toasts restart their entrance cleanly
   void snackbar.offsetWidth
@@ -173,11 +223,16 @@ function showSnackbar(message: string) {
 
   if (snackbarTimer !== null) {
     window.clearTimeout(snackbarTimer)
-  }
-  snackbarTimer = window.setTimeout(() => {
-    snackbar?.classList.remove("is-visible")
     snackbarTimer = null
-  }, 2400)
+  }
+
+  const duration = opts.durationMs ?? (hasAction ? 9000 : 2400)
+  if (duration > 0) {
+    snackbarTimer = window.setTimeout(() => {
+      snackbar?.classList.remove("is-visible")
+      snackbarTimer = null
+    }, duration)
+  }
 }
 
 // ============================================================================
@@ -202,11 +257,33 @@ function getPalette(): PaletteId {
   return DEFAULT_PALETTE
 }
 
+function syncThemeColorMeta(palette: PaletteDefinition) {
+  let themeMeta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]')
+  if (!themeMeta) {
+    themeMeta = document.createElement("meta")
+    themeMeta.name = "theme-color"
+    themeMeta.setAttribute("data-persist", "")
+    document.head.appendChild(themeMeta)
+  }
+  themeMeta.setAttribute("content", palette.themeColor)
+
+  const appleBarMeta = document.querySelector<HTMLMetaElement>(
+    'meta[name="apple-mobile-web-app-status-bar-style"]',
+  )
+  if (appleBarMeta) {
+    appleBarMeta.setAttribute(
+      "content",
+      palette.polarity === "light" ? "default" : "black-translucent",
+    )
+  }
+}
+
 function setPalette(id: PaletteId, announce = true) {
   const palette = findPalette(id)
   const root = document.documentElement
   root.setAttribute("data-palette", palette.id)
   root.setAttribute("saved-theme", palette.polarity)
+  syncThemeColorMeta(palette)
   try {
     localStorage.setItem(PREF_KEYS.palette, palette.id)
     localStorage.setItem("theme", palette.polarity)
@@ -359,6 +436,65 @@ function ensureAppearanceSheet(): HTMLElement {
         </div>
         <p class="m3-pref-caption" data-pref-caption="textSize"></p>
       </div>
+
+      <div class="m3-pref-group m3-pwa-group">
+        <div class="m3-pref-label-row">
+          <span class="m3-pref-label">App &amp; Offline</span>
+          <span class="m3-pwa-status-chip" data-pwa-connectivity>Online</span>
+        </div>
+
+        <div class="m3-pwa-card" data-pwa-install-card>
+          <div class="m3-pwa-card-info">
+            <div class="m3-pwa-card-title">
+              <span class="m3-pwa-card-icon">${ICONS.install}</span>
+              <span data-pwa-install-title>Install App</span>
+            </div>
+            <p class="m3-pwa-card-desc" data-pwa-install-desc>
+              Add USMLE Notes to your home screen or dock for a full-screen app experience.
+            </p>
+          </div>
+          <div class="m3-pwa-card-actions" data-pwa-install-actions>
+            <button type="button" class="m3-pwa-btn m3-pwa-btn-primary" data-pwa-install-btn hidden>
+              Install
+            </button>
+            <span class="m3-pwa-badge" data-pwa-installed-badge hidden>
+              ${ICONS.check}<span>Installed</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="m3-pwa-card" data-pwa-offline-card>
+          <div class="m3-pwa-card-info">
+            <div class="m3-pwa-card-title">
+              <span class="m3-pwa-card-icon">${ICONS.download}</span>
+              <span>Offline Library</span>
+            </div>
+            <p class="m3-pwa-card-desc" data-pwa-offline-desc>
+              Visited notes are cached automatically. Download everything for full offline study.
+            </p>
+          </div>
+          <div class="m3-pwa-progress-wrap" data-pwa-progress-wrap hidden>
+            <div class="m3-pwa-progress-track">
+              <div class="m3-pwa-progress-fill" data-pwa-progress-fill></div>
+            </div>
+            <div class="m3-pwa-progress-meta" data-pwa-progress-meta></div>
+          </div>
+          <div class="m3-pwa-card-actions m3-pwa-offline-actions">
+            <button type="button" class="m3-pwa-btn m3-pwa-btn-primary" data-pwa-download-btn>
+              ${ICONS.download}<span>Download All</span>
+            </button>
+            <button type="button" class="m3-pwa-btn m3-pwa-btn-tonal" data-pwa-sync-btn hidden>
+              ${ICONS.refresh}<span>Sync Now</span>
+            </button>
+            <button type="button" class="m3-pwa-btn m3-pwa-btn-ghost" data-pwa-cancel-btn hidden>
+              Cancel
+            </button>
+            <button type="button" class="m3-pwa-btn m3-pwa-btn-ghost m3-pwa-btn-danger" data-pwa-clear-btn hidden>
+              ${ICONS.trash}<span>Clear</span>
+            </button>
+          </div>
+        </div>
+      </div>
     </div>
   `
 
@@ -388,6 +524,22 @@ function ensureAppearanceSheet(): HTMLElement {
         if (val) setPreference(kind, val, true)
       })
     })
+  })
+
+  sheet.querySelector<HTMLButtonElement>("[data-pwa-install-btn]")?.addEventListener("click", () => {
+    void triggerPwaInstall()
+  })
+  sheet.querySelector<HTMLButtonElement>("[data-pwa-download-btn]")?.addEventListener("click", () => {
+    void syncOfflineLibrary({ manual: true, forceVerify: false })
+  })
+  sheet.querySelector<HTMLButtonElement>("[data-pwa-sync-btn]")?.addEventListener("click", () => {
+    void syncOfflineLibrary({ manual: true, forceVerify: true })
+  })
+  sheet.querySelector<HTMLButtonElement>("[data-pwa-cancel-btn]")?.addEventListener("click", () => {
+    cancelOfflineLibrarySync()
+  })
+  sheet.querySelector<HTMLButtonElement>("[data-pwa-clear-btn]")?.addEventListener("click", () => {
+    void clearOfflineLibrary()
   })
 
   syncAppearanceSheetState()
@@ -427,6 +579,8 @@ function syncAppearanceSheetState() {
       else caption.textContent = TEXT_SIZE_DESCRIPTIONS[current.textSize as TextSize]
     }
   }
+
+  syncPwaSheetState()
 }
 
 function positionAppearancePopover(anchor: HTMLElement | null) {
@@ -474,6 +628,7 @@ function openAppearanceSheet(anchor: HTMLElement | null) {
   appearanceAnchor = anchor
   appearanceOpen = true
   syncAppearanceSheetState()
+  void ensureOfflineManifestLoaded()
   backdrop.classList.add("is-open")
   backdrop.setAttribute("aria-hidden", "false")
   document.body.classList.add("m3-sheet-open")
@@ -1476,6 +1631,627 @@ function setupHomeAndFolderPolish(): () => void {
 }
 
 // ============================================================================
+// 10. Progressive Web App (Service Worker, Install Prompt, Offline Library)
+// ============================================================================
+
+interface BeforeInstallPromptEvent extends Event {
+  prompt: () => Promise<void>
+  userChoice: Promise<{ outcome: "accepted" | "dismissed"; platform: string }>
+}
+
+interface OfflineManifestEntry {
+  url: string
+  hash: string
+  size: number
+  kind: "page" | "attachment" | "asset"
+}
+
+interface OfflineManifestData {
+  version: string
+  generatedAt: string
+  totalBytes: number
+  noteCount?: number
+  pageCount: number
+  attachmentCount: number
+  assetCount?: number
+  appShell: string[]
+  entries: OfflineManifestEntry[]
+}
+
+const PWA_STORAGE_KEYS = {
+  enabled: "pwa-offline-library-enabled",
+  hashes: "pwa-offline-hashes",
+  syncedAt: "pwa-offline-synced-at",
+}
+
+const PWA_PAGES_CACHE = "usmle-pages-v1"
+const PWA_ASSETS_CACHE = "usmle-assets-v1"
+
+let deferredInstallPrompt: BeforeInstallPromptEvent | null = null
+let pwaSwRegistration: ServiceWorkerRegistration | null = null
+let pwaManifestCache: OfflineManifestData | null = null
+let pwaSyncInProgress = false
+let pwaSyncAbortController: AbortController | null = null
+let pwaSyncProgress = { done: 0, total: 0, bytesDone: 0, bytesTotal: 0 }
+let pwaInitialized = false
+let pwaWasOffline = typeof navigator !== "undefined" && !navigator.onLine
+let pwaSwReloading = false
+let pwaLastUpdateCheck = 0
+
+function isStandaloneMode(): boolean {
+  if (typeof window === "undefined") return false
+  return (
+    window.matchMedia("(display-mode: standalone)").matches ||
+    window.matchMedia("(display-mode: minimal-ui)").matches ||
+    (window.navigator as Navigator & { standalone?: boolean }).standalone === true
+  )
+}
+
+function isIosSafari(): boolean {
+  if (typeof navigator === "undefined") return false
+  const ua = navigator.userAgent || ""
+  const isIos =
+    /iPhone|iPad|iPod/i.test(ua) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)
+  const isWebkit = /WebKit/i.test(ua) && !/CriOS|FxiOS|OPiOS|EdgiOS/i.test(ua)
+  return isIos && isWebkit
+}
+
+function formatBytes(bytes: number): string {
+  if (!Number.isFinite(bytes) || bytes <= 0) return "0 KB"
+  if (bytes < 1024 * 1024) return `${Math.max(1, Math.round(bytes / 1024))} KB`
+  return `${(bytes / (1024 * 1024)).toFixed(1)} MB`
+}
+
+function isOfflineLibraryEnabled(): boolean {
+  try {
+    return localStorage.getItem(PWA_STORAGE_KEYS.enabled) === "true"
+  } catch {
+    return false
+  }
+}
+
+function setOfflineLibraryEnabled(enabled: boolean) {
+  try {
+    localStorage.setItem(PWA_STORAGE_KEYS.enabled, enabled ? "true" : "false")
+  } catch {}
+}
+
+function readOfflineHashes(): Record<string, string> {
+  try {
+    const raw = localStorage.getItem(PWA_STORAGE_KEYS.hashes)
+    if (!raw) return {}
+    const parsed = JSON.parse(raw)
+    return parsed && typeof parsed === "object" ? (parsed as Record<string, string>) : {}
+  } catch {
+    return {}
+  }
+}
+
+function writeOfflineHashes(hashes: Record<string, string>) {
+  try {
+    localStorage.setItem(PWA_STORAGE_KEYS.hashes, JSON.stringify(hashes))
+  } catch {}
+}
+
+function readSyncedAt(): string | null {
+  try {
+    return localStorage.getItem(PWA_STORAGE_KEYS.syncedAt)
+  } catch {
+    return null
+  }
+}
+
+function formatRelativeTime(iso: string | null): string {
+  if (!iso) return ""
+  const diffMs = Date.now() - Date.parse(iso)
+  if (!Number.isFinite(diffMs) || diffMs < 0) return "just now"
+  const mins = Math.floor(diffMs / 60_000)
+  if (mins < 1) return "just now"
+  if (mins < 60) return `${mins}m ago`
+  const hrs = Math.floor(mins / 60)
+  if (hrs < 24) return `${hrs}h ago`
+  const days = Math.floor(hrs / 24)
+  return `${days}d ago`
+}
+
+async function fetchOfflineManifest(force = false): Promise<OfflineManifestData | null> {
+  if (pwaManifestCache && !force) return pwaManifestCache
+  if (typeof navigator !== "undefined" && !navigator.onLine) return pwaManifestCache
+  try {
+    const res = await fetch("/offline-manifest.json", { cache: "no-cache" })
+    if (!res.ok) return pwaManifestCache
+    const data = (await res.json()) as OfflineManifestData
+    if (data && Array.isArray(data.entries)) {
+      pwaManifestCache = data
+    }
+  } catch {
+    // Ignore offline/network errors
+  }
+  return pwaManifestCache
+}
+
+async function ensureOfflineManifestLoaded() {
+  await fetchOfflineManifest(false)
+  syncPwaSheetState()
+}
+
+function updateOfflineStatusPill() {
+  const online = typeof navigator === "undefined" ? true : navigator.onLine
+  let pill = document.getElementById("m3-offline-pill")
+
+  if (online) {
+    pill?.classList.remove("is-visible")
+    return
+  }
+
+  if (!pill) {
+    pill = document.createElement("div")
+    pill.id = "m3-offline-pill"
+    pill.className = "m3-offline-pill"
+    pill.setAttribute("role", "status")
+    pill.setAttribute("aria-live", "polite")
+    pill.innerHTML = `${ICONS.wifiOff}<span>Offline mode</span>`
+    document.body.appendChild(pill)
+  }
+
+  pill.classList.add("is-visible")
+}
+
+function syncPwaSheetState() {
+  const sheet = document.getElementById("m3-appearance-sheet")
+  if (!sheet) return
+
+  const online = typeof navigator === "undefined" ? true : navigator.onLine
+  const connChip = sheet.querySelector<HTMLElement>("[data-pwa-connectivity]")
+  if (connChip) {
+    connChip.textContent = online ? "Online" : "Offline"
+    connChip.classList.toggle("is-offline", !online)
+  }
+
+  // Install card state
+  const installTitle = sheet.querySelector<HTMLElement>("[data-pwa-install-title]")
+  const installDesc = sheet.querySelector<HTMLElement>("[data-pwa-install-desc]")
+  const installBtn = sheet.querySelector<HTMLButtonElement>("[data-pwa-install-btn]")
+  const installedBadge = sheet.querySelector<HTMLElement>("[data-pwa-installed-badge]")
+
+  const standalone = isStandaloneMode()
+  if (standalone) {
+    if (installTitle) installTitle.textContent = "USMLE Notes App"
+    if (installDesc) installDesc.textContent = "Running as an installed standalone app."
+    if (installBtn) installBtn.hidden = true
+    if (installedBadge) installedBadge.hidden = false
+  } else if (deferredInstallPrompt) {
+    if (installTitle) installTitle.textContent = "Install App"
+    if (installDesc) {
+      installDesc.textContent =
+        "Install USMLE Notes to your home screen or dock for quick, full-screen access."
+    }
+    if (installBtn) installBtn.hidden = false
+    if (installedBadge) installedBadge.hidden = true
+  } else if (isIosSafari()) {
+    if (installTitle) installTitle.textContent = "Add to Home Screen"
+    if (installDesc) {
+      installDesc.textContent =
+        "In Safari, tap the Share button and choose Add to Home Screen to install."
+    }
+    if (installBtn) installBtn.hidden = true
+    if (installedBadge) installedBadge.hidden = true
+  } else {
+    if (installTitle) installTitle.textContent = "Install App"
+    if (installDesc) {
+      installDesc.textContent =
+        "Use your browser's address bar icon or menu (Install / Add to Dock) to install."
+    }
+    if (installBtn) installBtn.hidden = true
+    if (installedBadge) installedBadge.hidden = true
+  }
+
+  // Offline Library card state
+  const offlineDesc = sheet.querySelector<HTMLElement>("[data-pwa-offline-desc]")
+  const progressWrap = sheet.querySelector<HTMLElement>("[data-pwa-progress-wrap]")
+  const progressFill = sheet.querySelector<HTMLElement>("[data-pwa-progress-fill]")
+  const progressMeta = sheet.querySelector<HTMLElement>("[data-pwa-progress-meta]")
+  const downloadBtn = sheet.querySelector<HTMLButtonElement>("[data-pwa-download-btn]")
+  const syncBtn = sheet.querySelector<HTMLButtonElement>("[data-pwa-sync-btn]")
+  const cancelBtn = sheet.querySelector<HTMLButtonElement>("[data-pwa-cancel-btn]")
+  const clearBtn = sheet.querySelector<HTMLButtonElement>("[data-pwa-clear-btn]")
+
+  const cachesAvailable = typeof caches !== "undefined"
+  const enabled = isOfflineLibraryEnabled()
+  const savedHashes = readOfflineHashes()
+  const savedCount = Object.keys(savedHashes).length
+  const manifest = pwaManifestCache
+
+  if (!cachesAvailable) {
+    if (offlineDesc) {
+      offlineDesc.textContent = "Offline storage is unavailable in this browsing context."
+    }
+    if (downloadBtn) downloadBtn.hidden = true
+    if (syncBtn) syncBtn.hidden = true
+    if (cancelBtn) cancelBtn.hidden = true
+    if (clearBtn) clearBtn.hidden = true
+    if (progressWrap) progressWrap.hidden = true
+    return
+  }
+
+  if (pwaSyncInProgress) {
+    const pct =
+      pwaSyncProgress.total > 0
+        ? Math.min(100, Math.round((pwaSyncProgress.done / pwaSyncProgress.total) * 100))
+        : 0
+    if (offlineDesc) {
+      offlineDesc.textContent = "Saving notes and diagrams for offline study…"
+    }
+    if (progressWrap) progressWrap.hidden = false
+    if (progressFill) progressFill.style.width = `${pct}%`
+    if (progressMeta) {
+      progressMeta.textContent = `${pwaSyncProgress.done} / ${pwaSyncProgress.total} items · ${formatBytes(pwaSyncProgress.bytesDone)} / ${formatBytes(pwaSyncProgress.bytesTotal)}`
+    }
+    if (downloadBtn) downloadBtn.hidden = true
+    if (syncBtn) syncBtn.hidden = true
+    if (cancelBtn) cancelBtn.hidden = false
+    if (clearBtn) clearBtn.hidden = true
+    return
+  }
+
+  if (progressWrap) progressWrap.hidden = true
+  if (cancelBtn) cancelBtn.hidden = true
+
+  if (enabled && savedCount > 0) {
+    const sizeLabel = manifest ? formatBytes(manifest.totalBytes) : ""
+    const syncedRel = formatRelativeTime(readSyncedAt())
+    const summaryLabel =
+      manifest && typeof manifest.noteCount === "number" && manifest.noteCount > 0
+        ? `All ${manifest.noteCount} note${manifest.noteCount === 1 ? "" : "s"} & diagrams saved offline`
+        : `${savedCount} items saved offline`
+    const parts = [summaryLabel]
+    if (sizeLabel) parts.push(sizeLabel)
+    parts.push(syncedRel ? `Auto-sync on · ${syncedRel}` : "Auto-sync on")
+    if (offlineDesc) offlineDesc.textContent = parts.join(" · ")
+    if (downloadBtn) downloadBtn.hidden = true
+    if (syncBtn) {
+      syncBtn.hidden = false
+      syncBtn.disabled = !online
+    }
+    if (clearBtn) clearBtn.hidden = false
+  } else {
+    if (manifest) {
+      const noteLabel =
+        typeof manifest.noteCount === "number" && manifest.noteCount > 0
+          ? `${manifest.noteCount} note${manifest.noteCount === 1 ? "" : "s"} (+ folders & tags)`
+          : `${manifest.pageCount} pages`
+      const attPart =
+        manifest.attachmentCount > 0
+          ? ` & ${manifest.attachmentCount} diagram${manifest.attachmentCount === 1 ? "" : "s"}`
+          : ""
+      if (offlineDesc) {
+        offlineDesc.textContent = `Visited notes cache automatically. Download all ${noteLabel}${attPart} (${formatBytes(manifest.totalBytes)}) for full offline study.`
+      }
+    } else if (offlineDesc) {
+      offlineDesc.textContent =
+        "Visited notes cache automatically. Download all published notes and diagrams for full offline study."
+    }
+    if (downloadBtn) {
+      downloadBtn.hidden = false
+      downloadBtn.disabled = !online
+    }
+    if (syncBtn) syncBtn.hidden = true
+    if (clearBtn) clearBtn.hidden = savedCount === 0
+  }
+}
+
+async function triggerPwaInstall() {
+  if (!deferredInstallPrompt) return
+  const promptEvent = deferredInstallPrompt
+  deferredInstallPrompt = null
+  try {
+    await promptEvent.prompt()
+    const choice = await promptEvent.userChoice
+    if (choice.outcome === "accepted") {
+      showSnackbar("Installing USMLE Notes…")
+    }
+  } catch {
+    // Ignore dismissed/aborted prompt errors
+  } finally {
+    syncPwaSheetState()
+  }
+}
+
+function cancelOfflineLibrarySync() {
+  if (pwaSyncAbortController) {
+    pwaSyncAbortController.abort()
+    pwaSyncAbortController = null
+  }
+}
+
+async function syncOfflineLibrary(opts: { manual: boolean; forceVerify: boolean }) {
+  if (pwaSyncInProgress) return
+  if (typeof caches === "undefined") return
+  if (typeof navigator !== "undefined" && !navigator.onLine) {
+    if (opts.manual) showSnackbar("Connect to the internet to download notes")
+    return
+  }
+
+  pwaSyncInProgress = true
+  const controller = new AbortController()
+  pwaSyncAbortController = controller
+  syncPwaSheetState()
+
+  try {
+    const manifest = await fetchOfflineManifest(true)
+    if (!manifest) {
+      if (opts.manual) showSnackbar("Could not load offline manifest")
+      return
+    }
+
+    if (opts.manual) {
+      setOfflineLibraryEnabled(true)
+      try {
+        await navigator.storage?.persist?.()
+      } catch {}
+    }
+
+    const pagesCache = await caches.open(PWA_PAGES_CACHE)
+    const assetsCache = await caches.open(PWA_ASSETS_CACHE)
+    const savedHashes = readOfflineHashes()
+    const manifestUrlSet = new Set(manifest.entries.map((e) => e.url))
+
+    // Prune entries that are no longer published
+    const removedUrls = Object.keys(savedHashes).filter((url) => !manifestUrlSet.has(url))
+    for (const url of removedUrls) {
+      await pagesCache.delete(url).catch(() => {})
+      await assetsCache.delete(url).catch(() => {})
+      delete savedHashes[url]
+    }
+    if (removedUrls.length > 0) {
+      writeOfflineHashes(savedHashes)
+    }
+
+    // Determine which entries need to be fetched
+    const toFetch: OfflineManifestEntry[] = []
+    for (const entry of manifest.entries) {
+      if (savedHashes[entry.url] !== entry.hash) {
+        toFetch.push(entry)
+      } else if (opts.forceVerify) {
+        const targetCache = entry.kind === "page" ? pagesCache : assetsCache
+        const hit = await targetCache.match(entry.url, { ignoreSearch: true })
+        if (!hit) toFetch.push(entry)
+      }
+    }
+
+    const bytesTotal = toFetch.reduce((sum, item) => sum + item.size, 0)
+    pwaSyncProgress = { done: 0, total: toFetch.length, bytesDone: 0, bytesTotal }
+    syncPwaSheetState()
+
+    if (toFetch.length === 0) {
+      try {
+        localStorage.setItem(PWA_STORAGE_KEYS.syncedAt, new Date().toISOString())
+      } catch {}
+      if (opts.manual) {
+        showSnackbar("Offline library is already up to date")
+      }
+      return
+    }
+
+    // Polite bounded concurrency (4 requests at a time)
+    let cursor = 0
+    let failedCount = 0
+    const CONCURRENCY = 4
+
+    const worker = async () => {
+      while (cursor < toFetch.length) {
+        if (controller.signal.aborted) return
+        const idx = cursor++
+        const item = toFetch[idx]
+        if (!item) continue
+        try {
+          const res = await fetch(item.url, {
+            cache: "no-cache",
+            signal: controller.signal,
+          })
+          if (res.ok) {
+            const targetCache = item.kind === "page" ? pagesCache : assetsCache
+            const toStore = res.redirected
+              ? new Response(await res.arrayBuffer(), {
+                  status: res.status,
+                  statusText: res.statusText,
+                  headers: new Headers(res.headers),
+                })
+              : res
+            await targetCache.put(item.url, toStore)
+            savedHashes[item.url] = item.hash
+          } else {
+            failedCount++
+          }
+        } catch {
+          if (controller.signal.aborted) return
+          failedCount++
+        } finally {
+          pwaSyncProgress.done++
+          pwaSyncProgress.bytesDone += item.size
+          if (pwaSyncProgress.done % 4 === 0 || pwaSyncProgress.done === pwaSyncProgress.total) {
+            writeOfflineHashes(savedHashes)
+            syncPwaSheetState()
+          }
+        }
+      }
+    }
+
+    await Promise.all(Array.from({ length: Math.min(CONCURRENCY, toFetch.length) }, () => worker()))
+    writeOfflineHashes(savedHashes)
+
+    if (controller.signal.aborted) {
+      showSnackbar("Offline download paused")
+      return
+    }
+
+    try {
+      localStorage.setItem(PWA_STORAGE_KEYS.syncedAt, new Date().toISOString())
+    } catch {}
+
+    const syncedCount = toFetch.length - failedCount
+    if (opts.manual) {
+      if (failedCount > 0) {
+        showSnackbar(`Saved ${syncedCount} items (${failedCount} skipped)`)
+      } else {
+        showSnackbar(`All ${manifest.entries.length} items ready offline`)
+      }
+    } else if (syncedCount > 0) {
+      showSnackbar(
+        `Offline library updated · ${syncedCount} item${syncedCount === 1 ? "" : "s"} synced`,
+      )
+    }
+  } finally {
+    pwaSyncInProgress = false
+    pwaSyncAbortController = null
+    syncPwaSheetState()
+  }
+}
+
+async function clearOfflineLibrary() {
+  cancelOfflineLibrarySync()
+  setOfflineLibraryEnabled(false)
+  try {
+    localStorage.removeItem(PWA_STORAGE_KEYS.hashes)
+    localStorage.removeItem(PWA_STORAGE_KEYS.syncedAt)
+  } catch {}
+  if (typeof caches !== "undefined") {
+    await caches.delete(PWA_PAGES_CACHE).catch(() => {})
+    await caches.delete(PWA_ASSETS_CACHE).catch(() => {})
+  }
+  syncPwaSheetState()
+  showSnackbar("Offline cache cleared")
+}
+
+function promptServiceWorkerUpdate(waitingWorker: ServiceWorker) {
+  showSnackbar("App updated", {
+    actionLabel: "Reload",
+    durationMs: 12_000,
+    onAction: () => {
+      waitingWorker.postMessage({ type: "SKIP_WAITING" })
+    },
+  })
+}
+
+function registerPwaServiceWorker() {
+  if (!("serviceWorker" in navigator)) return
+
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (pwaSwReloading) return
+    pwaSwReloading = true
+    window.location.reload()
+  })
+
+  const register = () => {
+    navigator.serviceWorker
+      .register("/sw.js", { scope: "/" })
+      .then((reg) => {
+        pwaSwRegistration = reg
+        pwaLastUpdateCheck = Date.now()
+
+        if (reg.waiting && navigator.serviceWorker.controller) {
+          promptServiceWorkerUpdate(reg.waiting)
+        }
+
+        reg.addEventListener("updatefound", () => {
+          const installing = reg.installing
+          if (!installing) return
+          installing.addEventListener("statechange", () => {
+            if (installing.state === "installed" && navigator.serviceWorker.controller) {
+              promptServiceWorkerUpdate(installing)
+            }
+          })
+        })
+      })
+      .catch(() => {
+        // Ignore registration errors on unsupported origins
+      })
+  }
+
+  if (document.readyState === "complete") {
+    register()
+  } else {
+    window.addEventListener("load", register, { once: true })
+  }
+}
+
+function handlePwaLaunchAction() {
+  try {
+    const url = new URL(window.location.href)
+    if (url.searchParams.get("action") === "search") {
+      url.searchParams.delete("action")
+      const clean = `${url.pathname}${url.search}${url.hash}`
+      history.replaceState(history.state, "", clean)
+      window.setTimeout(() => {
+        document.querySelector<HTMLButtonElement>(".search-button")?.click()
+      }, 120)
+    }
+  } catch {}
+}
+
+function initPwaOnce() {
+  if (pwaInitialized) return
+  pwaInitialized = true
+
+  registerPwaServiceWorker()
+  updateOfflineStatusPill()
+
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault()
+    deferredInstallPrompt = e as BeforeInstallPromptEvent
+    syncPwaSheetState()
+  })
+
+  window.addEventListener("appinstalled", () => {
+    deferredInstallPrompt = null
+    syncPwaSheetState()
+    showSnackbar("USMLE Notes installed")
+  })
+
+  window.addEventListener("online", () => {
+    updateOfflineStatusPill()
+    syncPwaSheetState()
+    if (pwaWasOffline) {
+      pwaWasOffline = false
+      showSnackbar("Back online")
+    }
+    pwaSwRegistration?.update().catch(() => {})
+    if (isOfflineLibraryEnabled()) {
+      void syncOfflineLibrary({ manual: false, forceVerify: false })
+    }
+  })
+
+  window.addEventListener("offline", () => {
+    pwaWasOffline = true
+    updateOfflineStatusPill()
+    syncPwaSheetState()
+    showSnackbar("Offline mode · showing cached notes")
+  })
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState !== "visible") return
+    const now = Date.now()
+    if (navigator.onLine && now - pwaLastUpdateCheck > 15 * 60_000) {
+      pwaLastUpdateCheck = now
+      pwaSwRegistration?.update().catch(() => {})
+      if (isOfflineLibraryEnabled()) {
+        void syncOfflineLibrary({ manual: false, forceVerify: false })
+      }
+    }
+  })
+
+  // Quietly run incremental background sync if Offline Library is already enabled on this device
+  if (isOfflineLibraryEnabled() && navigator.onLine) {
+    window.setTimeout(() => {
+      if (isOfflineLibraryEnabled() && navigator.onLine && !pwaSyncInProgress) {
+        void syncOfflineLibrary({ manual: false, forceVerify: false })
+      }
+    }, 3500)
+  }
+}
+
+// ============================================================================
 // Lifecycle & Global Listeners
 // ============================================================================
 
@@ -1487,6 +2263,11 @@ function setupM3Experience() {
   if (document.documentElement.getAttribute("saved-theme") !== activePalette.polarity) {
     document.documentElement.setAttribute("saved-theme", activePalette.polarity)
   }
+  syncThemeColorMeta(activePalette)
+
+  initPwaOnce()
+  updateOfflineStatusPill()
+  handlePwaLaunchAction()
 
   closeAppearanceSheet(false)
   closeMobileTocSheet()

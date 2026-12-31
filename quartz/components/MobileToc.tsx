@@ -7,6 +7,7 @@ interface TocEntry {
 }
 
 const MobileToc: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
+  if (fileData.slug === "index") return null
   const toc = (fileData as { toc?: TocEntry[] }).toc
   if (!toc || toc.length === 0) return null
 

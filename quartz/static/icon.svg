@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c1c1e"/>
+      <stop offset="100%" stop-color="#0d0d0e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff5252"/>
+      <stop offset="100%" stop-color="#d92626"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e5e5e7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Squircle container -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <rect x="20" y="20" width="472" height="472" rx="108" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="4"/>
+
+  <!-- Geometric open note/book cradle -->
+  <path
+    d="M112 222 C112 204 126 192 144 196 L242 218 C250 220 256 227 256 236 L256 382 C256 388 250 392 244 390 L134 364 C121 361 112 349 112 336 Z"
+    fill="url(#page)"
+    fill-opacity="0.95"
+  />
+  <path
+    d="M400 222 C400 204 386 192 368 196 L270 218 C262 220 256 227 256 236 L256 382 C256 388 262 392 268 390 L378 364 C391 361 400 349 400 336 Z"
+    fill="url(#page)"
+    fill-opacity="0.82"
+  />
+
+  <!-- Subtle spine groove -->
+  <rect x="253" y="232" width="6" height="154" rx="3" fill="#0d0d0e" fill-opacity="0.32"/>
+
+  <!-- Subtle ruled study lines on pages -->
+  <rect x="142" y="256" width="76" height="12" rx="6" fill="#18181b" fill-opacity="0.22" transform="rotate(12.5 142 256)"/>
+  <rect x="142" y="294" width="60" height="12" rx="6" fill="#18181b" fill-opacity="0.16" transform="rotate(12.5 142 294)"/>
+  <rect x="294" y="272" width="76" height="12" rx="6" fill="#18181b" fill-opacity="0.22" transform="rotate(-12.5 294 272)"/>
+  <rect x="310" y="306" width="60" height="12" rx="6" fill="#18181b" fill-opacity="0.16" transform="rotate(-12.5 310 306)"/>
+
+  <!-- Crimson medical cross badge rising above the book -->
+  <rect x="200" y="96" width="112" height="112" rx="30" fill="#121214" stroke="#ffffff" stroke-opacity="0.1" stroke-width="4"/>
+  <path
+    d="M242 120 H270 A6 6 0 0 1 276 126 V138 H288 A6 6 0 0 1 294 144 V160 A6 6 0 0 1 288 166 H276 V178 A6 6 0 0 1 270 184 H242 A6 6 0 0 1 236 178 V166 H224 A6 6 0 0 1 218 160 V144 A6 6 0 0 1 224 138 H236 V126 A6 6 0 0 1 242 120 Z"
+    fill="url(#accent)"
+  />
+</svg>

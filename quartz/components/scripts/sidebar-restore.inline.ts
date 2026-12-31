@@ -30,6 +30,17 @@ const VALID_PALETTES = new Set([
   "charcoal-citrus",
 ])
 const LIGHT_PALETTES = new Set(["sand-teal", "arctic-signal"])
+const PALETTE_THEME_COLORS: Record<string, string> = {
+  "mono-red": "#0a0a0a",
+  "ocean-ember": "#091225",
+  "sand-teal": "#efe8dd",
+  "arctic-signal": "#f5f5f5",
+  "crimson-noir": "#000000",
+  "royal-orchid": "#1b002e",
+  "navy-crimson": "#0c172b",
+  "velvet-rose": "#201e22",
+  "charcoal-citrus": "#353131",
+}
 
 function parseWidth(raw: string | null, min: number, max: number, fallback: number): number {
   if (!raw) return fallback
@@ -88,6 +99,19 @@ try {
   root.setAttribute("data-palette", activePalette)
   root.setAttribute("saved-theme", palettePolarity)
   localStorage.setItem("theme", palettePolarity)
+
+  const themeColor = PALETTE_THEME_COLORS[activePalette] ?? "#0a0a0a"
+  const themeMeta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]')
+  if (themeMeta) themeMeta.setAttribute("content", themeColor)
+  const appleBarMeta = document.querySelector<HTMLMetaElement>(
+    'meta[name="apple-mobile-web-app-status-bar-style"]',
+  )
+  if (appleBarMeta) {
+    appleBarMeta.setAttribute(
+      "content",
+      palettePolarity === "light" ? "default" : "black-translucent",
+    )
+  }
 } catch {
   // Ignore storage errors (e.g. private browsing restrictions)
 }

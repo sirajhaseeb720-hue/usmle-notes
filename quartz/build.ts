@@ -11,6 +11,7 @@ import { filterContent } from "./processors/filter"
 import { emitContent } from "./processors/emit"
 import { isOffline, rewriteOfflineRedirects } from "./util/offline"
 import { bundleOfflineAssets } from "./util/offlineAssets"
+import { emitPwaAssets } from "./util/pwa"
 import { closeBuildPool } from "./util/workerPool"
 import cfg from "../quartz"
 import { FilePath, FullSlug, joinSegments, slugifyFilePath } from "./util/path"
@@ -213,6 +214,8 @@ async function buildQuartz(argv: Argv, mut: Mutex, clientRefresh: () => void) {
     if (isOffline(argv)) {
       await rewriteOfflineRedirects(argv.output, ctx.allSlugs)
       await bundleOfflineAssets(argv.output)
+    } else {
+      await emitPwaAssets(argv.output, cfg.configuration)
     }
   } finally {
     // the worker threads parsing and rendering shared (util/workerPool.ts)
@@ -561,6 +564,8 @@ async function rebuild(changes: ChangeEvent[], clientRefresh: () => void, buildD
     if (isOffline(ctx.argv)) {
       await rewriteOfflineRedirects(ctx.argv.output, ctx.allSlugs)
       await bundleOfflineAssets(ctx.argv.output)
+    } else {
+      await emitPwaAssets(ctx.argv.output, cfg.configuration)
     }
     console.log(styleText("green", `Done rebuilding in ${perf.timeSince()}`))
     clearChangeRecord(changesSinceLastBuild)
