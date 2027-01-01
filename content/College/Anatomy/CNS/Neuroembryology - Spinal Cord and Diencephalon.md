@@ -14,6 +14,7 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Anatomy: Embryology)
+  - Snell's Clinical Neuroanatomy (Ch. 18, pp. 516–534)
   - Langman Medical Embryology (14th Ed, Ch. 18, pp. 332–352, 368)
 connections:
   - "related | Spinal Cord, Cauda Equina and Tracts | Differential vertebral growth explains adult L1-L2 conus and cauda equina"

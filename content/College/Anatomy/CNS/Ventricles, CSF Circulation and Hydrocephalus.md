@@ -17,6 +17,7 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Anatomy: Neuroanatomy)
+  - Snell's Clinical Neuroanatomy (Ch. 16, pp. 464–491)
   - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1549, 1555–1556, 1566)
   - Pathoma (Ch. 17 CNS Pathology, p. 190)
   - First Aid 2025 (Neurology, p. 536)
@@ -90,6 +91,11 @@ A **tent-shaped cavity** of the **hindbrain**, situated posterior to the **pons 
 | ==**Roof (Tent-Shaped)**== *(Apex = **Fastigium** projecting into cerebellum)* | - **Superior (upper) half:** **Superior medullary velum** (thin white-matter sheet stretched between the two superior cerebellar peduncles)<br/>- **Inferior (lower) half:** **Inferior medullary velum** + thin ependyma + vascular **tela choroidea** (invaginates as the T-shaped **choroid plexus of the 4th ventricle**) |
 | ==**Foramina (Apertures) in the 4th Ventricle**== *(ONLY exit of CSF into subarachnoid space!)* | 1. **1 Median Aperture — ==Foramen of Magendie==:** Midline opening in the lower roof → drains into **cisterna magna** (cerebellomedullary cistern)<br/>2. **2 Lateral Apertures — ==Foramina of Luschka==:** Paired openings at the tips of the lateral recesses → drain into **pontine / cerebellopontine cisterns** |
 | **Superior & Inferior Continuities** | **Superiorly:** Cerebral aqueduct (→ 3rd ventricle) · **Inferiorly:** **Central canal** of closed medulla & spinal cord |
+
+| Ventricular System Overview | Fourth Ventricle Roof, Floor & Foramen of Magendie |
+| :---: | :---: |
+| ![[CNS - Ventricular System Overview.png\|260]] | ![[CNS - Fourth Ventricle Roof and Floor.png\|340]] |
+| *3D cast of the lateral ventricles (anterior, posterior, inferior horns), 3rd ventricle, cerebral aqueduct, and 4th ventricle (Snell's Clinical Neuroanatomy Fig. 16-3).* | *Posterior view of 4th ventricle showing rhomboid floor (A) and superior/inferior medullary vela, choroid plexus, and foramen of Magendie (B) (Snell's Clinical Neuroanatomy Fig. 16-11).* |
 
 ---
 

@@ -15,6 +15,7 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Anatomy: Histology)
+  - Snell's Clinical Neuroanatomy (Ch. 6, pp. 259–263; Ch. 8, pp. 307–311)
   - Junqueira's Basic Histology (Ch. 9, pp. 186–189)
 connections:
   - "prerequisite | Neuron, Ganglia and Autonomic Nervous System | Multipolar neurons, glia, and gray vs white matter structure"
@@ -50,10 +51,11 @@ Over 90% of the human cerebral cortex is **neocortex (isocortex)** composed of *
 
 ### Cells in the Granular Layers of the Cerebrum (Direct Viva Question!)
 Examiners specifically ask *"Which cells are found in the granular layer of the cerebrum?"*:
-- **1. Stellate (Granule) Cells *(Principal & Defining Cell Type)*:** Small (~8–10 µm) **multipolar interneurons** with polygonal/star-shaped somata, short radiating dendrites, and short axons remaining entirely within the cortex:
+- **1. Stellate (Granule) Cells *(Principal & Defining Cell Type — Snell Neuroanatomy p. 308)*:** Small (~8 µm diameter), polygonal **multipolar interneurons** with multiple branching dendrites and short axons terminating on nearby cortical neurons:
   - **Spiny stellate cells** *(abundant in Layer IV)*: **Excitatory (glutamatergic)** — directly receive specific thalamocortical sensory axons and relay signals vertically up to layers II/III.
   - **Aspiny (smooth) stellate cells** *(including **basket cells** and **chandelier cells**)*: **Inhibitory (GABAergic)** local interneurons that sharpen cortical signaling.
 - **2. Small Pyramidal Cells:** Present alongside stellate cells in **Layer II (external granular layer)**, contributing to short association pathways.
+- *(Note: The **5 classic cortical neuron types** in Snell Neuroanatomy Ch. 8 are **pyramidal cells**, **stellate/granule cells**, **fusiform cells**, **horizontal cells of Cajal**, and **cells of Martinotti**; dense horizontal tangential fibers form the **outer band of Baillarger** in Layer IV [called **stria of Gennari** in visual cortex] and **inner band of Baillarger** in Layer V.)*
 - **Regional Cortical Variation (Viva Bonus!):**
   - **Granular Cortex (Koniocortex):** **Layers II & IV** are extremely thick/prominent — found in **primary sensory areas** (primary visual cortex area 17, primary somatosensory cortex 3/1/2, primary auditory cortex 41/42).
   - **Agranular Cortex:** **Layers II & IV** are very thin/almost absent, while **Layer V** (Betz pyramidal cells) is huge — found in **primary motor cortex (precentral gyrus, area 4)**.

@@ -15,6 +15,7 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Anatomy: Neuroanatomy)
+  - Snell's Clinical Neuroanatomy (Ch. 17, pp. 492–515)
   - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1561–1567, 1640–1642)
   - First Aid 2025 (Neurology, pp. 535, 547–551)
 connections:

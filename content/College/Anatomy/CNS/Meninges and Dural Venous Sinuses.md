@@ -14,6 +14,7 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Anatomy: Neuroanatomy)
+  - Snell's Clinical Neuroanatomy (Ch. 15, pp. 446–463)
   - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1550–1559)
 connections:
   - "prerequisite | Skull, Cranial Cavity and Cranial Fossae | Endosteal dura lines cranial fossae; folds anchor to crista galli and petrous ridges"

@@ -16,6 +16,7 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Anatomy: Neuroanatomy)
+  - Snell's Clinical Neuroanatomy (Ch. 7, pp. 277–306; Ch. 8, pp. 307–326; Ch. 9, pp. 327–337)
   - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1561–1563)
   - Guyton Medical Physiology (Ch. 58, pp. 714–721)
   - First Aid 2025 (Neurology, pp. 529, 547, 736–737)
@@ -88,6 +89,9 @@ Cerebral white matter consists of myelinated axons grouped into **three function
 | **4. Retrolentiform Part** *(posterior to lentiform)* | - **Optic radiation** (LGN → calcarine visual cortex)<br/>- Parietopontine & occipitopontine fibers | **Anterior choroidal artery** (branch of ICA) |
 | **5. Sublentiform Part** *(inferior to lentiform)* | - **Auditory radiation** (MGB → Heschl's gyrus, areas 41/42)<br/>- **Meyer's loop** (inferior optic radiation) & temporopontine fibers | **Anterior choroidal artery** |
 
+![[CNS - Internal Capsule.png|380]]
+*Horizontal section of the cerebral hemisphere illustrating the V-shaped internal capsule (anterior limb, genu, posterior limb) wedged between caudate/thalamus medially and lentiform nucleus laterally (Snell's Clinical Neuroanatomy Fig. 7-19).*
+
 > [!warning] High-Yield Clinical Viva: Internal Capsule Stroke
 > Because fibers are tightly packed, a tiny **lacunar infarct or hypertensive hemorrhage** (Charcot-Bouchard aneurysm of lenticulostriate arteries) in the **genu & posterior limb** causes dense **contralateral pure motor hemiplegia** affecting face, arm, and leg equally (and contralateral hemianesthesia if superior thalamic radiation is involved).
 
@@ -112,7 +116,10 @@ Cerebral white matter consists of myelinated axons grouped into **three function
 ### Fornix: Parts & Role
 - **Role (Core Viva Answer!):** The **fornix** is the **main efferent fiber tract of the hippocampus** (connecting hippocampus → **mammillary bodies** of the hypothalamus & septal nuclei) — the essential output arm of the **Papez circuit** for **converting short-term memory into long-term declarative memory** and emotional processing. *(Also carries reciprocal cholinergic afferents from septal nuclei back to hippocampus.)*
 - **Anatomical Course / Parts:**
-  **Alveus** → **Fimbria** → **Crura of fornix** *(united across midline by **hippocampal commissure**)* → **Body of fornix** *(suspended beneath septum pellucidum, forming roof of 3rd ventricle)* → **Columns of fornix** *(arch anterior to interventricular foramen of Monro; split around anterior commissure into **postcommissural fibers** → **mammillary bodies** and **precommissural fibers** → **septal nuclei**)*.
+  **Alveus** → **Fimbria** → **Crura of fornix** *(united across midline by **hippocampal commissure**)* → **Body of fornix** *(suspended beneath septum pellucidum, forming roof of 3rd ventricle)* → **Columns of fornix** *(arch anterior to interventricular foramen of Monro; split around anterior commissure into **postcommissural fibers** → **mammillary bodies**, anterior thalamic nuclei, & midbrain tegmentum, and **precommissural fibers** → **septal nuclei**, preoptic area, anterior hypothalamus, & stria medullaris thalami — Snell Neuroanatomy p. 333)*.
+
+![[CNS - Limbic System and Hippocampus Connections.png|380]]
+*Afferent and efferent connections of the hippocampus, fornix, mammillary bodies, anterior thalamic nucleus, and cingulate gyrus forming the Papez limbic circuit (Snell's Clinical Neuroanatomy Fig. 9-7).*
 
 ```mermaid
 flowchart LR
