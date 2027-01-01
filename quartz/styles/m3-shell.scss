@@ -192,6 +192,7 @@ body {
 
       & > :not(.graph),
       .graph > h3,
+      .graph > .kg-sidebar-head-wrap,
       .graph > .graph-outer {
         display: none;
       }
@@ -810,6 +811,7 @@ body {
 
   & > .graph {
     flex: 0 0 auto;
+    width: 100%;
   }
 
   & > .toc {
@@ -2270,7 +2272,7 @@ body.m3-toc-open {
   position: fixed;
   left: 50%;
   bottom: max(1.5rem, env(safe-area-inset-bottom, 1.5rem));
-  z-index: 1200;
+  z-index: 1600;
   display: inline-flex;
   align-items: center;
   gap: 0.75rem;

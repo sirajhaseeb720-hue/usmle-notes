@@ -106,7 +106,7 @@ function setupReaderModeExit(rootEl: HTMLElement): () => void {
 function setupModalCloseButtons(): () => void {
   const cleanups: Array<() => void> = []
 
-  // Search modal close button
+  // Search modal close button (only for legacy search prompts; SmartSearch renders its own .ks-close-btn)
   for (const prompt of document.querySelectorAll<HTMLElement>(".search-prompt")) {
     prompt.querySelectorAll(".search-close-btn").forEach((el) => el.remove())
     const btn = document.createElement("button")
@@ -127,22 +127,9 @@ function setupModalCloseButtons(): () => void {
     })
   }
 
-  // Global Graph modal close button + hint (mounted on .global-graph-outer so PixiJS canvas init doesn't wipe them)
-  for (const graphOuter of document.querySelectorAll<HTMLElement>(".global-graph-outer")) {
+  // Global Graph modal hint (only visible in Network mode; TreeGraphEnhancer renders the unified close button)
+  for (const graphOuter of document.querySelectorAll<HTMLElement>(".global-graph-outer:not(.kg-standalone-modal)")) {
     graphOuter.querySelectorAll(".graph-close-btn, .global-graph-hint").forEach((el) => el.remove())
-
-    const btn = document.createElement("button")
-    btn.type = "button"
-    btn.className = "modal-close-btn graph-close-btn"
-    btn.setAttribute("aria-label", "Close global graph")
-    btn.title = "Close (Esc)"
-    btn.innerHTML = CLOSE_ICON
-    const onClick = (e: MouseEvent) => {
-      e.stopPropagation()
-      dispatchEscape()
-    }
-    btn.addEventListener("click", onClick)
-    graphOuter.appendChild(btn)
 
     const hint = document.createElement("div")
     hint.className = "global-graph-hint"
@@ -150,8 +137,6 @@ function setupModalCloseButtons(): () => void {
     graphOuter.appendChild(hint)
 
     cleanups.push(() => {
-      btn.removeEventListener("click", onClick)
-      btn.remove()
       hint.remove()
     })
   }

@@ -86,6 +86,7 @@ function isAppShellFile(rel: string): boolean {
   if (/^component-[a-f0-9]+\.css$/i.test(rel)) return true
   if (/^static\/icons-[a-f0-9]+\.svg$/i.test(rel)) return true
   if (rel === "static/contentIndex.json") return true
+  if (rel === "static/knowledgeGraph.json") return true
   if (rel === "static/encryptedContentIndex.json") return true
   if (rel === "static/icon.svg" || rel === "static/icon.png") return true
   if (rel === "static/pwa-192.png" || rel === "static/pwa-512.png") return true

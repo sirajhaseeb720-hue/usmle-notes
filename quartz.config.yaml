@@ -150,13 +150,21 @@ plugins:
   - source: "@quartz-community/graph"
     enabled: true
     options:
+      localGraph:
+        showTags: false
+        repelForce: 0.9
+        linkDistance: 44
+        fontSize: 0.72
+        opacityScale: 2.2
       globalGraph:
+        showTags: false
         enableRadial: false
-        repelForce: 0.6
-        centerForce: 0.35
-        opacityScale: 1.6
-        scale: 0.85
-        fontSize: 0.65
+        repelForce: 1.15
+        centerForce: 0.28
+        linkDistance: 58
+        opacityScale: 2.4
+        scale: 0.95
+        fontSize: 0.75
     layout:
       position: right
       priority: 10
