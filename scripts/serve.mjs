@@ -10,7 +10,7 @@ const ENABLE_SERVE = !args.has("--no-serve")
 const ENABLE_DEPLOY = !args.has("--no-deploy")
 
 const PORT = Number(process.env.PORT || 8080)
-const VAULT_ROOT = process.env.OBSIDIAN_VAULT || "/Users/sirajhaseeb/Documents/USMLE/Notes"
+const VAULT_ROOT = process.env.OBSIDIAN_VAULT || "/Users/sirajhaseeb/Documents/Notes/Notes"
 const PUBLIC_DIR = path.resolve(process.cwd(), "public")
 
 const TOGGLE_DEPLOY_DELAY_MS = Number(process.env.TOGGLE_DEPLOY_DELAY_MS || 10_000)

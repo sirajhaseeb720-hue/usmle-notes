@@ -2,7 +2,7 @@
 import fs from "node:fs"
 import path from "node:path"
 
-const VAULT_ROOT = process.env.OBSIDIAN_VAULT || "/Users/sirajhaseeb/Documents/USMLE/Notes"
+const VAULT_ROOT = process.env.OBSIDIAN_VAULT || "/Users/sirajhaseeb/Documents/Notes/Notes"
 const SKIP_DIRS = new Set([".obsidian", ".trash", ".git", "Attachments", "node_modules"])
 
 let updated = 0

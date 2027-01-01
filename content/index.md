@@ -10,7 +10,7 @@ High-yield **USMLE & medical study notes**, organized by discipline with compari
 ### [[General Principles/Microbiology/index|Microbiology]]
 - **[[General Principles/Microbiology/Clinical Bacteriology/index|Clinical Bacteriology]]** — [[Staphylococcus aureus]], [[Staphylococcus epidermidis]], [[Staphylococcus saprophyticus]]
 - **[[General Principles/Microbiology/Parasitology/index|Parasitology]]** — [[Malaria (Plasmodium spp.)]]
-- **[[General Principles/Microbiology/Antimicrobials/index|Antimicrobials]]** — [[Cephalosporins]]
+- **[[General Principles/Microbiology/Antimicrobials/index|Antimicrobials]]** — [[Cephalosporins]], [[Vancomycin]]
 
 ## High-Yield Organ Systems
 

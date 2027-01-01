@@ -3,7 +3,7 @@ import fs from "node:fs"
 import path from "node:path"
 import matter from "gray-matter"
 
-const VAULT_ROOT = process.env.OBSIDIAN_VAULT || "/Users/sirajhaseeb/Documents/USMLE/Notes"
+const VAULT_ROOT = process.env.OBSIDIAN_VAULT || "/Users/sirajhaseeb/Documents/Notes/Notes"
 const ATTACHMENTS_DIR = path.join(VAULT_ROOT, "Attachments")
 const CONTENT_DIR = path.resolve(process.cwd(), "content")
 const SKIP_DIRS = new Set([".obsidian", ".trash", ".git", "Attachments", "node_modules"])
@@ -16,7 +16,7 @@ if (!fs.existsSync(VAULT_ROOT)) {
 // 1. Clean content/ except .gitkeep
 for (const entry of fs.readdirSync(CONTENT_DIR)) {
   if (entry === ".gitkeep") continue
-  fs.rmSync(path.join(CONTENT_DIR, entry), { recursive: true, force: true })
+  fs.rmSync(path.join(CONTENT_DIR, entry), { recursive: true, force: true, maxRetries: 5, retryDelay: 100 })
 }
 
 // 2. Scan vault recursively and copy ONLY notes with `publish: true` in frontmatter,
