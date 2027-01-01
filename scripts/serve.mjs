@@ -253,7 +253,7 @@ if (ENABLE_SERVE) {
   })
 
   server.listen(PORT, "127.0.0.1", () => {
-    console.log(`USMLE Notes live preview running at http://localhost:${PORT}`)
+    console.log(`Note Vault live preview running at http://localhost:${PORT}`)
     console.log(`Watching Obsidian vault: ${VAULT_ROOT}`)
     if (ENABLE_DEPLOY) {
       console.log("Auto-deploy to Cloudflare Pages: ENABLED (10s after publish toggle, 60s after edits)")

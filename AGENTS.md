@@ -1,4 +1,4 @@
-# USMLE Notes Website (`usmle-notes`)
+# Note Vault Website (`usmle-notes`)
 
 This workspace contains the **Quartz v5** static site that publishes selected Obsidian notes from the user's USMLE vault to **Cloudflare Pages**.
 

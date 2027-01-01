@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: USMLE Notes
-  pageTitleSuffix: " | USMLE Notes"
+  pageTitle: Note Vault
+  pageTitleSuffix: " | Note Vault"
   enableSPA: true
   enablePopovers: true
   prefetch: viewport

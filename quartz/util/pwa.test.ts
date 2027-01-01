@@ -38,12 +38,12 @@ describe("emitPwaAssets", () => {
       )
       await fs.writeFile(path.join(tmpDir, "attachments", "diagram.png"), "png-bytes")
 
-      const cfg = { pageTitle: "USMLE Notes" } as GlobalConfiguration
+      const cfg = { pageTitle: "Note Vault" } as GlobalConfiguration
       await emitPwaAssets(tmpDir, cfg)
 
       const manifestRaw = await fs.readFile(path.join(tmpDir, "manifest.webmanifest"), "utf-8")
       const manifest = JSON.parse(manifestRaw)
-      assert.strictEqual(manifest.name, "USMLE Notes")
+      assert.strictEqual(manifest.name, "Note Vault")
       assert.strictEqual(manifest.display, "standalone")
       assert.ok(manifest.icons.some((i: { purpose?: string }) => i.purpose === "maskable"))
       assert.ok(manifest.shortcuts.some((s: { url: string }) => s.url === "/?action=search"))

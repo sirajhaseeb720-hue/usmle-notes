@@ -216,7 +216,7 @@ const HomeDashboard: QuartzComponent = ({ fileData, allFiles, cfg }: QuartzCompo
     })
   }
 
-  const heroTitle = fileData.frontmatter?.title ?? cfg.pageTitle ?? "USMLE Notes"
+  const heroTitle = fileData.frontmatter?.title ?? cfg.pageTitle ?? "Note Vault"
   const heroDesc =
     "High-yield USMLE & medical study notes — organized by discipline with comparison tables, clinical vignettes, flowcharts, and self-test questions."
 
@@ -228,7 +228,7 @@ const HomeDashboard: QuartzComponent = ({ fileData, allFiles, cfg }: QuartzCompo
 
         <div class="m3-hero-eyebrow">
           <span class="m3-hero-dot" aria-hidden="true" />
-          <span>USMLE Study Vault</span>
+          <span>Medical Study Hub</span>
           <span class="m3-hero-sep" aria-hidden="true">·</span>
           <span>{totalNotes} {totalNotes === 1 ? "Note" : "Notes"}</span>
           <span class="m3-hero-sep" aria-hidden="true">·</span>

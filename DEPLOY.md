@@ -1,4 +1,4 @@
-# Publishing Your USMLE Notes to Cloudflare Pages
+# Publishing Note Vault to Cloudflare Pages
 
 ## One-Time Setup (GitHub + Cloudflare Pages)
 

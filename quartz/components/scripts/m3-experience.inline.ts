@@ -450,7 +450,7 @@ function ensureAppearanceSheet(): HTMLElement {
               <span data-pwa-install-title>Install App</span>
             </div>
             <p class="m3-pwa-card-desc" data-pwa-install-desc>
-              Add USMLE Notes to your home screen or dock for a full-screen app experience.
+              Add Note Vault to your home screen or dock for a full-screen app experience.
             </p>
           </div>
           <div class="m3-pwa-card-actions" data-pwa-install-actions>
@@ -1664,8 +1664,8 @@ const PWA_STORAGE_KEYS = {
   syncedAt: "pwa-offline-synced-at",
 }
 
-const PWA_PAGES_CACHE = "usmle-pages-v1"
-const PWA_ASSETS_CACHE = "usmle-assets-v1"
+const PWA_PAGES_CACHE = "note-vault-pages-v1"
+const PWA_ASSETS_CACHE = "note-vault-assets-v1"
 
 let deferredInstallPrompt: BeforeInstallPromptEvent | null = null
 let pwaSwRegistration: ServiceWorkerRegistration | null = null
@@ -1817,7 +1817,7 @@ function syncPwaSheetState() {
 
   const standalone = isStandaloneMode()
   if (standalone) {
-    if (installTitle) installTitle.textContent = "USMLE Notes App"
+    if (installTitle) installTitle.textContent = "Note Vault App"
     if (installDesc) installDesc.textContent = "Running as an installed standalone app."
     if (installBtn) installBtn.hidden = true
     if (installedBadge) installedBadge.hidden = false
@@ -1825,7 +1825,7 @@ function syncPwaSheetState() {
     if (installTitle) installTitle.textContent = "Install App"
     if (installDesc) {
       installDesc.textContent =
-        "Install USMLE Notes to your home screen or dock for quick, full-screen access."
+        "Install Note Vault to your home screen or dock for quick, full-screen access."
     }
     if (installBtn) installBtn.hidden = false
     if (installedBadge) installedBadge.hidden = true
@@ -1949,7 +1949,7 @@ async function triggerPwaInstall() {
     await promptEvent.prompt()
     const choice = await promptEvent.userChoice
     if (choice.outcome === "accepted") {
-      showSnackbar("Installing USMLE Notes…")
+      showSnackbar("Installing Note Vault…")
     }
   } catch {
     // Ignore dismissed/aborted prompt errors
@@ -2009,9 +2009,12 @@ async function syncOfflineLibrary(opts: { manual: boolean; forceVerify: boolean 
     }
 
     // Determine which entries need to be fetched
+    const hasCachedPages = (await pagesCache.keys()).length > 0
+    const hasCachedAssets = (await assetsCache.keys()).length > 0
     const toFetch: OfflineManifestEntry[] = []
     for (const entry of manifest.entries) {
-      if (savedHashes[entry.url] !== entry.hash) {
+      const cacheMissing = entry.kind === "page" ? !hasCachedPages : !hasCachedAssets
+      if (savedHashes[entry.url] !== entry.hash || cacheMissing) {
         toFetch.push(entry)
       } else if (opts.forceVerify) {
         const targetCache = entry.kind === "page" ? pagesCache : assetsCache
@@ -2206,7 +2209,7 @@ function initPwaOnce() {
   window.addEventListener("appinstalled", () => {
     deferredInstallPrompt = null
     syncPwaSheetState()
-    showSnackbar("USMLE Notes installed")
+    showSnackbar("Note Vault installed")
   })
 
   window.addEventListener("online", () => {
