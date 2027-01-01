@@ -14,6 +14,7 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Anatomy: Neuroanatomy)
+  - Snell's Clinical Neuroanatomy (Ch. 6, pp. 257–276)
   - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1565–1566)
   - Guyton Medical Physiology (Ch. 57, pp. 680–688)
   - First Aid 2025 (Neurology, p. 531)
@@ -57,6 +58,11 @@ publish: true
 | **Middle Cerebellar Peduncle (MCP)** *(Brachium pontis — Largest)* | **Pons** | **Exclusively AFFERENT** — crossed **pontocerebellar fibers** from contralateral pontine nuclei (corticopontocerebellar pathway) |
 | **Inferior Cerebellar Peduncle (ICP)** *(Restiform body)* | **Medulla oblongata** | **Mainly AFFERENT** — **posterior spinocerebellar**, cuneocerebellar, **olivocerebellar** (climbing fibers), vestibulocerebellar; minor efferents to vestibular nuclei |
 
+| Three Cerebellar Peduncles | Cerebellar Cortical Functional Circuit |
+| :---: | :---: |
+| ![[CNS - Cerebellar Peduncles.png\|340]] | ![[CNS - Cerebellar Cortical Circuit.png\|340]] |
+| *Superior, middle, and inferior cerebellar peduncles linking the cerebellum to midbrain, pons, and medulla (Snell's Clinical Neuroanatomy Fig. 6-9).* | *Functional circuit showing mossy & climbing fiber afferents, granule/Purkinje/interneuron processing, and deep nuclear outflow (Snell's Clinical Neuroanatomy Fig. 6-8).* |
+
 ---
 
 ## 2. Deep Cerebellar Nuclei (Intracerebellar Nuclei)
@@ -82,7 +88,7 @@ Every excitatory input entering the cerebellar cortex arrives via one of two fib
 | Feature | ==Mossy Fibers== | Climbing Fibers |
 | :--- | :--- | :--- |
 | **Origin** | **ALL cerebellar afferents EXCEPT the inferior olive:**<br/>- Pontocerebellar (cortex via pons)<br/>- Spinocerebellar (muscle spindles/GTOs)<br/>- Vestibulocerebellar & reticulocerebellar | **Exclusively** from the **contralateral inferior olivary nucleus** (olivocerebellar tract via ICP) |
-| **Termination & Synaptic Circuit** | 1. Give off an **excitatory collateral directly to the deep cerebellar nuclei** (turns movement "ON")<br/>2. End in **granular layer** as expanded mossy rosettes inside **cerebellar glomeruli**, exciting hundreds of **granule cells** → axons ascend as **parallel fibers** → excite thousands of **Purkinje cells** (weak **"simple spikes"**) | 1. Give off an excitatory collateral to deep cerebellar nuclei<br/>2. Climb directly up the molecular layer and wrap **1:1** around a single **Purkinje cell dendritic tree** → trigger powerful, prolonged **"complex spikes"** |
+| **Termination & Synaptic Circuit** | 1. Give off an **excitatory collateral directly to the deep cerebellar nuclei** (turns movement "ON")<br/>2. End in **granular layer** as expanded mossy rosettes inside **cerebellar glomeruli**, exciting hundreds of **granule cells** → axons ascend as **parallel fibers** → **one mossy fiber exerts a diffuse excitatory effect, stimulating thousands of Purkinje cells** (weak **"simple spikes"**) | 1. Give off an excitatory collateral to deep cerebellar nuclei<br/>2. Climb directly up the molecular layer like a vine and wrap around Purkinje dendrites → **each Purkinje cell contacts ONLY ONE climbing fiber** (though one climbing fiber contacts 1–10 Purkinje cells) → triggers powerful **"complex spikes"** |
 | **Neurotransmitter** | **Glutamate** (excitatory) | **Glutamate** (excitatory) |
 | **Functional Role (Guyton)** | **Primary real-time driver of cerebellar motor coordination:** provides continuous rapid motor-plan ("efference copy") and proprioceptive feedback to excite deep nuclei first ("turn-on signal"), followed milliseconds later by Purkinje cell inhibition ("turn-off / damping signal") so movements stop accurately without overshoot! | **Motor learning & error correction:** signals mismatch between intended and actual movement, inducing long-term depression (LTD) at parallel fiber–Purkinje synapses to refine motor skills |
 

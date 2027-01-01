@@ -13,6 +13,7 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Anatomy: Neuroanatomy)
+  - Snell's Clinical Neuroanatomy (Ch. 2, pp. 61–98; Ch. 14, pp. 415–445)
   - Snell's Clinical Anatomy by Regions (Ch. 1, pp. 74–86)
   - Junqueira's Basic Histology (Ch. 9, pp. 172–177, 186, 198)
 connections:
@@ -82,6 +83,9 @@ flowchart LR
 | **Preganglionic Neurotransmitter** | **Acetylcholine (ACh)** → nicotinic ($N_N$) receptors | **Acetylcholine (ACh)** → nicotinic ($N_N$) receptors |
 | **Postganglionic Neurotransmitter** | **Norepinephrine (NE)** *(Exceptions: **ACh** at eccrine **sweat glands** and some skeletal muscle vasodilator vessels; **adrenal medulla** is a modified sympathetic ganglion secreting Epinephrine/NE directly into blood)* | **Acetylcholine (ACh)** → muscarinic ($M$) receptors |
 | **Distribution** | **Widespread** (body wall, limbs, blood vessels, sweat glands, arrector pili, plus all viscera) — high divergence (1:10–20) | **Localized / discrete** (head, thoracic, abdominal, and pelvic viscera — **NO supply to limbs or body wall skin/vessels**) |
+
+![[CNS - ANS Sympathetic and Parasympathetic Outflow.png|420]]
+*Efferent organization of the autonomic nervous system showing craniosacral parasympathetic (CN III, VII, IX, X & S2–S4, blue) and thoracolumbar sympathetic (T1–L2, red) outflows and ganglia (Snell's Clinical Neuroanatomy Fig. 14-2).*
 
 ### High-Yield Anatomical Pathways (Viva Favorites)
 - **White vs. Gray Rami Communicantes:**

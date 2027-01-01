@@ -17,6 +17,7 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Anatomy: Neuroanatomy)
+  - Snell's Clinical Neuroanatomy (Ch. 5, pp. 213–256; Ch. 11, pp. 351–390; Ch. 16, pp. 472–474)
   - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1564–1566, 1666–1682)
   - First Aid 2025 (Neurology, pp. 537–538)
 connections:
@@ -129,6 +130,9 @@ The **rhomboid fossa** is the **diamond-shaped dorsal surface of the pons (upper
 | ==**Hypoglossal trigone**== | Small medial triangle in upper medullary floor (inferior to striae) | **Hypoglossal nucleus (CN XII)** |
 | ==**Vagal trigone**== | Small lateral triangle inferolateral to hypoglossal trigone | **Dorsal motor nucleus of vagus (CN X)** |
 | **Area postrema** | Narrow strip at inferior apex (above obex), separated by funiculus separans | **Chemoreceptor trigger zone (vomiting center)** — lacks a blood-brain barrier! |
+
+![[CNS - Rhomboid Fossa.png|420]]
+*Posterior surface of the brainstem (cerebellum removed) illustrating the diamond-shaped rhomboid fossa, facial colliculus, sulcus limitans, substantia ferruginea, vestibular area, striae medullares, dorsal CN IV exit, and all three cerebellar peduncles (Snell's Clinical Neuroanatomy Fig. 16-10).*
 
 ---
 

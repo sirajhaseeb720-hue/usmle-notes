@@ -16,6 +16,7 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Anatomy: Neuroanatomy)
+  - Snell's Clinical Neuroanatomy (Ch. 4, pp. 159–212)
   - Snell's Clinical Anatomy by Regions (Ch. 2, pp. 169–176, 208)
   - Guyton Medical Physiology (Ch. 56, pp. 671–673)
   - First Aid 2025 (Neurology, p. 543)
@@ -68,8 +69,8 @@ publish: true
 ## 2. Nucleus Dorsalis (Clarke's Column / Thoracic Nucleus)
 
 - **Location:** Base of the **posterior gray horn** (Rexed **lamina VII**, medial side) of the spinal cord.
-- **Segmental Extension (Classic Viva Question!):** ==**C8 to L2 (or L3)**== spinal cord segments!
-- **Function:** Contains **2nd-order neurons** that receive proprioceptive inputs (muscle spindles, Golgi tendon organs) from the **lower limb and lower trunk** (via fasciculus gracilis / dorsal roots) and give rise to the **ipsilateral posterior (dorsal) spinocerebellar tract**.
+- **Segmental Extension (Classic Viva Question!):** ==**C8 to L3 (or L4)**== per *Snell's Clinical Neuroanatomy* (p. 168) *(many physiology/board texts cite **C8–L2/L3** — state **C8 to L3/L4** in Snell-based anatomy vivas!)*
+- **Function:** Contains **2nd-order neurons** that receive proprioceptive inputs (muscle spindles, Golgi tendon organs) from the **lower limb and lower trunk** (via fasciculus gracilis / dorsal roots) and give rise to the **ipsilateral posterior (dorsal) spinocerebellar tract** *(and per Snell Neuroanatomy, also contributes to the anterior spinocerebellar tract)*.
 - **Termination:** Ascends ipsilaterally through the **inferior cerebellar peduncle** to reach the cerebellar cortex (**unconscious proprioception**).
 - *Viva Pearl:* Because Clarke's column ends cranially at **C8**, unconscious proprioception from the **upper limb (above C8)** relays instead in the **accessory (external) cuneate nucleus** in the medulla (cuneocerebellar tract).
 
@@ -87,7 +88,7 @@ Every conscious sensory pathway follows a **three-neuron chain**:
 | **Dorsal Column–Medial Lemniscus (DCML)**<br/>*(Fasciculus gracilis = lower limb/T7 & below; Fasciculus cuneatus = upper limb/T6 & above)* | **Fine (discriminative) touch**, **vibration**, **conscious proprioception**, two-point discrimination | DRG → ascends **ipsilaterally** in dorsal column | **Nucleus gracilis** & **Nucleus cuneatus** *(lower medulla)* | ==**Sensory decussation**== in **lower closed medulla** as **internal arcuate fibers** | Contralateral **Medial Lemniscus** | **VPL nucleus of thalamus** → Postcentral gyrus (areas 3, 1, 2) |
 | **Lateral Spinothalamic Tract** *(Anterolateral System)* | **Pain** & **temperature** | DRG → Lissauer's tract (ascends 1–2 segments) | **Substantia gelatinosa / Nucleus proprius** *(dorsal horn)* | **Anterior white commissure** of spinal cord *(1–2 segments above entry)* | Contralateral **Spinal Lemniscus** | **VPL nucleus of thalamus** → Postcentral gyrus |
 | **Anterior Spinothalamic Tract** | **Crude touch** & **pressure** | DRG | Dorsal horn (Nucleus proprius) | **Anterior white commissure** of spinal cord | Contralateral **Spinal Lemniscus** | **VPL nucleus of thalamus** → Postcentral gyrus |
-| **Posterior (Dorsal) Spinocerebellar Tract** | **Unconscious proprioception** (lower limb/trunk) | DRG | **Nucleus dorsalis (Clarke's column, C8–L2/L3)** | **Uncrossed** *(stays ipsilateral)* | Lateral funiculus → **Inferior cerebellar peduncle** | Cerebellar cortex *(no thalamic 3rd-order neuron)* |
+| **Posterior (Dorsal) Spinocerebellar Tract** | **Unconscious proprioception** (lower limb/trunk) | DRG | **Nucleus dorsalis (Clarke's column, C8–L3/L4)** | **Uncrossed** *(stays ipsilateral)* | Lateral funiculus → **Inferior cerebellar peduncle** | Cerebellar cortex *(no thalamic 3rd-order neuron)* |
 | **Anterior (Ventral) Spinocerebellar Tract** | **Unconscious proprioception** (lower limb) | DRG | Laminae V–VII (spinal border cells) | **Double-crossed** *(crosses in cord → ascends → crosses back in **superior cerebellar peduncle**)* → functionally **ipsilateral** | **Superior cerebellar peduncle** | Cerebellar cortex |
 
 ```mermaid
@@ -155,7 +156,7 @@ flowchart TD
 > 1. **At what vertebral level does the spinal cord end in an adult vs. a newborn, and where is lumbar puncture performed?**
 >    In adults, at the **lower border of L1 (L1–L2 disc)**; in newborns, at **L3**. Because the subarachnoid space extends to **S2**, lumbar puncture is safely performed at **L3–L4 or L4–L5** (supracristal plane).
 > 2. **What is Nucleus dorsalis (Clarke's column), what is its segmental extent, and which tract arises from it?**
->    It is a column of 2nd-order proprioceptive neurons in lamina VII at the base of the posterior gray horn extending from **C8 to L2/L3**, giving rise to the ipsilateral **posterior (dorsal) spinocerebellar tract**.
+>    It is a column of large 2nd-order proprioceptive neurons at the base of the posterior gray horn extending from **C8 to L3/L4** (*Snell's Clinical Neuroanatomy*; some sources cite C8–L2/L3), giving rise to the ipsilateral **posterior (dorsal) spinocerebellar tract**.
 > 3. **What forms the cauda equina?**
 >    The elongated dorsal and ventral roots of spinal nerves **L2 through Co1** descending below the conus medullaris around the **filum terminale internum** inside the lumbar cistern.
 > 4. **Compare the sites of decussation of the DCML, spinothalamic, and corticospinal tracts.**

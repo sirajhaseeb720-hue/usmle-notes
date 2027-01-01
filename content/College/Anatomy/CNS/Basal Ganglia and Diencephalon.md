@@ -16,6 +16,7 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Anatomy: Neuroanatomy)
+  - Snell's Clinical Neuroanatomy (Ch. 9, pp. 332–333; Ch. 10, pp. 338–350; Ch. 12, pp. 391–400; Ch. 13, pp. 401–414)
   - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1563–1566, 1808)
   - Guyton Medical Physiology (Ch. 57, pp. 690–695; Ch. 59, pp. 714–721; Ch. 75)
   - First Aid 2025 (Neurology, pp. 529–532)
@@ -59,11 +60,15 @@ Strictly speaking, the **basal ganglia** are deep subcortical **CNS nuclei** (te
 - **Primary Function (The Putamen Motor Loop — Guyton):**
   - Works in close association with the **primary motor, premotor, and somatosensory cortices** to **execute subconscious, learned, complex patterns of voluntary motor activity** (e.g., writing letters of the alphabet, cutting paper with scissors, hammering a nail, throwing a ball, vocalization).
   - *Contrast with Caudate Nucleus:* The **caudate circuit** handles **cognitive planning** and sequencing of motor patterns (receiving broad association cortex inputs), whereas the **putamen circuit** executes the actual motor pattern.
-- **Key Neurotransmitters of the Putamen & Basal Ganglia:**
-  - ==**GABA (Inhibitory):**== The **principal neurotransmitter synthesized and released by putamen (striatal) projection neurons** (medium spiny neurons projecting to GPi/GPe and SNr).
-  - ==**Dopamine (Modulatory — from SNc):**== Nigrostriatal dopaminergic fibers terminate in the putamen/caudate — **excitatory on D1 receptors** (facilitates **direct pathway** → promotes movement) and **inhibitory on D2 receptors** (inhibits **indirect pathway** → also promotes movement).
-  - **Glutamate (Excitatory):** Corticostriatal afferents entering the putamen from motor/sensory cortex; also subthalamic nucleus output.
-  - **Acetylcholine (ACh):** Released by intrinsic **cholinergic interneurons** within the putamen/striatum (balances dopamine — hence antimuscarinics help Parkinson's tremor).
+- **Key Neurotransmitters of the Putamen & Basal Ganglia (Snell Neuroanatomy pp. 341–342):**
+  - ==**GABA (Inhibitory):**== The **principal neurotransmitter synthesized and released by putamen (striatal) projection neurons** — **striatopallidal** fibers to globus pallidus use **GABA**; **striatonigral** fibers to substantia nigra use **GABA, acetylcholine, or substance P**.
+  - ==**Dopamine (Modulatory — from SNc):**== Nigrostriatal dopaminergic fibers terminate in the caudate and putamen — **excitatory on D1 receptors** (facilitates **direct pathway** → promotes movement) and **inhibitory on D2 receptors** (inhibits **indirect pathway** → also promotes movement).
+  - **Glutamate (Excitatory):** Corticostriate afferents entering the putamen from motor/sensory cortex; also subthalamic nucleus output.
+  - **Acetylcholine (ACh) & Serotonin:** Intrinsic **cholinergic interneurons** within the putamen/striatum balance dopamine; ascending brainstem striatal fibers release inhibitory **serotonin**.
+  - *Globus Pallidus Efferents (Pallidofugal — Snell p. 342):* **Ansa lenticularis** (to thalamus), **fasciculus lenticularis** (to subthalamus), **pallidotegmental**, and **pallidosubthalamic** fibers.
+
+![[CNS - Basal Nuclei Neurotransmitters.png|360]]
+*Basal nuclei afferent and efferent pathways with their specific neurotransmitters (glutamate, GABA, dopamine, acetylcholine, substance P, serotonin) (Snell's Clinical Neuroanatomy Fig. 10-4).*
 
 ### Classic Basal Ganglia Lesions
 
@@ -108,17 +113,16 @@ The **diencephalon** forms the central core of the forebrain, lying between the 
 
 ---
 
-## 3. Hypothalamus vs. Hippocampus Afferents (Direct Viva Comparison)
+## 3. Hypothalamus vs. Hippocampus Afferents (Exact Snell Neuroanatomy Lists!)
 
-Examiners love asking students to contrast the **afferent connections** of the **hypothalamus** with those of the **hippocampus**!
+Examiners frequently ask students to list and contrast **Snell's exact afferent connections of the hypothalamus (Table 13-1, p. 406)** vs. **Snell's 6 groups of afferent connections of the hippocampus (pp. 332–333)**:
 
-| Feature | Hypothalamus Afferents *(Homeostatic & Visceral Integrator)* | Hippocampus Afferents *(Memory Consolidation Hub)* |
+| Feature | Hypothalamus Afferents *(Snell Table 13-1, p. 406)* | Hippocampus Afferents *(Snell 6 Groups, pp. 332–333)* |
 | :--- | :--- | :--- |
-| **Primary / Dominant Afferent Input** | **Diverse visceral, limbic, sensory, and humoral inputs** from brainstem, forebrain, and blood | ==**Entorhinal cortex**== (via the **perforant path** and **alvear path**) — brings highly processed multimodal association info from entire neocortex |
-| **Limbic Inputs** | 1. **Hippocampus** → via **fornix** (to mammillary bodies)<br/>2. **Amygdala** → via **stria terminalis** & ventral amygdalofugal pathway<br/>3. **Septal nuclei & olfactory area** → via **medial forebrain bundle (MFB)** | 1. **Cingulate gyrus** → via **cingulum** (to entorhinal cortex/subiculum)<br/>2. **Septal nuclei** → cholinergic fibers traveling *retrogradely* via the **fornix**<br/>3. **Contralateral hippocampus** → via **commissure of the fornix** (hippocampal commissure)<br/>4. **Amygdala & indusium griseum** (longitudinal striae) |
-| **Sensory & Brainstem Inputs** | 1. **Retina** → **retinohypothalamic tract** to **suprachiasmatic nucleus** (circadian rhythm)<br/>2. **Visceral afferents (NTS — CN VII, IX, X)** → taste, baroreceptors, gut stretch<br/>3. **Brainstem monoaminergic nuclei** (raphe, locus coeruleus) & dorsal longitudinal fasciculus | Brainstem neuromodulatory afferents (norepinephrine from locus coeruleus, serotonin from raphe nuclei) via fornix/cingulum |
-| **Humoral / Direct Blood Inputs** | **YES** — osmoreceptors, thermoreceptors, glucose/leptin/hormone receptors in circumventricular organs (OVLT, subfornical organ) | **NO** direct systemic osmoreceptor/humoral sensory portal role |
-| **Summary Memory Hook** | **"F**ornix, **S**tria terminalis, **M**FB, **R**etina, **V**isceral (NTS), **B**lood" | **"E**ntorhinal cortex (perforant path), **C**ingulum, **S**eptal nuclei (via fornix), **C**ontralateral hippocampus" |
+| **Limbic & Cortical Afferents** | 1. **Hippocampohypothalamic fibers** (from hippocampus via **fornix** → mammillary body — major limbic output)<br/>2. **Amygdalohypothalamic fibers** (from amygdala via **stria terminalis** & ventral pathway)<br/>3. **Corticohypothalamic fibers** (from **frontal lobe**)<br/>4. **Thalamohypothalamic fibers** (from **dorsomedial & midline** thalamic nuclei) | 1. **Cingulate gyrus** → hippocampus (via cingulum)<br/>2. **Septal nuclei** → pass posteriorly in **fornix** to hippocampus<br/>3. **Opposite hippocampus** → across midline in **commissure of the fornix**<br/>4. **Indusium griseum** → posteriorly in **longitudinal striae** to hippocampus<br/>5. **Entorhinal area / olfactory-associated cortex** → hippocampus (perforant path)<br/>6. **Dentate gyrus & parahippocampal gyrus** → hippocampus |
+| **Sensory, Visceral & Brainstem Afferents** | 5. **Somatic & visceral afferents** (medial & spinal lemnisci, **tractus solitarius**, reticular formation)<br/>6. **Visual fibers** (retina → **suprachiasmatic nucleus**)<br/>7. **Olfactory fibers** (olfactory mucosa via **medial forebrain bundle**)<br/>8. **Auditory fibers** (inner ear) & **Tegmental fibers** (midbrain tegmentum) | Neuromodulatory brainstem fibers (norepinephrine from locus coeruleus, serotonin from raphe nuclei) |
+| **Direct Blood / Humoral Inputs** | **YES** — osmoreceptors (supraoptic nucleus), thermoreceptors, hormones, glucose | **NO** direct systemic osmoreceptor/humoral sensory portal role |
+| **Summary Memory Hook** | **"H**ippocampus, **A**mygdala, **C**ortex, **T**halamus + **S**omatic/visceral, **V**isual, **O**lfactory, **A**uditory, **T**egmentum" | **"C**ingulate, **S**eptal, **O**pposite hippocampus, **I**ndusium griseum, **E**ntorhinal, **D**entate/parahippocampal" |
 
 ---
 
@@ -143,6 +147,9 @@ flowchart TD
   5. **Venous Drainage:** Anterior pituitary hormones leave via hypophyseal veins into the **cavernous sinus** and intercavernous sinuses.
 - **Physiological Significance:** Delivers minuscule picogram quantities of hypothalamic hormones directly to the anterior pituitary at **high local concentration** without being diluted in the general systemic circulation.
 - **Contrast with Posterior Pituitary (Neurohypophysis):** Supplied by the **inferior hypophyseal artery** (no portal link to hypothalamus for hormone delivery); receives **ADH (vasopressin)** and **oxytocin** directly down **axons** of the **hypothalamohypophyseal tract** from the **supraoptic** and **paraventricular nuclei**.
+
+![[CNS - Hypophyseal Portal System.png|400]]
+*Comparison of the direct neural hypothalamohypophyseal tract to the posterior pituitary (A) and the vascular hypophyseal portal system linking the superior hypophyseal artery, median eminence capillary plexus, portal veins, and anterior pituitary sinusoids (B) (Snell's Clinical Neuroanatomy Fig. 13-7).*
 
 ---
 
