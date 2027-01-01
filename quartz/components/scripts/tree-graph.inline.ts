@@ -175,10 +175,9 @@ function setupTreeGraphEnhancer(): () => void {
       </div>
 
       <div class="kg-fs-filters" role="group" aria-label="Branch filters">
-        <button type="button" class="kg-filter-chip is-on" data-filter="links" aria-pressed="true">Links</button>
-        <button type="button" class="kg-filter-chip is-on" data-filter="branch" aria-pressed="true">Branch</button>
+        <button type="button" class="kg-filter-chip is-on" data-filter="links" aria-pressed="true">Connections</button>
         <button type="button" class="kg-filter-chip is-on" data-filter="related" aria-pressed="true">Related</button>
-        <button type="button" class="kg-filter-chip is-on" data-filter="unavailable" aria-pressed="true">Unavailable</button>
+        <button type="button" class="kg-filter-chip is-on" data-filter="unavailable" aria-pressed="true">Planned</button>
       </div>
 
       ${
@@ -388,7 +387,7 @@ function setupTreeGraphEnhancer(): () => void {
       if (stub.title.toLowerCase().includes(qLow)) {
         items.push({
           label: stub.title,
-          sub: `Unavailable for now · ${stub.referencedBy.length} refs`,
+          sub: `Planned topic · ${stub.referencedBy.length} refs`,
           focus: { kind: "stub", id: stub.id },
           isStub: true,
         })

@@ -3,6 +3,7 @@ import {
   KGHeading,
   KGNote,
   KnowledgeGraphData,
+  KnowledgeSearchIndex,
   RelationReason,
   SearchMatch,
   SearchRelatedItem,
@@ -12,6 +13,8 @@ import { FullSlug, getFullSlug, pathToRoot } from "../../util/path"
 
 let cachedGraphPromise: Promise<KnowledgeGraphData | null> | null = null
 let cachedGraphData: KnowledgeGraphData | null = null
+let cachedSearchPromise: Promise<KnowledgeSearchIndex | null> | null = null
+let cachedSearchData: KnowledgeSearchIndex | null = null
 
 export function normalizeSlug(raw: string): string {
   const clean = raw
@@ -29,6 +32,60 @@ export function getKnowledgeGraphUrl(): string {
   const root = pathToRoot(fullSlug)
   const cleanRoot = root.replace(/\/+$/, "")
   return `${cleanRoot}/static/knowledgeGraph.json`
+}
+
+export function getKnowledgeSearchUrl(): string {
+  const fullSlug = getFullSlug(window) as FullSlug
+  const root = pathToRoot(fullSlug)
+  const cleanRoot = root.replace(/\/+$/, "")
+  return `${cleanRoot}/static/knowledgeSearch.json`
+}
+
+export function hydrateGraphSearchText(
+  graph: KnowledgeGraphData,
+  searchIndex: KnowledgeSearchIndex | null,
+): void {
+  if (!searchIndex) return
+  for (const [slug, text] of Object.entries(searchIndex)) {
+    if (graph.notes[slug]) {
+      graph.notes[slug].searchText = text
+    }
+  }
+}
+
+export function loadKnowledgeSearch(
+  graph?: KnowledgeGraphData | null,
+): Promise<KnowledgeSearchIndex | null> {
+  if (cachedSearchData) {
+    if (graph) hydrateGraphSearchText(graph, cachedSearchData)
+    return Promise.resolve(cachedSearchData)
+  }
+  if (cachedSearchPromise) {
+    return cachedSearchPromise.then((idx) => {
+      if (graph) hydrateGraphSearchText(graph, idx)
+      return idx
+    })
+  }
+
+  const url = getKnowledgeSearchUrl()
+  cachedSearchPromise = fetch(url)
+    .then((res) => {
+      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      return res.json() as Promise<KnowledgeSearchIndex>
+    })
+    .then((data) => {
+      cachedSearchData = data
+      if (cachedGraphData) hydrateGraphSearchText(cachedGraphData, data)
+      if (graph) hydrateGraphSearchText(graph, data)
+      return data
+    })
+    .catch((err) => {
+      console.warn("[KnowledgeGraph] Failed to load static/knowledgeSearch.json:", err)
+      cachedSearchPromise = null
+      return null
+    })
+
+  return cachedSearchPromise
 }
 
 export function resolveNoteUrl(targetSlug: string, hash?: string): URL {
@@ -60,6 +117,7 @@ export function loadKnowledgeGraph(): Promise<KnowledgeGraphData | null> {
     })
     .then((data) => {
       cachedGraphData = data
+      if (cachedSearchData) hydrateGraphSearchText(data, cachedSearchData)
       return data
     })
     .catch((err) => {
@@ -114,7 +172,7 @@ export function showKnowledgeToast(message: string, duration = 3200): void {
 }
 
 export function showUnavailableNotice(title: string): void {
-  showKnowledgeToast(`"${title}" is unavailable for now — not published yet`)
+  showKnowledgeToast(`"${title}" is a planned First Aid topic — not published yet`)
 }
 
 export function navigateToVaultSlug(slug: string, hash?: string): void {
@@ -330,7 +388,7 @@ export function searchKnowledge(
     const titleNorm = normalizeForMatch(note.title)
     const titleWords = titleNorm.split(/[^a-z0-9]+/).filter(Boolean)
     const folderNorm = normalizeForMatch(note.folderPath.join(" "))
-    const bodyNorm = normalizeForMatch(note.searchText)
+    const bodyNorm = normalizeForMatch(note.searchText ?? note.excerpt ?? "")
     const aliasesNorm = note.aliases.map((a) => ({ raw: a, norm: normalizeForMatch(a) }))
     const headingsNorm = note.headings.map((h) => ({ raw: h, norm: normalizeForMatch(h.text) }))
     const stubTitles = note.unresolvedLinks.map((id) => ({

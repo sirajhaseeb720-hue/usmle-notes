@@ -1,4 +1,5 @@
 import {
+  ConnectionRole,
   KGFolder,
   KGNote,
   KGStub,
@@ -13,13 +14,14 @@ const SVG_NS = "http://www.w3.org/2000/svg"
 const ICONS = {
   note: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`,
   folder: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>`,
-  stub: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke-dasharray="3 3"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>`,
+  planned: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke-dasharray="3.2 3.2"/><path d="M12 8.5v7"/><path d="M8.5 12h7"/></svg>`,
   search: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>`,
   vault: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20"/><path d="M12 12 4 7"/><path d="M12 12l8-5"/><path d="M12 17 5 13"/><path d="M12 17l7-4"/></svg>`,
   open: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>`,
   back: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>`,
-  lock: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`,
   layers: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>`,
+  plus: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>`,
+  minus: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>`,
 }
 
 export type TreeMode = "sidebar" | "search" | "fullscreen"
@@ -35,7 +37,38 @@ export interface BranchingTreeOptions {
   onOpenNote?: (slug: string) => void
 }
 
-type EdgeTone = "lineage" | "backlink" | "link" | "branch" | "related" | "unavailable"
+type EdgeTone =
+  | "lineage"
+  | "prerequisite"
+  | "compare"
+  | "mechanism"
+  | "disease"
+  | "treatment"
+  | "diagnosis"
+  | "backlink"
+  | "link"
+  | "branch"
+  | "related"
+  | "unavailable"
+
+const RIGHT_ROLE_ORDER: ConnectionRole[] = [
+  "compare",
+  "treatment",
+  "disease",
+  "mechanism",
+  "diagnosis",
+  "related",
+]
+
+const ROLE_LABELS: Record<ConnectionRole, { lane: string; badge: string }> = {
+  prerequisite: { lane: "Prerequisites", badge: "Prerequisite" },
+  compare: { lane: "Compare & Differentials", badge: "Compare" },
+  treatment: { lane: "Treatment & Management", badge: "Treatment" },
+  disease: { lane: "Diseases & Complications", badge: "Disease" },
+  mechanism: { lane: "Mechanisms & Pathways", badge: "Mechanism" },
+  diagnosis: { lane: "Diagnosis & Workup", badge: "Diagnosis" },
+  related: { lane: "Key Bridges", badge: "Bridge" },
+}
 
 interface TreeLaneItem {
   id: string
@@ -45,6 +78,10 @@ interface TreeLaneItem {
   targetSlug?: string
   stubId?: string
   edgeKind: EdgeTone
+  /** Optional role/status badge rendered inside the card */
+  badge?: string
+  /** True when link is bidirectional (A <-> B) */
+  isMutual?: boolean
   /** ID of the parent/connected DOM node this item links from (or to, for upstream) */
   connectNodeId?: string
 }
@@ -54,6 +91,18 @@ interface TreeLane {
   label: string
   tone: EdgeTone
   items: TreeLaneItem[]
+  /** Optional hub overflow summary grouped by branch (for high-degree backlink hubs) */
+  branchOverflow?: Array<{ folderSlug: string; folderName: string; count: number }>
+}
+
+interface HoverPreviewData {
+  kind: "note" | "folder" | "stub"
+  title: string
+  badge: string
+  excerpt: string
+  headings?: string[]
+  openSlug?: string
+  stubTitle?: string
 }
 
 function pluralNotes(count: number): string {
@@ -99,6 +148,7 @@ export class BranchingTreeView {
   private filters: TreeFilterState
   private history: TreeFocus[] = []
   private expandedLanes = new Set<string>()
+  private expandedNodeIds = new Set<string>()
   private onFocusChange?: (focus: TreeFocus) => void
   private onOpenNote?: (slug: string) => void
 
@@ -122,6 +172,8 @@ export class BranchingTreeView {
   private dragOrigTy = 0
   private resizeObserver: ResizeObserver | null = null
   private edgeRaf: number | null = null
+  private hoverPreview: HoverPreviewData | null = null
+  private hoverResetTimer: number | null = null
   private cleanups: Array<() => void> = []
 
   constructor(opts: BranchingTreeOptions) {
@@ -159,12 +211,11 @@ export class BranchingTreeView {
     this.viewportEl.appendChild(this.stageEl)
     this.rootEl.appendChild(this.viewportEl)
 
-    // Floating depth indicator + zoom controls for search & fullscreen modes
     if (this.mode !== "sidebar") {
       this.depthPillBtn = document.createElement("button")
       this.depthPillBtn.type = "button"
       this.depthPillBtn.className = "kt-depth-pill"
-      this.depthPillBtn.title = "Zoom out to reveal deeper branches up & down (or click to cycle depth)"
+      this.depthPillBtn.title = "Zoom out to reveal deeper branches (or click to cycle depth)"
       this.depthPillBtn.addEventListener("click", (e) => {
         e.stopPropagation()
         this.cycleDepth()
@@ -211,6 +262,8 @@ export class BranchingTreeView {
     }
     this.focus = next
     this.expandedLanes.clear()
+    this.expandedNodeIds.clear()
+    this.hoverPreview = null
     this.depth = 1
     this.manualDepthOverride = false
     this.updateDepthPill()
@@ -238,9 +291,9 @@ export class BranchingTreeView {
     const contentH = this.gridEl.offsetHeight
     if (!vpW || !vpH || !contentW || !contentH) return
 
-    const padX = this.mode === "sidebar" ? 12 : vpW < 520 ? 14 : 32
-    const padTop = this.mode === "sidebar" ? 36 : 26
-    const padBottom = this.mode === "sidebar" ? 12 : 48
+    const padX = this.mode === "sidebar" ? 10 : vpW < 520 ? 14 : 32
+    const padTop = this.mode === "sidebar" ? 28 : 26
+    const padBottom = this.mode === "sidebar" ? 10 : 48
     const availW = Math.max(60, vpW - padX * 2)
     const availH = Math.max(60, vpH - padTop - padBottom)
 
@@ -256,6 +309,7 @@ export class BranchingTreeView {
 
   public destroy(): void {
     if (this.edgeRaf !== null) cancelAnimationFrame(this.edgeRaf)
+    if (this.hoverResetTimer !== null) window.clearTimeout(this.hoverResetTimer)
     this.resizeObserver?.disconnect()
     for (const fn of this.cleanups) fn()
     this.cleanups = []
@@ -273,7 +327,7 @@ export class BranchingTreeView {
     if (!this.depthPillBtn) return
     const label =
       this.depth === 1
-        ? "Depth 1 · Zoom out for more"
+        ? "Depth 1 · Zoom out or click +"
         : this.depth === 2
           ? "Depth 2 · Extended"
           : "Depth 3 · Deep tree"
@@ -283,7 +337,6 @@ export class BranchingTreeView {
 
   private checkSemanticZoomDepth(prevScale: number): void {
     if (this.mode === "sidebar") return
-    // Compute thresholds relative to viewport size so smaller screens don't accidentally jump at fit
     const vpW = this.viewportEl.clientWidth
     const d2In = vpW < 520 ? 0.36 : 0.72
     const d2Out = vpW < 520 ? 0.42 : 0.8
@@ -328,7 +381,6 @@ export class BranchingTreeView {
       return
     }
 
-    // Preserve focal card visual anchor on screen while new outer columns bloom cleanly
     if (this.edgeRaf !== null) cancelAnimationFrame(this.edgeRaf)
     this.edgeRaf = requestAnimationFrame(() => {
       this.edgeRaf = null
@@ -343,6 +395,37 @@ export class BranchingTreeView {
         this.applyTransform(false)
       }
     })
+  }
+
+  private toggleNodeExpand(nodeId: string): void {
+    if (this.expandedNodeIds.has(nodeId)) {
+      this.expandedNodeIds.delete(nodeId)
+    } else {
+      this.expandedNodeIds.add(nodeId)
+    }
+    this.render(true, false)
+  }
+
+  private canExpandItem(item: TreeLaneItem): boolean {
+    if (this.mode === "sidebar") return false
+    if (item.kind === "folder" && item.targetSlug) {
+      const f = this.graph.folders[item.targetSlug]
+      return Boolean(f && (f.childFolders.length > 0 || f.noteSlugs.length > 0))
+    }
+    if (item.kind === "note" && item.targetSlug) {
+      const n = this.graph.notes[item.targetSlug]
+      if (!n) return false
+      return (
+        (n.connections?.length ?? 0) > 0 ||
+        n.outgoingLinks.length > 0 ||
+        n.unresolvedLinks.length > 0
+      )
+    }
+    if (item.kind === "stub" && item.stubId) {
+      const st = this.graph.stubs[item.stubId]
+      return Boolean(st && st.referencedBy.length > 1)
+    }
+    return false
   }
 
   private makeZoomBtn(label: string, aria: string, onClick: () => void): HTMLButtonElement {
@@ -383,7 +466,7 @@ export class BranchingTreeView {
     const onPointerDown = (e: PointerEvent) => {
       if (e.button !== 0) return
       const target = e.target as HTMLElement | null
-      if (target?.closest("button, a, .kt-node, .kt-expand-btn")) return
+      if (target?.closest("button, a, .kt-node, .kt-expand-btn, .kt-crumb-btn")) return
       this.isDragging = true
       this.dragStartX = e.clientX
       this.dragStartY = e.clientY
@@ -440,7 +523,7 @@ export class BranchingTreeView {
   }
 
   private getMaxPerLane(): number {
-    if (this.mode === "sidebar") return 2
+    if (this.mode === "sidebar") return 3
     if (this.mode === "search") return 4
     return 6
   }
@@ -496,132 +579,323 @@ export class BranchingTreeView {
         .filter((f): f is KGFolder => Boolean(f))
       for (const f of lineageChain) markVisited("folder", f.slug)
 
-      if (this.filters.links && note.backlinks.length > 0) {
-        const items: TreeLaneItem[] = note.backlinks
-          .map((slug) => this.graph.notes[slug])
-          .filter((n): n is KGNote => Boolean(n))
-          .map((n) => {
-            markVisited("note", n.slug)
-            return {
-              id: `back:${n.slug}`,
-              kind: "note",
-              title: n.title,
-              subtitle: n.folderPath[n.folderPath.length - 1] ?? "Note",
-              targetSlug: n.slug,
-              edgeKind: "backlink",
-            }
-          })
-        if (items.length > 0) {
-          upstreamLanes.push({ key: "backlinks", label: "Links Here", tone: "backlink", items })
+      const outgoingSet = new Set(note.outgoingLinks)
+      const backlinkSet = new Set(note.backlinks)
+      const connections = note.connections ?? []
+      const shownSlugs = new Set<string>()
+      const shownStubs = new Set<string>()
+
+      const makeCuratedItem = (
+        conn: (typeof connections)[number],
+        idPrefix: string,
+      ): TreeLaneItem | null => {
+        if (conn.targetSlug && this.graph.notes[conn.targetSlug]) {
+          const target = this.graph.notes[conn.targetSlug]
+          if (shownSlugs.has(target.slug)) return null
+          shownSlugs.add(target.slug)
+          markVisited("note", target.slug)
+          return {
+            id: `${idPrefix}:${target.slug}`,
+            kind: "note",
+            title: target.title,
+            subtitle: conn.why || target.folderPath[target.folderPath.length - 1] || "Note",
+            targetSlug: target.slug,
+            edgeKind: conn.role,
+            isMutual: backlinkSet.has(target.slug) && conn.role !== "prerequisite",
+          }
         }
+        if (conn.stubId && this.filters.unavailable) {
+          const stub = this.graph.stubs[conn.stubId]
+          if (!stub || shownStubs.has(stub.id)) return null
+          shownStubs.add(stub.id)
+          markVisited("stub", stub.id)
+          return {
+            id: `${idPrefix}-stub:${stub.id}`,
+            kind: "stub",
+            title: stub.title,
+            subtitle:
+              conn.why ||
+              (stub.referencedBy.length > 1
+                ? `Planned · ${pluralNotes(stub.referencedBy.length)} mention`
+                : "Planned First Aid topic"),
+            stubId: stub.id,
+            edgeKind: conn.role,
+            badge: "Planned",
+          }
+        }
+        return null
       }
 
-      const shownRightSlugs = new Set<string>()
-
-      if (this.filters.links && note.outgoingLinks.length > 0) {
-        const items: TreeLaneItem[] = note.outgoingLinks
-          .map((slug) => this.graph.notes[slug])
-          .filter((n): n is KGNote => Boolean(n))
-          .map((n) => {
-            shownRightSlugs.add(n.slug)
-            markVisited("note", n.slug)
-            return {
-              id: `out:${n.slug}`,
-              kind: "note",
-              title: n.title,
-              subtitle: n.folderPath[n.folderPath.length - 1] ?? "Linked note",
-              targetSlug: n.slug,
-              edgeKind: "link",
-            }
-          })
-        if (items.length > 0) {
-          downstreamLanes.push({ key: "links", label: "Direct Links", tone: "link", items })
+      // 1. SIDEBAR MINI-TREE: ultra-minimal — top curated/direct live connections only
+      if (this.mode === "sidebar") {
+        const quickItems: TreeLaneItem[] = []
+        for (const conn of connections) {
+          if (quickItems.length >= 4) break
+          if (!conn.targetSlug || !this.graph.notes[conn.targetSlug]) continue
+          const item = makeCuratedItem(conn, "sb-c")
+          if (item) {
+            item.badge = ROLE_LABELS[conn.role].badge
+            quickItems.push(item)
+          }
         }
-      }
-
-      if (this.filters.branch && note.parentFolder && this.graph.folders[note.parentFolder]) {
-        const parent = this.graph.folders[note.parentFolder]
-        const siblingItems: TreeLaneItem[] = parent.noteSlugs
-          .filter((s) => s !== note.slug && !shownRightSlugs.has(s))
-          .map((s) => this.graph.notes[s])
-          .filter((n): n is KGNote => Boolean(n))
-          .map((n) => {
-            shownRightSlugs.add(n.slug)
-            markVisited("note", n.slug)
-            return {
-              id: `sib:${n.slug}`,
-              kind: "note",
-              title: n.title,
-              subtitle: `In ${parent.name}`,
-              targetSlug: n.slug,
-              edgeKind: "branch",
-            }
-          })
-        if (siblingItems.length > 0) {
-          downstreamLanes.push({
-            key: "branch",
-            label: `Same Branch · ${parent.name}`,
-            tone: "branch",
-            items: siblingItems,
+        for (const slug of note.outgoingLinks) {
+          if (quickItems.length >= 4) break
+          if (shownSlugs.has(slug)) continue
+          const target = this.graph.notes[slug]
+          if (!target) continue
+          shownSlugs.add(slug)
+          markVisited("note", slug)
+          quickItems.push({
+            id: `sb-out:${slug}`,
+            kind: "note",
+            title: target.title,
+            subtitle: target.folderPath[target.folderPath.length - 1] ?? "Linked note",
+            targetSlug: slug,
+            edgeKind: "link",
+            isMutual: backlinkSet.has(slug),
           })
         }
-      }
-
-      if (this.filters.related) {
-        const backlinkSet = new Set(note.backlinks)
-        const relatedItems: TreeLaneItem[] = note.related
-          .filter((r) => !shownRightSlugs.has(r.slug) && !backlinkSet.has(r.slug))
-          .map((r) => {
-            const target = this.graph.notes[r.slug]
-            if (!target) return null
-            shownRightSlugs.add(r.slug)
-            markVisited("note", target.slug)
-            return {
-              id: `rel:${r.slug}`,
-              kind: "note" as const,
+        // Fallback to backlinks or related only if note has very few outgoing connections
+        if (quickItems.length < 3) {
+          for (const slug of note.backlinks) {
+            if (quickItems.length >= 4) break
+            if (shownSlugs.has(slug)) continue
+            const target = this.graph.notes[slug]
+            if (!target) continue
+            shownSlugs.add(slug)
+            markVisited("note", slug)
+            quickItems.push({
+              id: `sb-back:${slug}`,
+              kind: "note",
               title: target.title,
-              subtitle: r.reasons[0]?.label ?? "Related concept",
-              targetSlug: r.slug,
-              edgeKind: "related" as const,
-            }
-          })
-          .filter((x): x is NonNullable<typeof x> => x !== null)
-
-        if (relatedItems.length > 0) {
+              subtitle: target.folderPath[target.folderPath.length - 1] ?? "Links here",
+              targetSlug: slug,
+              edgeKind: "backlink",
+            })
+          }
+        }
+        if (quickItems.length === 0) {
+          for (const rel of note.related.slice(0, 3)) {
+            if (shownSlugs.has(rel.slug)) continue
+            const target = this.graph.notes[rel.slug]
+            if (!target) continue
+            shownSlugs.add(rel.slug)
+            markVisited("note", rel.slug)
+            quickItems.push({
+              id: `sb-rel:${rel.slug}`,
+              kind: "note",
+              title: target.title,
+              subtitle: rel.reasons[0]?.label ?? "Related",
+              targetSlug: rel.slug,
+              edgeKind: "related",
+            })
+          }
+        }
+        if (quickItems.length > 0) {
           downstreamLanes.push({
-            key: "related",
-            label: "Related to Understand",
-            tone: "related",
-            items: relatedItems,
+            key: "sidebar-connections",
+            label: "Connections",
+            tone: "link",
+            items: quickItems,
           })
         }
-      }
+      } else {
+        // 2. FULLSCREEN & SEARCH TREE: Role-grouped right lanes + clean upstream left column
 
-      if (this.filters.unavailable && note.unresolvedLinks.length > 0) {
-        const stubItems: TreeLaneItem[] = note.unresolvedLinks
-          .map((id) => this.graph.stubs[id])
-          .filter((s): s is KGStub => Boolean(s))
-          .map((s) => {
-            markVisited("stub", s.id)
-            return {
-              id: `stub:${s.id}`,
-              kind: "stub",
-              title: s.title,
-              subtitle:
-                s.referencedBy.length > 1
-                  ? `Unavailable · ${pluralNotes(s.referencedBy.length)} mention`
-                  : "Unavailable for now",
-              stubId: s.id,
-              edgeKind: "unavailable",
+        // A. Curated Prerequisites -> Left Column (Upstream Foundations)
+        if (this.filters.links) {
+          const prereqConns = connections.filter((c) => c.role === "prerequisite")
+          const livePrereqs: TreeLaneItem[] = []
+          const plannedPrereqs: TreeLaneItem[] = []
+          for (const c of prereqConns) {
+            const item = makeCuratedItem(c, "pre")
+            if (!item) continue
+            if (item.kind === "stub") plannedPrereqs.push(item)
+            else livePrereqs.push(item)
+          }
+          const allPrereqs = [...livePrereqs, ...plannedPrereqs]
+          if (allPrereqs.length > 0) {
+            upstreamLanes.push({
+              key: "role-prerequisite",
+              label: ROLE_LABELS.prerequisite.lane,
+              tone: "prerequisite",
+              items: allPrereqs,
+            })
+          }
+        }
+
+        // B. Curated Study Role Lanes -> Right Column (published sorted above planned!)
+        if (this.filters.links) {
+          for (const role of RIGHT_ROLE_ORDER) {
+            const roleConns = connections.filter((c) => c.role === role)
+            if (roleConns.length === 0) continue
+            const liveItems: TreeLaneItem[] = []
+            const plannedItems: TreeLaneItem[] = []
+            for (const c of roleConns) {
+              const item = makeCuratedItem(c, `role-${role}`)
+              if (!item) continue
+              if (item.kind === "stub") plannedItems.push(item)
+              else liveItems.push(item)
             }
-          })
-        if (stubItems.length > 0) {
-          downstreamLanes.push({
-            key: "unavailable",
-            label: "Unavailable Links",
-            tone: "unavailable",
-            items: stubItems,
-          })
+            const combined = [...liveItems, ...plannedItems]
+            if (combined.length > 0) {
+              downstreamLanes.push({
+                key: `role-${role}`,
+                label: ROLE_LABELS[role].lane,
+                tone: role,
+                items: combined,
+              })
+            }
+          }
+        }
+
+        // C. Remaining Direct Inline Links -> Right Column (deduplicated; mutual links marked ↔)
+        if (this.filters.links && note.outgoingLinks.length > 0) {
+          const directItems: TreeLaneItem[] = note.outgoingLinks
+            .filter((slug) => !shownSlugs.has(slug))
+            .map((slug) => this.graph.notes[slug])
+            .filter((n): n is KGNote => Boolean(n))
+            .map((n) => {
+              shownSlugs.add(n.slug)
+              markVisited("note", n.slug)
+              return {
+                id: `out:${n.slug}`,
+                kind: "note" as const,
+                title: n.title,
+                subtitle: n.folderPath[n.folderPath.length - 1] ?? "Linked note",
+                targetSlug: n.slug,
+                edgeKind: "link" as const,
+                isMutual: backlinkSet.has(n.slug),
+              }
+            })
+          if (directItems.length > 0) {
+            downstreamLanes.push({
+              key: "links",
+              label: connections.length > 0 ? "Other Direct Links" : "Direct Links",
+              tone: "link",
+              items: directItems,
+            })
+          }
+        }
+
+        // D. Strictly One-Way Incoming References -> Left Column (Zero Duplication + Hub Scaling!)
+        if (this.filters.links && note.backlinks.length > 0) {
+          const oneWayIncoming = note.backlinks
+            .filter((slug) => !outgoingSet.has(slug) && !shownSlugs.has(slug))
+            .map((slug) => this.graph.notes[slug])
+            .filter((n): n is KGNote => Boolean(n))
+            // Rank higher-signal incoming notes first (curated mentions, then higher connectivity)
+            .sort((a, b) => {
+              const aCurated = (a.connections ?? []).some((c) => c.targetSlug === note.slug) ? 1 : 0
+              const bCurated = (b.connections ?? []).some((c) => c.targetSlug === note.slug) ? 1 : 0
+              if (aCurated !== bCurated) return bCurated - aCurated
+              return a.title.localeCompare(b.title)
+            })
+
+          if (oneWayIncoming.length > 0) {
+            const backItems: TreeLaneItem[] = oneWayIncoming.map((n) => {
+              shownSlugs.add(n.slug)
+              markVisited("note", n.slug)
+              const curatedFrom = (n.connections ?? []).find((c) => c.targetSlug === note.slug)
+              return {
+                id: `back:${n.slug}`,
+                kind: "note",
+                title: n.title,
+                subtitle: curatedFrom?.why || n.folderPath[n.folderPath.length - 1] || "References this",
+                targetSlug: n.slug,
+                edgeKind: "backlink",
+              }
+            })
+
+            const cap = this.getMaxPerLane()
+            let branchOverflow: TreeLane["branchOverflow"]
+            if (backItems.length > cap) {
+              const counts = new Map<string, { folderName: string; count: number }>()
+              for (const n of oneWayIncoming.slice(cap)) {
+                const fSlug = n.parentFolder || n.folderSlugs[0]
+                if (!fSlug || !this.graph.folders[fSlug]) continue
+                const prev = counts.get(fSlug)
+                if (prev) prev.count++
+                else counts.set(fSlug, { folderName: this.graph.folders[fSlug].name, count: 1 })
+              }
+              branchOverflow = Array.from(counts.entries())
+                .map(([folderSlug, info]) => ({ folderSlug, ...info }))
+                .sort((a, b) => b.count - a.count)
+                .slice(0, 4)
+            }
+
+            upstreamLanes.push({
+              key: "backlinks",
+              label:
+                backItems.length > cap ? `Mentioned In · ${backItems.length}` : "Mentioned In",
+              tone: "backlink",
+              items: backItems,
+              branchOverflow,
+            })
+          }
+        }
+
+        // E. Cleaned-Up Related to Understand (only high-signal inferred notes not already shown)
+        if (this.filters.related) {
+          const relatedItems: TreeLaneItem[] = note.related
+            .filter((r) => !shownSlugs.has(r.slug))
+            .slice(0, 5)
+            .map((r) => {
+              const target = this.graph.notes[r.slug]
+              if (!target) return null
+              shownSlugs.add(r.slug)
+              markVisited("note", target.slug)
+              return {
+                id: `rel:${r.slug}`,
+                kind: "note" as const,
+                title: target.title,
+                subtitle: r.reasons[0]?.label ?? "Related concept",
+                targetSlug: r.slug,
+                edgeKind: "related" as const,
+              }
+            })
+            .filter((x): x is NonNullable<typeof x> => x !== null)
+
+          if (relatedItems.length > 0) {
+            downstreamLanes.push({
+              key: "related",
+              label: "Related to Understand",
+              tone: "related",
+              items: relatedItems,
+            })
+          }
+        }
+
+        // F. Remaining Uncategorized Planned Notes (inline wikilinks not yet published or in connections:)
+        if (this.filters.unavailable && note.unresolvedLinks.length > 0) {
+          const stubItems: TreeLaneItem[] = note.unresolvedLinks
+            .filter((id) => !shownStubs.has(id))
+            .map((id) => this.graph.stubs[id])
+            .filter((s): s is KGStub => Boolean(s))
+            .map((s) => {
+              shownStubs.add(s.id)
+              markVisited("stub", s.id)
+              return {
+                id: `stub:${s.id}`,
+                kind: "stub",
+                title: s.title,
+                subtitle:
+                  s.referencedBy.length > 1
+                    ? `${pluralNotes(s.referencedBy.length)} mention this topic`
+                    : "Planned First Aid topic",
+                stubId: s.id,
+                edgeKind: "unavailable",
+                badge: "Planned",
+              }
+            })
+          if (stubItems.length > 0) {
+            downstreamLanes.push({
+              key: "unavailable",
+              label: "Planned Notes",
+              tone: "unavailable",
+              items: stubItems,
+            })
+          }
         }
       }
     } else if (this.focus.kind === "folder") {
@@ -667,19 +941,24 @@ export class BranchingTreeView {
           .filter((n): n is KGNote => Boolean(n))
           .map((n) => {
             markVisited("note", n.slug)
-            const totalLinks = n.outgoingLinks.length + n.backlinks.length
+            const totalLinks = new Set([...n.outgoingLinks, ...n.backlinks]).size
             return {
               id: `fn:${n.slug}`,
               kind: "note",
               title: n.title,
               subtitle: n.aliases[0]
                 ? `aka ${n.aliases[0]}`
-                : `${totalLinks} ${totalLinks === 1 ? "link" : "links"}`,
+                : `${totalLinks} ${totalLinks === 1 ? "connection" : "connections"}`,
               targetSlug: n.slug,
               edgeKind: "link",
             }
           })
-        downstreamLanes.push({ key: "notes", label: "Notes in Branch", tone: "link", items: noteItems })
+        downstreamLanes.push({
+          key: "notes",
+          label: `Notes in Branch · ${noteItems.length}`,
+          tone: "link",
+          items: noteItems,
+        })
       }
     } else if (this.focus.kind === "stub") {
       markVisited("stub", this.focus.id)
@@ -700,13 +979,14 @@ export class BranchingTreeView {
         .filter((n): n is KGNote => Boolean(n))
         .map((n) => {
           markVisited("note", n.slug)
+          const curated = (n.connections ?? []).find((c) => c.stubId === stub.id)
           return {
             id: `ref:${n.slug}`,
             kind: "note",
             title: n.title,
-            subtitle: n.folderPath[n.folderPath.length - 1] ?? "References this",
+            subtitle: curated?.why || n.folderPath[n.folderPath.length - 1] || "References this",
             targetSlug: n.slug,
-            edgeKind: "backlink",
+            edgeKind: curated ? curated.role : "backlink",
           }
         })
       if (refItems.length > 0) {
@@ -841,276 +1121,257 @@ export class BranchingTreeView {
           }
         })
       if (topItems.length > 0) {
-        downstreamLanes.push({ key: "branches", label: "Vault Branches", tone: "branch", items: topItems })
+        downstreamLanes.push({ key: "branches", label: "Study Branches", tone: "branch", items: topItems })
       }
     }
 
     // ------------------------------------------------------------------------
-    // Semantic Zoom Expansion: Depth 2 & Depth 3 (Further UP & Further DOWN!)
+    // Per-Node Inline Expansion (+) & Semantic Zoom Depth 2 / 3
     // ------------------------------------------------------------------------
-    if (this.mode !== "sidebar" && this.depth >= 2) {
-      // A. FURTHER UP (Far-Left): Sibling curriculum branches + 2nd-hop upstream backlinks
-      const upSiblingItems: TreeLaneItem[] = []
-      const up2ndHopNotes: TreeLaneItem[] = []
-
-      // Look at grandparent / parent folders in lineage chain to expose neighboring branches!
-      for (let i = lineageChain.length - 1; i >= 0; i--) {
-        const ancestor = lineageChain[i]
-        const anchorId = `lineage:${ancestor.slug}`
-        for (const childSlug of ancestor.childFolders) {
-          if (isVisited("folder", childSlug)) continue
-          const child = this.graph.folders[childSlug]
-          if (!child) continue
-          markVisited("folder", child.slug)
-          upSiblingItems.push({
-            id: `up-sib:${child.slug}`,
-            kind: "folder",
-            title: child.name,
-            subtitle: `Under ${ancestor.name} · ${pluralNotes(this.countFolderNotes(child.slug))}`,
-            targetSlug: child.slug,
-            edgeKind: "lineage",
-            connectNodeId: anchorId,
-          })
-        }
-      }
-
-      // If at Depth 3, also show sibling top-level vault disciplines feeding the root ancestor
-      if (this.depth >= 3 && lineageChain.length > 0) {
-        const rootAnchor = `lineage:${lineageChain[0].slug}`
-        for (const topSlug of this.graph.topFolders) {
-          if (isVisited("folder", topSlug)) continue
-          const topF = this.graph.folders[topSlug]
-          if (!topF) continue
-          markVisited("folder", topF.slug)
-          upSiblingItems.push({
-            id: `up-top:${topF.slug}`,
-            kind: "folder",
-            title: topF.name,
-            subtitle: `Discipline · ${pluralNotes(this.countFolderNotes(topF.slug))}`,
-            targetSlug: topF.slug,
-            edgeKind: "lineage",
-            connectNodeId: rootAnchor,
-          })
-        }
-      }
-
-      // 2nd-hop backlinks into our Level-1 backlinks (or parent folders of query branches)
-      for (const lane of upstreamLanes) {
-        for (const item of lane.items.slice(0, 4)) {
-          if (item.kind === "note" && item.targetSlug) {
-            const n = this.graph.notes[item.targetSlug]
+    const expandChildrenOf = (
+      parents: TreeLaneItem[],
+      levelTag: string,
+      maxPerParent: number,
+      maxTotal: number,
+    ): TreeLaneItem[] => {
+      const expanded: TreeLaneItem[] = []
+      for (const p of parents) {
+        if (expanded.length >= maxTotal) break
+        let added = 0
+        if (p.kind === "folder" && p.targetSlug) {
+          const folder = this.graph.folders[p.targetSlug]
+          if (!folder) continue
+          for (const subSlug of folder.childFolders) {
+            if (added >= maxPerParent || expanded.length >= maxTotal) break
+            if (isVisited("folder", subSlug)) continue
+            const sub = this.graph.folders[subSlug]
+            if (!sub) continue
+            markVisited("folder", sub.slug)
+            expanded.push({
+              id: `${levelTag}-f:${sub.slug}`,
+              kind: "folder",
+              title: sub.name,
+              subtitle: `${folder.name} · ${pluralNotes(this.countFolderNotes(sub.slug))}`,
+              targetSlug: sub.slug,
+              edgeKind: "branch",
+              connectNodeId: p.id,
+            })
+            added++
+          }
+          for (const noteSlug of folder.noteSlugs) {
+            if (added >= maxPerParent || expanded.length >= maxTotal) break
+            if (isVisited("note", noteSlug)) continue
+            const n = this.graph.notes[noteSlug]
             if (!n) continue
-            for (const bSlug of n.backlinks.slice(0, 2)) {
-              if (isVisited("note", bSlug)) continue
-              const bn = this.graph.notes[bSlug]
-              if (!bn) continue
-              markVisited("note", bn.slug)
-              up2ndHopNotes.push({
-                id: `up2:${bn.slug}`,
-                kind: "note",
-                title: bn.title,
-                subtitle: `Links to ${n.title}`,
-                targetSlug: bn.slug,
-                edgeKind: "backlink",
-                connectNodeId: item.id,
-              })
-            }
-          } else if (item.kind === "folder" && item.targetSlug) {
-            const f = this.graph.folders[item.targetSlug]
-            if (f?.parentSlug && !isVisited("folder", f.parentSlug)) {
-              const pf = this.graph.folders[f.parentSlug]
-              if (pf) {
-                markVisited("folder", pf.slug)
-                upSiblingItems.push({
-                  id: `up-parent:${pf.slug}`,
-                  kind: "folder",
-                  title: pf.name,
-                  subtitle: `Parent branch · ${pluralNotes(this.countFolderNotes(pf.slug))}`,
-                  targetSlug: pf.slug,
-                  edgeKind: "lineage",
-                  connectNodeId: item.id,
+            markVisited("note", n.slug)
+            expanded.push({
+              id: `${levelTag}-n:${n.slug}`,
+              kind: "note",
+              title: n.title,
+              subtitle: `In ${folder.name}`,
+              targetSlug: n.slug,
+              edgeKind: "link",
+              connectNodeId: p.id,
+            })
+            added++
+          }
+        } else if (p.kind === "note" && p.targetSlug) {
+          const n = this.graph.notes[p.targetSlug]
+          if (!n) continue
+          // Prefer curated connections first for clean clinical chains!
+          if (this.filters.links) {
+            for (const c of n.connections ?? []) {
+              if (added >= maxPerParent || expanded.length >= maxTotal) break
+              if (c.targetSlug && !isVisited("note", c.targetSlug)) {
+                const tn = this.graph.notes[c.targetSlug]
+                if (!tn) continue
+                markVisited("note", tn.slug)
+                expanded.push({
+                  id: `${levelTag}-c:${tn.slug}`,
+                  kind: "note",
+                  title: tn.title,
+                  subtitle: c.why || `${ROLE_LABELS[c.role].badge} · ${n.title}`,
+                  targetSlug: tn.slug,
+                  edgeKind: c.role,
+                  connectNodeId: p.id,
                 })
+                added++
+              } else if (c.stubId && this.filters.unavailable && !isVisited("stub", c.stubId)) {
+                const st = this.graph.stubs[c.stubId]
+                if (!st) continue
+                markVisited("stub", st.id)
+                expanded.push({
+                  id: `${levelTag}-cs:${st.id}`,
+                  kind: "stub",
+                  title: st.title,
+                  subtitle: c.why || "Planned First Aid topic",
+                  stubId: st.id,
+                  edgeKind: c.role,
+                  badge: "Planned",
+                  connectNodeId: p.id,
+                })
+                added++
               }
             }
-          }
-        }
-      }
-
-      if (upSiblingItems.length > 0) {
-        farUpstreamLanes.push({
-          key: "far-up-branches",
-          label: "Wider Branches",
-          tone: "lineage",
-          items: upSiblingItems.slice(0, 6),
-        })
-      }
-      if (up2ndHopNotes.length > 0) {
-        farUpstreamLanes.push({
-          key: "far-up-notes",
-          label: "Further Upstream",
-          tone: "backlink",
-          items: up2ndHopNotes.slice(0, 4),
-        })
-      }
-
-      // B. FURTHER DOWN (Level-2 Far-Right Column)
-      const expandChildrenOf = (
-        parents: TreeLaneItem[],
-        levelTag: string,
-        maxPerParent: number,
-        maxTotal: number,
-      ): TreeLaneItem[] => {
-        const expanded: TreeLaneItem[] = []
-        for (const p of parents) {
-          if (expanded.length >= maxTotal) break
-          let added = 0
-          if (p.kind === "folder" && p.targetSlug) {
-            const folder = this.graph.folders[p.targetSlug]
-            if (!folder) continue
-            for (const subSlug of folder.childFolders) {
+            for (const outSlug of n.outgoingLinks) {
               if (added >= maxPerParent || expanded.length >= maxTotal) break
-              if (isVisited("folder", subSlug)) continue
-              const sub = this.graph.folders[subSlug]
-              if (!sub) continue
-              markVisited("folder", sub.slug)
+              if (isVisited("note", outSlug)) continue
+              const tn = this.graph.notes[outSlug]
+              if (!tn) continue
+              markVisited("note", tn.slug)
               expanded.push({
-                id: `${levelTag}-f:${sub.slug}`,
-                kind: "folder",
-                title: sub.name,
-                subtitle: `${folder.name} · ${pluralNotes(this.countFolderNotes(sub.slug))}`,
-                targetSlug: sub.slug,
-                edgeKind: "branch",
-                connectNodeId: p.id,
-              })
-              added++
-            }
-            for (const noteSlug of folder.noteSlugs) {
-              if (added >= maxPerParent || expanded.length >= maxTotal) break
-              if (isVisited("note", noteSlug)) continue
-              const n = this.graph.notes[noteSlug]
-              if (!n) continue
-              markVisited("note", n.slug)
-              expanded.push({
-                id: `${levelTag}-n:${n.slug}`,
+                id: `${levelTag}-o:${tn.slug}`,
                 kind: "note",
-                title: n.title,
-                subtitle: `In ${folder.name}`,
-                targetSlug: n.slug,
+                title: tn.title,
+                subtitle: `Linked from ${n.title}`,
+                targetSlug: tn.slug,
                 edgeKind: "link",
                 connectNodeId: p.id,
               })
               added++
             }
-          } else if (p.kind === "note" && p.targetSlug) {
-            const n = this.graph.notes[p.targetSlug]
-            if (!n) continue
-            if (this.filters.links) {
-              for (const outSlug of n.outgoingLinks) {
-                if (added >= maxPerParent || expanded.length >= maxTotal) break
-                if (isVisited("note", outSlug)) continue
-                const tn = this.graph.notes[outSlug]
-                if (!tn) continue
-                markVisited("note", tn.slug)
-                expanded.push({
-                  id: `${levelTag}-o:${tn.slug}`,
-                  kind: "note",
-                  title: tn.title,
-                  subtitle: `Linked from ${n.title}`,
-                  targetSlug: tn.slug,
-                  edgeKind: "link",
-                  connectNodeId: p.id,
-                })
-                added++
-              }
-            }
-            if (this.filters.related) {
-              for (const rel of n.related) {
-                if (added >= maxPerParent || expanded.length >= maxTotal) break
-                if (isVisited("note", rel.slug)) continue
-                const tn = this.graph.notes[rel.slug]
-                if (!tn) continue
-                markVisited("note", tn.slug)
-                expanded.push({
-                  id: `${levelTag}-r:${tn.slug}`,
-                  kind: "note",
-                  title: tn.title,
-                  subtitle: rel.reasons[0]?.label ?? `Related to ${n.title}`,
-                  targetSlug: tn.slug,
-                  edgeKind: "related",
-                  connectNodeId: p.id,
-                })
-                added++
-              }
-            }
-            if (this.filters.unavailable) {
-              for (const stubId of n.unresolvedLinks) {
-                if (added >= maxPerParent || expanded.length >= maxTotal) break
-                if (isVisited("stub", stubId)) continue
-                const st = this.graph.stubs[stubId]
-                if (!st) continue
-                markVisited("stub", st.id)
-                expanded.push({
-                  id: `${levelTag}-s:${st.id}`,
-                  kind: "stub",
-                  title: st.title,
-                  subtitle: "Unavailable for now",
-                  stubId: st.id,
-                  edgeKind: "unavailable",
-                  connectNodeId: p.id,
-                })
-                added++
-              }
-            }
-          } else if (p.kind === "stub" && p.stubId) {
-            const st = this.graph.stubs[p.stubId]
-            if (!st) continue
-            for (const refSlug of st.referencedBy) {
+          }
+          if (this.filters.related) {
+            for (const rel of n.related) {
               if (added >= maxPerParent || expanded.length >= maxTotal) break
-              if (isVisited("note", refSlug)) continue
-              const rn = this.graph.notes[refSlug]
-              if (!rn) continue
-              markVisited("note", rn.slug)
+              if (isVisited("note", rel.slug)) continue
+              const tn = this.graph.notes[rel.slug]
+              if (!tn) continue
+              markVisited("note", tn.slug)
               expanded.push({
-                id: `${levelTag}-sr:${rn.slug}`,
+                id: `${levelTag}-r:${tn.slug}`,
                 kind: "note",
-                title: rn.title,
-                subtitle: `Also mentions ${st.title}`,
-                targetSlug: rn.slug,
+                title: tn.title,
+                subtitle: rel.reasons[0]?.label ?? `Related to ${n.title}`,
+                targetSlug: tn.slug,
                 edgeKind: "related",
                 connectNodeId: p.id,
               })
               added++
             }
           }
+          if (this.filters.unavailable) {
+            for (const stubId of n.unresolvedLinks) {
+              if (added >= maxPerParent || expanded.length >= maxTotal) break
+              if (isVisited("stub", stubId)) continue
+              const st = this.graph.stubs[stubId]
+              if (!st) continue
+              markVisited("stub", st.id)
+              expanded.push({
+                id: `${levelTag}-s:${st.id}`,
+                kind: "stub",
+                title: st.title,
+                subtitle: "Planned First Aid topic",
+                stubId: st.id,
+                edgeKind: "unavailable",
+                badge: "Planned",
+                connectNodeId: p.id,
+              })
+              added++
+            }
+          }
+        } else if (p.kind === "stub" && p.stubId) {
+          const st = this.graph.stubs[p.stubId]
+          if (!st) continue
+          for (const refSlug of st.referencedBy) {
+            if (added >= maxPerParent || expanded.length >= maxTotal) break
+            if (isVisited("note", refSlug)) continue
+            const rn = this.graph.notes[refSlug]
+            if (!rn) continue
+            markVisited("note", rn.slug)
+            expanded.push({
+              id: `${levelTag}-sr:${rn.slug}`,
+              kind: "note",
+              title: rn.title,
+              subtitle: `Also mentions ${st.title}`,
+              targetSlug: rn.slug,
+              edgeKind: "related",
+              connectNodeId: p.id,
+            })
+            added++
+          }
         }
-        return expanded
       }
+      return expanded
+    }
 
+    if (this.mode !== "sidebar") {
       const cap = this.getMaxPerLane()
       const visibleL1Right: TreeLaneItem[] = downstreamLanes.flatMap((lane) =>
         this.expandedLanes.has(lane.key) ? lane.items : lane.items.slice(0, cap),
       )
 
-      const l2Items = expandChildrenOf(visibleL1Right, "l2", 3, 10)
-      if (l2Items.length > 0) {
-        level2Downstream.push({
-          key: "l2-deeper",
-          label: "Deeper Branches (2nd Hop)",
-          tone: "branch",
-          items: l2Items,
-        })
+      // 1. Individually expanded nodes (via + button) get dedicated parent-labeled lanes!
+      const manuallyExpanded = visibleL1Right.filter((item) => this.expandedNodeIds.has(item.id))
+      for (const parent of manuallyExpanded) {
+        const children = expandChildrenOf([parent], `exp-${parent.id}`, 5, 6)
+        if (children.length > 0) {
+          level2Downstream.push({
+            key: `expanded:${parent.id}`,
+            label: `From ${parent.title}`,
+            tone: parent.edgeKind,
+            items: children,
+          })
+        }
       }
 
-      // C. EVEN FURTHER DOWN (Level-3 Column at Depth 3!)
-      if (this.depth >= 3 && l2Items.length > 0) {
-        const l3Items = expandChildrenOf(l2Items, "l3", 3, 10)
-        if (l3Items.length > 0) {
-          level3Downstream.push({
-            key: "l3-deepest",
-            label: "Deep Subtree (3rd Hop)",
-            tone: "related",
-            items: l3Items,
+      // 2. Semantic Zoom Depth >= 2
+      if (this.depth >= 2) {
+        const up2ndHopNotes: TreeLaneItem[] = []
+        for (const lane of upstreamLanes) {
+          for (const item of lane.items.slice(0, 4)) {
+            if (item.kind === "note" && item.targetSlug) {
+              const n = this.graph.notes[item.targetSlug]
+              if (!n) continue
+              for (const bSlug of n.backlinks.slice(0, 2)) {
+                if (isVisited("note", bSlug)) continue
+                const bn = this.graph.notes[bSlug]
+                if (!bn) continue
+                markVisited("note", bn.slug)
+                up2ndHopNotes.push({
+                  id: `up2:${bn.slug}`,
+                  kind: "note",
+                  title: bn.title,
+                  subtitle: `Links to ${n.title}`,
+                  targetSlug: bn.slug,
+                  edgeKind: "backlink",
+                  connectNodeId: item.id,
+                })
+              }
+            }
+          }
+        }
+        if (up2ndHopNotes.length > 0) {
+          farUpstreamLanes.push({
+            key: "far-up-notes",
+            label: "Further Upstream",
+            tone: "backlink",
+            items: up2ndHopNotes.slice(0, 5),
           })
+        }
+
+        const remainingParents = visibleL1Right.filter((item) => !this.expandedNodeIds.has(item.id))
+        const l2Items = expandChildrenOf(remainingParents, "l2", 3, 10)
+        if (l2Items.length > 0) {
+          level2Downstream.push({
+            key: "l2-deeper",
+            label: "Deeper Connections (2nd Hop)",
+            tone: "branch",
+            items: l2Items,
+          })
+        }
+
+        if (this.depth >= 3) {
+          const allL2Items = level2Downstream.flatMap((l) => l.items)
+          const l3Items = expandChildrenOf(allL2Items, "l3", 2, 10)
+          if (l3Items.length > 0) {
+            level3Downstream.push({
+              key: "l3-deepest",
+              label: "Deep Subtree (3rd Hop)",
+              tone: "related",
+              items: l3Items,
+            })
+          }
         }
       }
     }
@@ -1134,14 +1395,14 @@ export class BranchingTreeView {
       level2Downstream,
       level3Downstream,
     } = this.buildTreeColumns()
-    const hasLeft = lineageChain.length > 0 || upstreamLanes.length > 0
+    const hasLeft = upstreamLanes.length > 0
 
     this.gridEl.innerHTML = ""
     this.gridEl.classList.toggle("has-left", hasLeft)
     this.gridEl.dataset.depth = String(this.depth)
 
     let staggerIdx = 0
-    const nextDelay = (baseMs: number, stepMs = 26) => {
+    const nextDelay = (baseMs: number, stepMs = 24) => {
       const d = baseMs + Math.min(staggerIdx, 12) * stepMs
       staggerIdx++
       return `${d}ms`
@@ -1152,106 +1413,50 @@ export class BranchingTreeView {
       const farLeftCol = document.createElement("div")
       farLeftCol.className = `kt-col kt-col-far-left${prevDepth && this.depth > prevDepth ? " kt-col-bloom" : ""}`
       for (const lane of farUpstreamLanes) {
-        farLeftCol.appendChild(this.renderLane(lane, "far-left", () => nextDelay(70, 22), animate))
+        farLeftCol.appendChild(this.renderLane(lane, "far-left", () => nextDelay(65, 20), animate))
       }
       this.gridEl.appendChild(farLeftCol)
     }
 
-    // Left Column (Immediate Upstream)
+    // Left Column (Prerequisites + Strictly One-Way Mentioned In)
     if (hasLeft) {
       const leftCol = document.createElement("div")
       leftCol.className = "kt-col kt-col-left"
-
-      if (lineageChain.length > 0) {
-        const lineageLane = document.createElement("div")
-        lineageLane.className = "kt-lane kt-lane-lineage"
-        const header = document.createElement("div")
-        header.className = "kt-lane-label"
-        header.textContent = "From Branch"
-        lineageLane.appendChild(header)
-
-        const chainEl = document.createElement("div")
-        chainEl.className = "kt-lineage-chain"
-
-        lineageChain.forEach((folder, idx) => {
-          const isImmediateParent = idx === lineageChain.length - 1
-          const nodeId = `lineage:${folder.slug}`
-          const btn = document.createElement("button")
-          btn.type = "button"
-          btn.className = [
-            "kt-node",
-            "kt-node-folder",
-            "kt-node-lineage",
-            isImmediateParent ? "kt-edge-source-left" : "",
-            animate && !prevDepth ? "kt-anim-in kt-anim-from-right" : "",
-          ]
-            .filter(Boolean)
-            .join(" ")
-          btn.dataset.nodeId = nodeId
-          btn.dataset.edgeKind = "lineage"
-          if (animate && !prevDepth) btn.style.setProperty("--kt-delay", nextDelay(35, 24))
-          btn.title = `Pivot to ${folder.name} branch`
-          btn.innerHTML = `<span class="kt-node-icon">${ICONS.folder}</span><span class="kt-node-body"><span class="kt-node-title"></span><span class="kt-node-sub"></span></span>`
-          btn.querySelector(".kt-node-title")!.textContent = folder.name
-          btn.querySelector(".kt-node-sub")!.textContent = pluralNotes(this.countFolderNotes(folder.slug))
-
-          this.bindNodeHover(btn, nodeId)
-          btn.addEventListener("click", (e) => {
-            e.stopPropagation()
-            this.setFocus({ kind: "folder", slug: folder.slug }, true)
-          })
-          btn.addEventListener("dblclick", (e) => {
-            e.stopPropagation()
-            this.openTarget(folder.slug)
-          })
-
-          chainEl.appendChild(btn)
-          if (!isImmediateParent) {
-            const sep = document.createElement("span")
-            sep.className = "kt-lineage-arrow"
-            sep.textContent = "›"
-            sep.setAttribute("aria-hidden", "true")
-            chainEl.appendChild(sep)
-          }
-        })
-
-        lineageLane.appendChild(chainEl)
-        leftCol.appendChild(lineageLane)
-      }
-
       for (const lane of upstreamLanes) {
-        leftCol.appendChild(this.renderLane(lane, "left", () => nextDelay(45, 24), animate && !prevDepth))
+        leftCol.appendChild(this.renderLane(lane, "left", () => nextDelay(40, 22), animate && !prevDepth))
       }
-
       this.gridEl.appendChild(leftCol)
     }
 
-    // Center Column (Focal Node)
+    // Center Column (Compact Clickable Breadcrumb Bar + Focal Card)
     const centerCol = document.createElement("div")
     centerCol.className = "kt-col kt-col-center"
+    if (lineageChain.length > 0) {
+      centerCol.appendChild(this.renderLineageBreadcrumb(lineageChain))
+    }
     centerCol.appendChild(this.renderFocalCard(animate && !prevDepth))
     this.gridEl.appendChild(centerCol)
 
-    // Right Column (Immediate Downstream)
+    // Right Column (Curated Role Lanes + Direct Links + Related + Planned)
     const rightCol = document.createElement("div")
     rightCol.className = "kt-col kt-col-right"
     if (downstreamLanes.length === 0) {
       const empty = document.createElement("div")
       empty.className = "kt-empty-downstream"
       const anyFilterOff =
-        !this.filters.links || !this.filters.branch || !this.filters.related || !this.filters.unavailable
+        !this.filters.links || !this.filters.related || !this.filters.unavailable
       empty.textContent = anyFilterOff
-        ? "No branches match the active filters"
+        ? "No connections match the active filters"
         : "No linked or related notes yet"
       rightCol.appendChild(empty)
     } else {
       for (const lane of downstreamLanes) {
-        rightCol.appendChild(this.renderLane(lane, "right", () => nextDelay(45, 26), animate && !prevDepth))
+        rightCol.appendChild(this.renderLane(lane, "right", () => nextDelay(40, 24), animate && !prevDepth))
       }
     }
     this.gridEl.appendChild(rightCol)
 
-    // Optional Level-2 Downstream Column (Depth >= 2)
+    // Optional Level-2 / Expanded Nodes Column
     if (level2Downstream.length > 0) {
       const col2 = document.createElement("div")
       col2.className = `kt-col kt-col-far-right${prevDepth && prevDepth < 2 ? " kt-col-bloom" : ""}`
@@ -1260,7 +1465,7 @@ export class BranchingTreeView {
           this.renderLane(
             lane,
             "far-right",
-            () => nextDelay(60, 22),
+            () => nextDelay(55, 20),
             animate && (!prevDepth || prevDepth < 2),
           ),
         )
@@ -1277,7 +1482,7 @@ export class BranchingTreeView {
           this.renderLane(
             lane,
             "far-right",
-            () => nextDelay(80, 22),
+            () => nextDelay(75, 20),
             animate && (!prevDepth || prevDepth < 3),
           ),
         )
@@ -1289,19 +1494,139 @@ export class BranchingTreeView {
     this.scheduleEdgesAndFit(shouldFit, animate)
   }
 
-  private bindNodeHover(el: HTMLElement, nodeId: string): void {
+  private renderLineageBreadcrumb(lineageChain: KGFolder[]): HTMLElement {
+    const bar = document.createElement("nav")
+    bar.className = "kt-lineage-bar"
+    bar.setAttribute("aria-label", "Curriculum branch path")
+
+    const visibleChain =
+      this.mode === "sidebar" && lineageChain.length > 2
+        ? lineageChain.slice(-2)
+        : lineageChain
+
+    visibleChain.forEach((folder, idx) => {
+      const btn = document.createElement("button")
+      btn.type = "button"
+      btn.className = "kt-crumb-btn"
+      btn.title = `Pivot to ${folder.name} (${pluralNotes(this.countFolderNotes(folder.slug))})`
+      btn.innerHTML = `<span class="kt-crumb-icon">${ICONS.folder}</span><span class="kt-crumb-text"></span>`
+      btn.querySelector(".kt-crumb-text")!.textContent = folder.name
+
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation()
+        this.setFocus({ kind: "folder", slug: folder.slug }, true)
+      })
+      btn.addEventListener("dblclick", (e) => {
+        e.stopPropagation()
+        this.openTarget(folder.slug)
+      })
+      if (this.mode !== "sidebar") {
+        btn.addEventListener("pointerenter", () => {
+          this.setHoverPreview({
+            kind: "folder",
+            title: folder.name,
+            badge: "Curriculum Branch",
+            excerpt: `${pluralNotes(this.countFolderNotes(folder.slug))} published in ${folder.name}. Click to browse this branch.`,
+            openSlug: folder.slug,
+          })
+        })
+        btn.addEventListener("pointerleave", () => this.clearHoverPreviewDeferred())
+      }
+
+      bar.appendChild(btn)
+      if (idx < visibleChain.length - 1) {
+        const sep = document.createElement("span")
+        sep.className = "kt-crumb-sep"
+        sep.textContent = "›"
+        sep.setAttribute("aria-hidden", "true")
+        bar.appendChild(sep)
+      }
+    })
+
+    return bar
+  }
+
+  private buildPreviewForItem(item: TreeLaneItem): HoverPreviewData | null {
+    if (item.kind === "note" && item.targetSlug) {
+      const n = this.graph.notes[item.targetSlug]
+      if (!n) return null
+      return {
+        kind: "note",
+        title: n.title,
+        badge: n.folderPath[n.folderPath.length - 1] ?? "Note",
+        excerpt: n.excerpt || item.subtitle || "Click to focus this note in the tree.",
+        headings: n.headings
+          .filter((h) => h.depth === 2 && !/^sources$|^quick self-test$/i.test(h.text))
+          .slice(0, 3)
+          .map((h) => h.text),
+        openSlug: n.slug,
+      }
+    }
+    if (item.kind === "folder" && item.targetSlug) {
+      const f = this.graph.folders[item.targetSlug]
+      if (!f) return null
+      return {
+        kind: "folder",
+        title: f.name,
+        badge: "Curriculum Branch",
+        excerpt: `${pluralNotes(this.countFolderNotes(f.slug))} published. Click to explore all topics in ${f.name}.`,
+        openSlug: f.slug,
+      }
+    }
+    if (item.kind === "stub" && item.stubId) {
+      const st = this.graph.stubs[item.stubId]
+      return {
+        kind: "stub",
+        title: st?.title ?? item.title,
+        badge: "Planned First Aid Topic",
+        excerpt:
+          item.subtitle ||
+          `Referenced by ${pluralNotes(st?.referencedBy.length ?? 1)} — will auto-link once published.`,
+        stubTitle: st?.title ?? item.title,
+      }
+    }
+    return null
+  }
+
+  private setHoverPreview(preview: HoverPreviewData | null): void {
+    if (this.mode === "sidebar") return
+    if (this.hoverResetTimer !== null) {
+      window.clearTimeout(this.hoverResetTimer)
+      this.hoverResetTimer = null
+    }
+    this.hoverPreview = preview
+    this.renderInspector()
+  }
+
+  private clearHoverPreviewDeferred(): void {
+    if (this.mode === "sidebar") return
+    if (this.hoverResetTimer !== null) window.clearTimeout(this.hoverResetTimer)
+    this.hoverResetTimer = window.setTimeout(() => {
+      this.hoverResetTimer = null
+      this.hoverPreview = null
+      this.renderInspector()
+    }, 120)
+  }
+
+  private bindNodeHover(el: HTMLElement, nodeId: string, item?: TreeLaneItem): void {
     el.addEventListener("pointerenter", () => {
       this.stageEl.classList.add("is-hovering-node")
       this.svgEl.querySelectorAll<SVGPathElement>(".kt-edge").forEach((edge) => {
         const match = edge.dataset.from === nodeId || edge.dataset.to === nodeId
         edge.classList.toggle("is-highlighted", match)
       })
+      if (item && this.mode !== "sidebar") {
+        this.setHoverPreview(this.buildPreviewForItem(item))
+      }
     })
     el.addEventListener("pointerleave", () => {
       this.stageEl.classList.remove("is-hovering-node")
       this.svgEl.querySelectorAll<SVGPathElement>(".kt-edge.is-highlighted").forEach((edge) => {
         edge.classList.remove("is-highlighted")
       })
+      if (item && this.mode !== "sidebar") {
+        this.clearHoverPreviewDeferred()
+      }
     })
   }
 
@@ -1344,6 +1669,8 @@ export class BranchingTreeView {
           ? "kt-anim-in kt-anim-from-right"
           : "kt-anim-in kt-anim-from-left"
         : ""
+      const isNodeExpanded = this.expandedNodeIds.has(item.id)
+      const showInlineExpand = side === "right" && this.canExpandItem(item)
 
       nodeEl.className = [
         "kt-node",
@@ -1351,33 +1678,65 @@ export class BranchingTreeView {
         `kt-tone-${item.edgeKind}`,
         edgeClass,
         animClass,
+        isNodeExpanded ? "is-expanded-node" : "",
       ]
         .filter(Boolean)
         .join(" ")
       nodeEl.dataset.nodeId = item.id
       nodeEl.dataset.edgeKind = item.edgeKind
+      if (item.kind === "stub") nodeEl.dataset.isStub = "true"
       if (item.connectNodeId) nodeEl.dataset.connectNodeId = item.connectNodeId
       if (animate) nodeEl.style.setProperty("--kt-delay", getDelay())
 
       const iconSvg =
-        item.kind === "folder" ? ICONS.folder : item.kind === "stub" ? ICONS.stub : ICONS.note
+        item.kind === "folder" ? ICONS.folder : item.kind === "stub" ? ICONS.planned : ICONS.note
+
+      const metaPills: string[] = []
+      if (item.isMutual) {
+        metaPills.push(`<span class="kt-mutual-pill" title="Mutual bidirectional link">↔</span>`)
+      }
+      if (item.badge) {
+        metaPills.push(
+          `<span class="kt-mini-badge${item.kind === "stub" ? " is-planned" : ""}"></span>`,
+        )
+      }
 
       nodeEl.innerHTML = `
         <span class="kt-node-icon">${iconSvg}</span>
         <span class="kt-node-body">
-          <span class="kt-node-title"></span>
+          <span class="kt-node-title-row">
+            <span class="kt-node-title"></span>
+            ${metaPills.join("")}
+          </span>
           ${item.subtitle ? '<span class="kt-node-sub"></span>' : ""}
         </span>
-        <span class="kt-node-open" role="button" tabindex="-1" title="${item.kind === "stub" ? "Unavailable for now" : item.kind === "folder" ? "Open branch" : "Open note"}">
-          ${item.kind === "stub" ? ICONS.lock : ICONS.open}
+        <span class="kt-node-controls">
+          ${
+            showInlineExpand
+              ? `<span class="kt-node-expand${isNodeExpanded ? " is-on" : ""}" role="button" tabindex="-1" title="${isNodeExpanded ? "Collapse branch" : "Expand connections inline"}" aria-label="${isNodeExpanded ? "Collapse" : "Expand"}">${isNodeExpanded ? ICONS.minus : ICONS.plus}</span>`
+              : ""
+          }
+          <span class="kt-node-open" role="button" tabindex="-1" title="${item.kind === "stub" ? "Planned topic (not published yet)" : item.kind === "folder" ? "Open branch page" : "Open note"}">
+            ${item.kind === "stub" ? ICONS.planned : ICONS.open}
+          </span>
         </span>
       `
       nodeEl.querySelector(".kt-node-title")!.textContent = item.title
+      if (item.badge) {
+        const badgeEl = nodeEl.querySelector(".kt-mini-badge")
+        if (badgeEl) badgeEl.textContent = item.badge
+      }
       if (item.subtitle) {
         nodeEl.querySelector(".kt-node-sub")!.textContent = item.subtitle
       }
 
-      this.bindNodeHover(nodeEl, item.id)
+      this.bindNodeHover(nodeEl, item.id, item)
+
+      const expandTrigger = nodeEl.querySelector<HTMLElement>(".kt-node-expand")
+      expandTrigger?.addEventListener("click", (e) => {
+        e.stopPropagation()
+        this.toggleNodeExpand(item.id)
+      })
 
       const openTrigger = nodeEl.querySelector<HTMLElement>(".kt-node-open")
       openTrigger?.addEventListener("click", (e) => {
@@ -1413,6 +1772,24 @@ export class BranchingTreeView {
     }
 
     if (hiddenCount > 0) {
+      const overflowWrap = document.createElement("div")
+      overflowWrap.className = "kt-overflow-row"
+
+      if (lane.branchOverflow && lane.branchOverflow.length > 0 && this.mode !== "sidebar") {
+        for (const bo of lane.branchOverflow) {
+          const bChip = document.createElement("button")
+          bChip.type = "button"
+          bChip.className = "kt-overflow-branch-chip"
+          bChip.textContent = `${bo.folderName} (+${bo.count})`
+          bChip.title = `Pivot to ${bo.folderName} branch`
+          bChip.addEventListener("click", (e) => {
+            e.stopPropagation()
+            this.setFocus({ kind: "folder", slug: bo.folderSlug }, true)
+          })
+          overflowWrap.appendChild(bChip)
+        }
+      }
+
       const moreBtn = document.createElement("button")
       moreBtn.type = "button"
       moreBtn.className = "kt-expand-btn"
@@ -1422,7 +1799,8 @@ export class BranchingTreeView {
         this.expandedLanes.add(lane.key)
         this.render(true, false)
       })
-      listEl.appendChild(moreBtn)
+      overflowWrap.appendChild(moreBtn)
+      listEl.appendChild(overflowWrap)
     } else if (isExpanded && lane.items.length > cap) {
       const lessBtn = document.createElement("button")
       lessBtn.type = "button"
@@ -1471,8 +1849,8 @@ export class BranchingTreeView {
       openLabel = "Open Branch"
     } else if (this.focus.kind === "stub") {
       const stub = this.graph.stubs[this.focus.id]
-      icon = ICONS.stub
-      badge = "Unavailable for now"
+      icon = ICONS.planned
+      badge = "Planned First Aid Topic"
       title = stub?.title ?? this.focus.id.slice(5)
       sub = `Referenced by ${pluralNotes(stub?.referencedBy.length ?? 0)}`
       isStub = true
@@ -1514,6 +1892,8 @@ export class BranchingTreeView {
         if (prev) {
           this.focus = prev
           this.expandedLanes.clear()
+          this.expandedNodeIds.clear()
+          this.hoverPreview = null
           this.depth = 1
           this.manualDepthOverride = false
           this.updateDepthPill()
@@ -1535,15 +1915,15 @@ export class BranchingTreeView {
       })
       actions.appendChild(openBtn)
     } else if (isStub) {
-      const unavailBtn = document.createElement("button")
-      unavailBtn.type = "button"
-      unavailBtn.className = "kt-focal-btn kt-focal-btn-muted"
-      unavailBtn.innerHTML = `${ICONS.lock}<span>Unavailable</span>`
-      unavailBtn.addEventListener("click", (e) => {
+      const plannedBtn = document.createElement("button")
+      plannedBtn.type = "button"
+      plannedBtn.className = "kt-focal-btn kt-focal-btn-muted"
+      plannedBtn.innerHTML = `${ICONS.planned}<span>Planned</span>`
+      plannedBtn.addEventListener("click", (e) => {
         e.stopPropagation()
         this.triggerUnavailableFeedback(card, title)
       })
-      actions.appendChild(unavailBtn)
+      actions.appendChild(plannedBtn)
     }
 
     card.addEventListener("dblclick", (e) => {
@@ -1561,6 +1941,51 @@ export class BranchingTreeView {
   private renderInspector(): void {
     if (!this.inspectorEl) return
 
+    this.inspectorEl.innerHTML = ""
+    this.inspectorEl.classList.toggle("is-peeking", Boolean(this.hoverPreview))
+
+    // Hover Quick-Peek mode (previews hovered node's High-Yield Snapshot + section headings)
+    if (this.hoverPreview) {
+      const peek = this.hoverPreview
+      const leftWrap = document.createElement("div")
+      leftWrap.className = "kt-inspector-main"
+
+      const head = document.createElement("div")
+      head.className = "kt-peek-head"
+      head.innerHTML = `<span class="kt-peek-label">Quick Peek</span><span class="kt-peek-title"></span><span class="kt-peek-badge"></span>`
+      head.querySelector(".kt-peek-title")!.textContent = peek.title
+      head.querySelector(".kt-peek-badge")!.textContent = peek.badge
+      leftWrap.appendChild(head)
+
+      const excerptEl = document.createElement("p")
+      excerptEl.className = "kt-inspector-excerpt"
+      excerptEl.textContent = peek.excerpt
+      leftWrap.appendChild(excerptEl)
+
+      if (peek.headings && peek.headings.length > 0) {
+        const chips = document.createElement("div")
+        chips.className = "kt-peek-headings"
+        for (const h of peek.headings) {
+          const pill = document.createElement("span")
+          pill.className = "kt-peek-heading-pill"
+          pill.textContent = `§ ${h}`
+          chips.appendChild(pill)
+        }
+        leftWrap.appendChild(chips)
+      }
+
+      const hintWrap = document.createElement("div")
+      hintWrap.className = "kt-inspector-actions"
+      const hint = document.createElement("span")
+      hint.className = "kt-peek-hint"
+      hint.textContent =
+        peek.kind === "stub" ? "Click to see bridges" : "Click to focus · ↗ to open"
+      hintWrap.appendChild(hint)
+
+      this.inspectorEl.append(leftWrap, hintWrap)
+      return
+    }
+
     let excerpt = ""
     let openSlug: string | null = null
     let openCta = "Open Note"
@@ -1568,25 +1993,23 @@ export class BranchingTreeView {
 
     if (this.focus.kind === "note") {
       const note = this.graph.notes[this.focus.slug]
-      excerpt = note?.excerpt || "Click any branch node to pivot, or open this note directly."
+      excerpt = note?.excerpt || "Hover any node to preview its High-Yield Snapshot, or click to focus."
       openSlug = this.focus.slug
       openCta = "Open Note"
     } else if (this.focus.kind === "folder") {
       const folder = this.graph.folders[this.focus.slug]
-      excerpt = `Exploring ${folder?.name ?? "branch"} (${pluralNotes(this.countFolderNotes(this.focus.slug))}). Zoom out to expand sub-branches or click a note to pivot.`
+      excerpt = `Exploring ${folder?.name ?? "branch"} (${pluralNotes(this.countFolderNotes(this.focus.slug))}). Click any note to focus or + to expand.`
       openSlug = this.focus.slug
       openCta = "Open Branch"
     } else if (this.focus.kind === "stub") {
       const stub = this.graph.stubs[this.focus.id]
       stubTitle = stub?.title ?? this.focus.id.slice(5)
-      excerpt = `"${stubTitle}" hasn't been published yet — showing published notes that link to or bridge through it.`
+      excerpt = `"${stubTitle}" is a planned First Aid topic — showing published notes that link to or bridge through it.`
     } else if (this.focus.kind === "query") {
-      excerpt = `Showing branches and related concepts for "${this.focus.query}". Zoom out for deeper hops or click any node to focus its lineage.`
+      excerpt = `Showing branches and related concepts for "${this.focus.query}". Hover a card to preview or click + to expand.`
     } else {
-      excerpt = "Zoom out to unfurl deeper curriculum levels, or click any branch to drill down."
+      excerpt = "Click any branch to drill down, or hover a topic to preview its High-Yield Snapshot."
     }
-
-    this.inspectorEl.innerHTML = ""
 
     const leftWrap = document.createElement("div")
     leftWrap.className = "kt-inspector-main"
@@ -1606,6 +2029,8 @@ export class BranchingTreeView {
           this.history = this.history.slice(0, cutIndex)
           this.focus = target
           this.expandedLanes.clear()
+          this.expandedNodeIds.clear()
+          this.hoverPreview = null
           this.depth = 1
           this.manualDepthOverride = false
           this.updateDepthPill()
@@ -1652,12 +2077,12 @@ export class BranchingTreeView {
       openBtn.addEventListener("click", () => this.openTarget(openSlug!))
       rightWrap.appendChild(openBtn)
     } else if (stubTitle) {
-      const unavailBtn = document.createElement("button")
-      unavailBtn.type = "button"
-      unavailBtn.className = "kt-inspector-btn kt-inspector-btn-muted"
-      unavailBtn.innerHTML = `${ICONS.lock}<span>Unavailable for now</span>`
-      unavailBtn.addEventListener("click", () => showUnavailableNotice(stubTitle!))
-      rightWrap.appendChild(unavailBtn)
+      const plannedBtn = document.createElement("button")
+      plannedBtn.type = "button"
+      plannedBtn.className = "kt-inspector-btn kt-inspector-btn-muted"
+      plannedBtn.innerHTML = `${ICONS.planned}<span>Planned topic</span>`
+      plannedBtn.addEventListener("click", () => showUnavailableNotice(stubTitle!))
+      rightWrap.appendChild(plannedBtn)
     }
 
     this.inspectorEl.appendChild(rightWrap)
@@ -1702,9 +2127,10 @@ export class BranchingTreeView {
     this.svgEl.setAttribute("viewBox", `0 0 ${w} ${h}`)
     this.svgEl.innerHTML = ""
 
-    // Use offsetLeft/offsetTop/offsetWidth/offsetHeight relative to gridEl so layout coordinates
-    // are 100% immune to CSS transform animations (scale/translate spring pop-in) on frame 0!
-    const boxById = new Map<string, { left: number; right: number; midY: number }>()
+    const boxById = new Map<
+      string,
+      { left: number; right: number; top: number; bottom: number; height: number; midY: number }
+    >()
     const localBox = (el: HTMLElement) => {
       let x = 0
       let y = 0
@@ -1717,6 +2143,9 @@ export class BranchingTreeView {
       return {
         left: x,
         right: x + el.offsetWidth,
+        top: y,
+        bottom: y + el.offsetHeight,
+        height: el.offsetHeight,
         midY: y + el.offsetHeight / 2,
       }
     }
@@ -1737,8 +2166,9 @@ export class BranchingTreeView {
       edgeKind: string,
       fromId: string,
       toId: string,
+      isStub = false,
     ) => {
-      const dx = Math.max(26, Math.abs(x2 - x1) * 0.5)
+      const dx = Math.max(28, Math.abs(x2 - x1) * 0.52)
       const c1x = x1 < x2 ? x1 + dx : x1 - dx
       const c2x = x1 < x2 ? x2 - dx : x2 + dx
       const path = document.createElementNS(SVG_NS, "path")
@@ -1746,14 +2176,17 @@ export class BranchingTreeView {
         "d",
         `M ${x1.toFixed(1)} ${y1.toFixed(1)} C ${c1x.toFixed(1)} ${y1.toFixed(1)}, ${c2x.toFixed(1)} ${y2.toFixed(1)}, ${x2.toFixed(1)} ${y2.toFixed(1)}`,
       )
-      const isDashed = edgeKind === "related" || edgeKind === "unavailable"
+      const isDashed = isStub || edgeKind === "related" || edgeKind === "unavailable"
       const animClass = animate ? (isDashed ? " kt-edge-anim-fade" : " kt-edge-anim-draw") : ""
-      path.setAttribute("class", `kt-edge kt-edge-${edgeKind}${animClass}`)
+      path.setAttribute(
+        "class",
+        `kt-edge kt-edge-${edgeKind}${isStub ? " kt-edge-planned" : ""}${animClass}`,
+      )
       path.dataset.from = fromId
       path.dataset.to = toId
 
       if (animate) {
-        const delayMs = 20 + Math.min(edgeIdx, 14) * 20
+        const delayMs = 18 + Math.min(edgeIdx, 14) * 18
         path.style.setProperty("--kt-edge-delay", `${delayMs}ms`)
       }
       edgeIdx++
@@ -1770,18 +2203,56 @@ export class BranchingTreeView {
       }
     }
 
-    // 1. Immediate Left -> Focal
-    this.gridEl.querySelectorAll<HTMLElement>(".kt-edge-source-left").forEach((node) => {
-      const id = node.dataset.nodeId ?? ""
-      const b = boxById.get(id) ?? localBox(node)
-      addCurve(b.right, b.midY, focalBox.left, focalBox.midY, node.dataset.edgeKind ?? "lineage", id, "focal")
+    // Helper: distribute anchor points gracefully along focal card vertical edge (eliminates bow-tie pinch)
+    const anchorYForIndex = (idx: number, total: number): number => {
+      if (total <= 1) return focalBox.midY
+      const span = focalBox.height * 0.62
+      const startY = focalBox.midY - span / 2
+      return startY + (span * idx) / (total - 1)
+    }
+
+    // 1. Immediate Left -> Focal (distributed anchors)
+    const leftNodes = Array.from(this.gridEl.querySelectorAll<HTMLElement>(".kt-edge-source-left"))
+      .map((node) => {
+        const id = node.dataset.nodeId ?? ""
+        return { node, id, box: boxById.get(id) ?? localBox(node) }
+      })
+      .sort((a, b) => a.box.midY - b.box.midY)
+
+    leftNodes.forEach((entry, idx) => {
+      const targetY = anchorYForIndex(idx, leftNodes.length)
+      addCurve(
+        entry.box.right,
+        entry.box.midY,
+        focalBox.left,
+        targetY,
+        entry.node.dataset.edgeKind ?? "backlink",
+        entry.id,
+        "focal",
+        entry.node.dataset.isStub === "true",
+      )
     })
 
-    // 2. Focal -> Immediate Right
-    this.gridEl.querySelectorAll<HTMLElement>(".kt-edge-target-right").forEach((node) => {
-      const id = node.dataset.nodeId ?? ""
-      const b = boxById.get(id) ?? localBox(node)
-      addCurve(focalBox.right, focalBox.midY, b.left, b.midY, node.dataset.edgeKind ?? "link", "focal", id)
+    // 2. Focal -> Immediate Right (distributed anchors)
+    const rightNodes = Array.from(this.gridEl.querySelectorAll<HTMLElement>(".kt-edge-target-right"))
+      .map((node) => {
+        const id = node.dataset.nodeId ?? ""
+        return { node, id, box: boxById.get(id) ?? localBox(node) }
+      })
+      .sort((a, b) => a.box.midY - b.box.midY)
+
+    rightNodes.forEach((entry, idx) => {
+      const sourceY = anchorYForIndex(idx, rightNodes.length)
+      addCurve(
+        focalBox.right,
+        sourceY,
+        entry.box.left,
+        entry.box.midY,
+        entry.node.dataset.edgeKind ?? "link",
+        "focal",
+        entry.id,
+        entry.node.dataset.isStub === "true",
+      )
     })
 
     // 3. Far-Left (Depth >= 2 Upstream) -> Immediate Left Anchor
@@ -1790,16 +2261,34 @@ export class BranchingTreeView {
       const targetId = node.dataset.connectNodeId ?? "focal"
       const b = boxById.get(id) ?? localBox(node)
       const targetBox = boxById.get(targetId) ?? focalBox
-      addCurve(b.right, b.midY, targetBox.left, targetBox.midY, node.dataset.edgeKind ?? "lineage", id, targetId)
+      addCurve(
+        b.right,
+        b.midY,
+        targetBox.left,
+        targetBox.midY,
+        node.dataset.edgeKind ?? "backlink",
+        id,
+        targetId,
+        node.dataset.isStub === "true",
+      )
     })
 
-    // 4. Parent -> Far-Right (Depth 2 & Depth 3 Downstream)
+    // 4. Parent -> Far-Right (Expanded + nodes, Depth 2 & Depth 3 Downstream)
     this.gridEl.querySelectorAll<HTMLElement>(".kt-edge-far-right").forEach((node) => {
       const id = node.dataset.nodeId ?? ""
       const parentId = node.dataset.connectNodeId ?? "focal"
       const b = boxById.get(id) ?? localBox(node)
       const parentBox = boxById.get(parentId) ?? focalBox
-      addCurve(parentBox.right, parentBox.midY, b.left, b.midY, node.dataset.edgeKind ?? "branch", parentId, id)
+      addCurve(
+        parentBox.right,
+        parentBox.midY,
+        b.left,
+        b.midY,
+        node.dataset.edgeKind ?? "branch",
+        parentId,
+        id,
+        node.dataset.isStub === "true",
+      )
     })
   }
 }

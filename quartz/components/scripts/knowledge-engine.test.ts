@@ -2,14 +2,24 @@ import test from "node:test"
 import assert from "node:assert/strict"
 import fs from "node:fs"
 import path from "node:path"
-import { searchKnowledge } from "./knowledge-engine"
-import { KnowledgeGraphData } from "./knowledge-types"
+import { hydrateGraphSearchText, searchKnowledge } from "./knowledge-engine"
+import { KnowledgeGraphData, KnowledgeSearchIndex } from "./knowledge-types"
 
 const kgPath = path.resolve("public/static/knowledgeGraph.json")
+const ksPath = path.resolve("public/static/knowledgeSearch.json")
 
 test("searchKnowledge resolves aliases, related recommendations, fuzzy typos, and smart auto-rooting", () => {
   assert.ok(fs.existsSync(kgPath), "public/static/knowledgeGraph.json should exist after build")
+  assert.ok(fs.existsSync(ksPath), "public/static/knowledgeSearch.json should exist after build")
   const graph = JSON.parse(fs.readFileSync(kgPath, "utf8")) as KnowledgeGraphData
+  const searchIndex = JSON.parse(fs.readFileSync(ksPath, "utf8")) as KnowledgeSearchIndex
+
+  // Verify knowledgeGraph.json stays slim without inline body searchText
+  for (const note of Object.values(graph.notes)) {
+    assert.equal(note.searchText, undefined, `knowledgeGraph.json should omit searchText for ${note.slug}`)
+  }
+
+  hydrateGraphSearchText(graph, searchIndex)
 
   // 1. Alias query ("MRSA") strongly hits Staphylococcus aureus and recommends related notes
   const mrsa = searchKnowledge(graph, "MRSA")
@@ -67,9 +77,10 @@ test("searchKnowledge resolves aliases, related recommendations, fuzzy typos, an
   // 8. Clean text decoding: zero raw HTML entities (&amp;, &gt;) or broken-embed messages
   for (const note of Object.values(graph.notes)) {
     assert.ok(!note.excerpt.includes("&amp;"), `raw &amp; found in excerpt of ${note.slug}`)
-    assert.ok(!note.searchText.includes("&amp;"), `raw &amp; found in searchText of ${note.slug}`)
+    const searchText = note.searchText ?? ""
+    assert.ok(!searchText.includes("&amp;"), `raw &amp; found in searchText of ${note.slug}`)
     assert.ok(
-      !/could not be found/i.test(note.searchText),
+      !/could not be found/i.test(searchText),
       `broken embed text found in ${note.slug}`,
     )
   }

@@ -7,11 +7,14 @@ import { BuildCtx } from "../../util/ctx"
 import { QuartzEmitterPlugin } from "../types"
 import { ProcessedContent, QuartzPluginData } from "../vfile"
 import {
+  ConnectionRole,
+  KGConnection,
   KGFolder,
   KGHeading,
   KGNote,
   KGStub,
   KnowledgeGraphData,
+  KnowledgeSearchIndex,
   RelatedNoteEntry,
   RelationReason,
 } from "../../components/scripts/knowledge-types"
@@ -183,6 +186,190 @@ const STOPWORDS = new Set([
   "lecture",
   "chapter",
   "edition",
+  // Generic medical / USMLE boilerplate terms that cause noisy cross-topic TF-IDF matches
+  "manifestation",
+  "manifestations",
+  "presentation",
+  "presentations",
+  "presents",
+  "presenting",
+  "diagnosis",
+  "diagnostic",
+  "diagnose",
+  "treatment",
+  "treatments",
+  "treat",
+  "treated",
+  "treating",
+  "therapy",
+  "therapeutic",
+  "management",
+  "manage",
+  "prophylaxis",
+  "prevention",
+  "infection",
+  "infections",
+  "infectious",
+  "syndrome",
+  "syndromes",
+  "disease",
+  "diseases",
+  "disorder",
+  "disorders",
+  "condition",
+  "conditions",
+  "complication",
+  "complications",
+  "symptom",
+  "symptoms",
+  "sign",
+  "signs",
+  "finding",
+  "findings",
+  "history",
+  "exam",
+  "examination",
+  "physical",
+  "laboratory",
+  "lab",
+  "labs",
+  "imaging",
+  "mechanism",
+  "mechanisms",
+  "pathogenesis",
+  "pathophysiology",
+  "etiology",
+  "epidemiology",
+  "prognosis",
+  "differential",
+  "comparison",
+  "identification",
+  "virulence",
+  "acute",
+  "chronic",
+  "subacute",
+  "mild",
+  "moderate",
+  "major",
+  "minor",
+  "primary",
+  "secondary",
+  "tertiary",
+  "systemic",
+  "local",
+  "localized",
+  "general",
+  "specific",
+  "nonspecific",
+  "positive",
+  "negative",
+  "increased",
+  "decreased",
+  "elevated",
+  "reduced",
+  "low",
+  "level",
+  "levels",
+  "rate",
+  "rates",
+  "risk",
+  "factor",
+  "factors",
+  "early",
+  "late",
+  "rapid",
+  "slow",
+  "fever",
+  "pain",
+  "fatigue",
+  "malaise",
+  "blood",
+  "cell",
+  "cells",
+  "tissue",
+  "tissues",
+  "skin",
+  "body",
+  "organ",
+  "organs",
+  "system",
+  "systems",
+  "pathway",
+  "pathways",
+  "surface",
+  "surfaces",
+  "agent",
+  "agents",
+  "drug",
+  "drugs",
+  "dose",
+  "doses",
+  "oral",
+  "intravenous",
+  "empiric",
+  "line",
+  "resistance",
+  "resistant",
+  "sensitive",
+  "susceptible",
+  "culture",
+  "cultures",
+  "strain",
+  "strains",
+  "flora",
+  "action",
+  "effect",
+  "effects",
+  "adverse",
+  "toxicity",
+  "reaction",
+  "reactions",
+  "response",
+  "immune",
+  "human",
+  "humans",
+  "adult",
+  "adults",
+  "child",
+  "children",
+  "woman",
+  "women",
+  "man",
+  "men",
+  "age",
+  "year",
+  "years",
+  "day",
+  "days",
+  "week",
+  "weeks",
+  "month",
+  "months",
+  "hour",
+  "hours",
+  "quick",
+  "self",
+  "symbol",
+  "click",
+  "expand",
+  "sources",
+  "review",
+  "principles",
+  "microbiology",
+  "pharmacology",
+  "pathology",
+  "snapshot",
+  "classically",
+  "typically",
+  "frequently",
+  "especially",
+  "particularly",
+  "usually",
+  "primarily",
+  "mainly",
+  "important",
+  "essential",
+  "classic",
 ])
 
 const GENERIC_TAGS = new Set([
@@ -285,12 +472,147 @@ function cleanText(text: string | undefined): string {
     .trim()
 }
 
-function buildExcerpt(description: string | undefined, text: string): string {
-  const candidate = cleanText(description) || text
-  if (candidate.length <= 210) return candidate
-  const sliced = candidate.slice(0, 210)
+function buildExcerpt(
+  snapshot: string | undefined,
+  description: string | undefined,
+  text: string,
+): string {
+  const candidate = cleanText(snapshot) || cleanText(description) || text
+  if (candidate.length <= 240) return candidate
+  const sliced = candidate.slice(0, 240)
   const lastSpace = sliced.lastIndexOf(" ")
-  return (lastSpace > 120 ? sliced.slice(0, lastSpace) : sliced).trim() + "…"
+  return (lastSpace > 140 ? sliced.slice(0, lastSpace) : sliced).trim() + "…"
+}
+
+const CONNECTION_ROLE_MAP: Record<string, ConnectionRole> = {
+  prerequisite: "prerequisite",
+  prerequisites: "prerequisite",
+  prereq: "prerequisite",
+  foundation: "prerequisite",
+  foundations: "prerequisite",
+  compare: "compare",
+  comparison: "compare",
+  differential: "compare",
+  differentials: "compare",
+  ddx: "compare",
+  vs: "compare",
+  mechanism: "mechanism",
+  mechanisms: "mechanism",
+  pathophysiology: "mechanism",
+  pathway: "mechanism",
+  virulence: "mechanism",
+  disease: "disease",
+  diseases: "disease",
+  syndrome: "disease",
+  syndromes: "disease",
+  complication: "disease",
+  complications: "disease",
+  condition: "disease",
+  treatment: "treatment",
+  treatments: "treatment",
+  drug: "treatment",
+  drugs: "treatment",
+  therapy: "treatment",
+  management: "treatment",
+  rx: "treatment",
+  diagnosis: "diagnosis",
+  diagnostic: "diagnosis",
+  workup: "diagnosis",
+  lab: "diagnosis",
+  labs: "diagnosis",
+  imaging: "diagnosis",
+  dx: "diagnosis",
+  related: "related",
+  bridge: "related",
+}
+
+interface RawConnectionSpec {
+  role: ConnectionRole
+  targetTitle: string
+  why?: string
+}
+
+function stripWikilinkWrapper(raw: string): string {
+  const trimmed = raw.trim()
+  const match = trimmed.match(/^\[\[([^\]|]+)(?:\|[^\]]+)?\]\]$/)
+  return (match ? match[1] : trimmed).trim()
+}
+
+export function slugifyCanonicalTitle(title: string): string {
+  return title
+    .toLowerCase()
+    .replace(/[’']/g, "")
+    .replace(/[^a-z0-9()]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+}
+
+export function parseFrontmatterConnections(raw: unknown): RawConnectionSpec[] {
+  if (!raw) return []
+  const list = Array.isArray(raw) ? raw : [raw]
+  const out: RawConnectionSpec[] = []
+  const seen = new Set<string>()
+
+  for (const entry of list) {
+    let rawRole = ""
+    let rawTarget = ""
+    let rawWhy = ""
+
+    if (typeof entry === "string") {
+      const parts = entry.split("|").map((p) => p.trim())
+      if (parts.length < 2) continue
+      rawRole = parts[0]
+      rawTarget = parts[1]
+      rawWhy = parts.slice(2).join(" | ").trim()
+    } else if (entry && typeof entry === "object") {
+      const obj = entry as Record<string, unknown>
+      rawRole = String(obj.role ?? "related").trim()
+      rawTarget = String(obj.target ?? obj.title ?? obj.note ?? "").trim()
+      rawWhy = String(obj.why ?? obj.reason ?? "").trim()
+    } else {
+      continue
+    }
+
+    const targetTitle = stripWikilinkWrapper(rawTarget)
+    if (!targetTitle) continue
+    const role: ConnectionRole = CONNECTION_ROLE_MAP[rawRole.toLowerCase()] ?? "related"
+    const dedupKey = `${role}:${targetTitle.toLowerCase()}`
+    if (seen.has(dedupKey)) continue
+    seen.add(dedupKey)
+
+    out.push({
+      role,
+      targetTitle,
+      why: rawWhy ? cleanText(rawWhy) : undefined,
+    })
+  }
+
+  return out
+}
+
+function extractHighYieldSnapshot(tree: Root): string | undefined {
+  let found: string | undefined
+  visit(tree, "element", (node: Element) => {
+    if (found) return
+    if (node.tagName !== "blockquote") return
+    const props = node.properties ?? {}
+    const callout = String(props["dataCallout"] ?? props["data-callout"] ?? "").toLowerCase()
+    if (callout !== "abstract" && callout !== "summary") return
+
+    let contentText = ""
+    visit(node, "element", (child: Element) => {
+      const cls = child.properties?.className
+      const classList = Array.isArray(cls) ? cls.map(String) : typeof cls === "string" ? cls.split(/\s+/) : []
+      if (classList.includes("callout-content")) {
+        contentText = extractElementText(child)
+      }
+    })
+    const fallback = contentText || extractElementText(node)
+    const cleaned = cleanText(fallback).replace(/^High-Yield Snapshot[:\s—-]*/i, "").trim()
+    if (cleaned.length >= 24) {
+      found = cleaned
+    }
+  })
+  return found
 }
 
 export function humanizeSlugTitle(rawSlug: string): string {
@@ -432,11 +754,15 @@ interface RawNoteRecord {
   folderSlugs: string[]
   parentFolder: string
   rawLinks: string[]
+  rawConnections: RawConnectionSpec[]
   linkLabels: Map<string, string>
   termFreqs: Map<string, number>
 }
 
-export function buildKnowledgeGraphData(content: ProcessedContent[]): KnowledgeGraphData {
+export function buildKnowledgeArtifacts(content: ProcessedContent[]): {
+  graph: KnowledgeGraphData
+  searchIndex: KnowledgeSearchIndex
+} {
   const rawNotes = new Map<string, RawNoteRecord>()
   const folders: Record<string, KGFolder> = {}
 
@@ -490,8 +816,14 @@ export function buildKnowledgeGraphData(content: ProcessedContent[]): KnowledgeG
     )
     const headings = extractHeadings(data)
     const cleanedBody = cleanText(typeof data.text === "string" ? data.text : "")
-    const excerpt = buildExcerpt(typeof data.description === "string" ? data.description : undefined, cleanedBody)
+    const snapshot = extractHighYieldSnapshot(tree as Root)
+    const excerpt = buildExcerpt(
+      snapshot,
+      typeof data.description === "string" ? data.description : undefined,
+      cleanedBody,
+    )
     const searchText = cleanedBody.slice(0, 6000)
+    const rawConnections = parseFrontmatterConnections(fm.connections)
 
     const fpParts = filePath.split("/").filter(Boolean)
     const folderPath = fpParts.length > 1 ? fpParts.slice(0, -1) : []
@@ -538,6 +870,7 @@ export function buildKnowledgeGraphData(content: ProcessedContent[]): KnowledgeG
       folderSlugs,
       parentFolder,
       rawLinks,
+      rawConnections,
       linkLabels,
       termFreqs,
     })
@@ -554,10 +887,37 @@ export function buildKnowledgeGraphData(content: ProcessedContent[]): KnowledgeG
   const publishedSlugs = new Set(rawNotes.keys())
   const folderSlugSet = new Set(Object.keys(folders))
 
-  // Resolve outgoing links, backlinks, and unresolved stubs
+  // Lookup maps for resolving curated frontmatter `connections:` targets by title, slug leaf, or alias
+  const titleToSlug = new Map<string, string>()
+  const leafSlugToSlug = new Map<string, string>()
+  const aliasToSlug = new Map<string, string>()
+  for (const [slug, note] of rawNotes) {
+    titleToSlug.set(note.title.toLowerCase(), slug)
+    const leaf = slug.split("/").pop() ?? slug
+    if (!leafSlugToSlug.has(leaf)) leafSlugToSlug.set(leaf, slug)
+    for (const alias of note.aliases) {
+      const key = alias.toLowerCase()
+      if (!aliasToSlug.has(key)) aliasToSlug.set(key, slug)
+    }
+  }
+
+  const resolveCuratedTargetSlug = (targetTitle: string): string | undefined => {
+    const lower = targetTitle.toLowerCase()
+    if (titleToSlug.has(lower)) return titleToSlug.get(lower)
+    const normSlug = normalizeSlugKey(targetTitle)
+    if (publishedSlugs.has(normSlug)) return normSlug
+    const slugified = slugifyCanonicalTitle(targetTitle)
+    if (leafSlugToSlug.has(slugified)) return leafSlugToSlug.get(slugified)
+    if (leafSlugToSlug.has(normSlug)) return leafSlugToSlug.get(normSlug)
+    if (aliasToSlug.has(lower)) return aliasToSlug.get(lower)
+    return undefined
+  }
+
+  // Resolve outgoing links, backlinks, curated connections, and unresolved stubs
   const outgoingMap = new Map<string, string[]>()
   const backlinksMap = new Map<string, string[]>()
   const unresolvedMap = new Map<string, string[]>()
+  const resolvedConnectionsMap = new Map<string, KGConnection[]>()
   const stubs: Record<string, KGStub> = {}
   const stubTitleCandidates = new Map<string, string>()
 
@@ -565,42 +925,73 @@ export function buildKnowledgeGraphData(content: ProcessedContent[]): KnowledgeG
     outgoingMap.set(slug, [])
     backlinksMap.set(slug, [])
     unresolvedMap.set(slug, [])
+    resolvedConnectionsMap.set(slug, [])
+  }
+
+  const ensureStub = (rawTargetSlug: string, preferredTitle: string, referencingSlug: string, isCurated = false): string => {
+    const stubId = `stub:${rawTargetSlug}`
+    if (!unresolvedMap.get(referencingSlug)!.includes(stubId)) {
+      unresolvedMap.get(referencingSlug)!.push(stubId)
+    }
+    const prev = stubTitleCandidates.get(stubId)
+    // Curated canonical titles take priority over inferred body link text
+    if (!prev || isCurated || preferredTitle.length > prev.length) {
+      stubTitleCandidates.set(stubId, preferredTitle)
+    }
+    if (!stubs[stubId]) {
+      stubs[stubId] = {
+        id: stubId,
+        slug: rawTargetSlug,
+        title: preferredTitle,
+        referencedBy: [],
+      }
+    }
+    if (!stubs[stubId].referencedBy.includes(referencingSlug)) {
+      stubs[stubId].referencedBy.push(referencingSlug)
+    }
+    return stubId
   }
 
   for (const [slug, note] of rawNotes) {
     for (const target of note.rawLinks) {
       if (folderSlugSet.has(target)) continue
       if (publishedSlugs.has(target)) {
-        outgoingMap.get(slug)!.push(target)
-        backlinksMap.get(target)!.push(slug)
+        if (!outgoingMap.get(slug)!.includes(target)) outgoingMap.get(slug)!.push(target)
+        if (!backlinksMap.get(target)!.includes(slug)) backlinksMap.get(target)!.push(slug)
       } else {
-        const stubId = `stub:${target}`
-        if (!unresolvedMap.get(slug)!.includes(stubId)) {
-          unresolvedMap.get(slug)!.push(stubId)
-        }
         const label = note.linkLabels.get(target)
         const slugWords = target.split(/[-/]/).filter(Boolean)
         const preferredLabel =
           label && label.split(/\s+/).length >= Math.max(1, slugWords.length - 1) && label.length >= 4
             ? label
             : humanizeSlugTitle(target)
+        ensureStub(target, preferredLabel, slug, false)
+      }
+    }
 
-        const prev = stubTitleCandidates.get(stubId)
-        if (!prev || preferredLabel.length > prev.length) {
-          stubTitleCandidates.set(stubId, preferredLabel)
+    // Resolve curated frontmatter connections (links both live notes and future First Aid stubs)
+    for (const spec of note.rawConnections) {
+      const targetSlug = resolveCuratedTargetSlug(spec.targetTitle)
+      if (targetSlug && targetSlug !== slug) {
+        resolvedConnectionsMap.get(slug)!.push({
+          role: spec.role,
+          targetTitle: rawNotes.get(targetSlug)?.title ?? spec.targetTitle,
+          targetSlug,
+          why: spec.why,
+        })
+        if (!backlinksMap.get(targetSlug)!.includes(slug)) {
+          backlinksMap.get(targetSlug)!.push(slug)
         }
-
-        if (!stubs[stubId]) {
-          stubs[stubId] = {
-            id: stubId,
-            slug: target,
-            title: preferredLabel,
-            referencedBy: [],
-          }
-        }
-        if (!stubs[stubId].referencedBy.includes(slug)) {
-          stubs[stubId].referencedBy.push(slug)
-        }
+      } else if (!targetSlug) {
+        const canonicalSlug = slugifyCanonicalTitle(spec.targetTitle) || normalizeSlugKey(spec.targetTitle)
+        if (!canonicalSlug) continue
+        const stubId = ensureStub(canonicalSlug, spec.targetTitle, slug, true)
+        resolvedConnectionsMap.get(slug)!.push({
+          role: spec.role,
+          targetTitle: spec.targetTitle,
+          stubId,
+          why: spec.why,
+        })
       }
     }
   }
@@ -677,6 +1068,17 @@ export function buildKnowledgeGraphData(content: ProcessedContent[]): KnowledgeG
 
       let score = 0
       const reasons: RelationReason[] = []
+
+      // 0. Curated frontmatter connection
+      const srcCurated = resolvedConnectionsMap.get(src.slug) ?? []
+      const curatedMatch = srcCurated.find((c) => c.targetSlug === dst.slug)
+      if (curatedMatch) {
+        score += 7.0
+        reasons.push({
+          type: "curated-connection",
+          label: curatedMatch.why || `Curated ${curatedMatch.role}`,
+        })
+      }
 
       // 1. Direct outgoing link
       if (srcOut.has(dst.slug)) {
@@ -799,8 +1201,8 @@ export function buildKnowledgeGraphData(content: ProcessedContent[]): KnowledgeG
         }
       }
       const cosine = dot / (srcNorm * dstNorm)
-      if (cosine >= 0.045) {
-        score += Math.min(5.0, cosine * 14)
+      if (cosine >= 0.085 && sharedTermScores.length >= 2) {
+        score += Math.min(4.5, cosine * 13)
         sharedTermScores.sort((a, b) => b[1] - a[1])
         const topShared = sharedTermScores
           .slice(0, 3)
@@ -813,9 +1215,14 @@ export function buildKnowledgeGraphData(content: ProcessedContent[]): KnowledgeG
         }
       }
 
-      if (score >= 1.4 && reasons.length > 0) {
+      const onlyTextOverlap = reasons.length > 0 && reasons.every((r) => r.type === "shared-terms")
+      const onlyWeakAncestor = reasons.length > 0 && reasons.every((r) => r.type === "ancestor-branch")
+      const minScore = onlyTextOverlap ? 2.2 : 1.4
+
+      if (!onlyWeakAncestor && score >= minScore && reasons.length > 0) {
         // Keep top 2 most informative reasons
         const priority: Record<RelationReason["type"], number> = {
+          "curated-connection": 0,
           "outgoing-link": 1,
           backlink: 2,
           "bridge-concept": 3,
@@ -843,10 +1250,10 @@ export function buildKnowledgeGraphData(content: ProcessedContent[]): KnowledgeG
       tags: src.tags,
       headings: src.headings,
       excerpt: src.excerpt,
-      searchText: src.searchText,
       folderPath: src.folderPath,
       folderSlugs: src.folderSlugs,
       parentFolder: src.parentFolder,
+      connections: resolvedConnectionsMap.get(src.slug) ?? [],
       outgoingLinks: (outgoingMap.get(src.slug) ?? []).sort(),
       backlinks: (backlinksMap.get(src.slug) ?? []).sort(),
       unresolvedLinks: (unresolvedMap.get(src.slug) ?? []).sort(),
@@ -855,35 +1262,53 @@ export function buildKnowledgeGraphData(content: ProcessedContent[]): KnowledgeG
     }
   }
 
+  const searchIndex: KnowledgeSearchIndex = {}
+  for (const [slug, raw] of rawNotes) {
+    searchIndex[slug] = raw.searchText
+  }
+
   const topFolders = Object.values(folders)
     .filter((f) => f.parentSlug === "")
     .sort((a, b) => a.name.localeCompare(b.name))
     .map((f) => f.slug)
 
   return {
-    version: 1,
-    generatedAt: new Date().toISOString(),
-    notes,
-    folders,
-    stubs,
-    topFolders,
+    graph: {
+      version: 2,
+      generatedAt: new Date().toISOString(),
+      notes,
+      folders,
+      stubs,
+      topFolders,
+    },
+    searchIndex,
   }
 }
 
-async function emitKnowledgeGraphFile(ctx: BuildCtx, content: ProcessedContent[]): Promise<FilePath> {
-  const graph = buildKnowledgeGraphData(content)
-  const outputPath = joinSegments(ctx.argv.output, "static", "knowledgeGraph.json") as FilePath
-  await fs.mkdir(path.dirname(outputPath), { recursive: true })
-  await fs.writeFile(outputPath, JSON.stringify(graph), "utf8")
-  return outputPath
+export function buildKnowledgeGraphData(content: ProcessedContent[]): KnowledgeGraphData {
+  return buildKnowledgeArtifacts(content).graph
+}
+
+async function emitKnowledgeGraphFiles(ctx: BuildCtx, content: ProcessedContent[]): Promise<FilePath[]> {
+  const { graph, searchIndex } = buildKnowledgeArtifacts(content)
+  const graphPath = joinSegments(ctx.argv.output, "static", "knowledgeGraph.json") as FilePath
+  const searchPath = joinSegments(ctx.argv.output, "static", "knowledgeSearch.json") as FilePath
+  await fs.mkdir(path.dirname(graphPath), { recursive: true })
+  await Promise.all([
+    fs.writeFile(graphPath, JSON.stringify(graph), "utf8"),
+    fs.writeFile(searchPath, JSON.stringify(searchIndex), "utf8"),
+  ])
+  return [graphPath, searchPath]
 }
 
 export const KnowledgeGraph: QuartzEmitterPlugin = () => ({
   name: "KnowledgeGraph",
   async *emit(ctx, content) {
-    yield await emitKnowledgeGraphFile(ctx, content)
+    const files = await emitKnowledgeGraphFiles(ctx, content)
+    for (const f of files) yield f
   },
   async *partialEmit(ctx, content) {
-    yield await emitKnowledgeGraphFile(ctx, content)
+    const files = await emitKnowledgeGraphFiles(ctx, content)
+    for (const f of files) yield f
   },
 })

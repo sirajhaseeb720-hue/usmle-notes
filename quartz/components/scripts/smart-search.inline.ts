@@ -3,6 +3,7 @@ import {
   getSuggestedTopics,
   highlightTextHtml,
   loadKnowledgeGraph,
+  loadKnowledgeSearch,
   navigateToVaultSlug,
   resolveCurrentPageFocus,
   resolveNoteUrl,
@@ -626,7 +627,15 @@ function setupSmartSearch(): () => void {
 
     if (!graphData) {
       resultsScroll.innerHTML = `<div class="ks-preview-loading">Loading knowledge index…</div>`
-      graphData = await loadKnowledgeGraph()
+      const [g] = await Promise.all([loadKnowledgeGraph(), loadKnowledgeSearch()])
+      graphData = g
+    } else {
+      // Ensure lazy search text is hydrated if graph was loaded earlier by sidebar tree
+      void loadKnowledgeSearch(graphData).then(() => {
+        if (container.classList.contains("active") && input.value.trim()) {
+          runQuery(input.value)
+        }
+      })
     }
     if (!graphData) {
       resultsScroll.innerHTML = `<div class="ks-empty-state"><div class="ks-empty-title">Knowledge index unavailable</div></div>`
