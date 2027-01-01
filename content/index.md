@@ -1,5 +1,5 @@
 ---
-title: USMLE Notes
+title: Note Vault
 publish: true
 ---
 
