@@ -11,24 +11,27 @@ tags:
   - physiology/git
   - viva
 sources:
+  - "GIT-I Module Study Guide (AY2025 — Islamic International Medical College, Blocks A & D: Physiology)"
   - "Important Viva Questions (2nd Year MBBS — Physiology: GIT & Liver Physiology)"
   - "Guyton and Hall Textbook of Medical Physiology (13th Ed), Ch. 63 (General Principles of Gastrointestinal Function—Motility, Nervous Control, and Blood Circulation), pp. 753–759"
   - "Guyton and Hall Textbook of Medical Physiology (13th Ed), Ch. 64 (Propulsion and Mixing of Food in the Alimentary Tract), pp. 763–768"
-  - "Guyton and Hall Textbook of Medical Physiology (13th Ed), Ch. 65 (Secretory Functions of the Alimentary Tract), pp. 778–780"
+  - "Guyton and Hall Textbook of Medical Physiology (13th Ed), Ch. 65 (Secretory Functions of the Alimentary Tract), pp. 777–780"
   - "Guyton and Hall Textbook of Medical Physiology (13th Ed), Ch. 67 (Physiology of Gastrointestinal Disorders), pp. 799–804"
 connections:
   - "prerequisite | GIT Arterial Supply and Innervation | Extrinsic vagal, sacral, and sympathetic pathways modulate ENS plexuses"
   - "prerequisite | Muscles of Mastication and Temporomandibular Joint | CN V3 drives jaw elevation and stretch-reflex chewing cycles"
   - "prerequisite | Pharynx Muscles and Killian's Dehiscence | Pharyngeal constrictors and cricopharyngeus execute involuntary swallowing"
   - "prerequisite | Stomach (Gross Anatomy) | Orad reservoir, antral pyloric pump, and pyloric sphincter anatomy"
+  - "related | GIT Smooth Muscle, Electrical Activity and GI Hormones | Smooth muscle slow waves, Ca-calmodulin contraction, and master GI hormones"
+  - "related | Gastric, Pancreatic and Biliary Secretions (Physiology) | Gastric secretion phases, intrinsic factor, and enterogastric inhibition"
   - "related | Salivary, Gastric and Pancreatic Secretions (Digestion & Peptic Ulcer) | Parietal HCl, pepsinogen, and duodenal bicarbonate balance mucosal barrier"
   - "related | Intestinal Motility, Defecation, Liver Functions and Jaundice | Distal gut peristalsis, haustrations, and sacral defecation reflexes"
 publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> **Study Guide Scope:** Enteric nervous system (ENS) & "gut-brain" (myenteric vs. submucosal plexuses, neurotransmitters, extrinsic autonomic control, 3 GI reflex arcs); chewing (mastication) reflex & nerve; swallowing (deglutition) 3 stages & achalasia; gastric mucosal barrier & breakdown; gastric emptying ("pyloric pump") & duodenal factors preventing it; vomiting (emesis) reflex pathways & exact mechanical steps.
-> **Core Viva Takeaway:** The **ENS** (~100 million neurons) autonomously coordinates motility via the ==Myenteric (Auerbach's) plexus== and secretion/blood flow via the ==Submucosal (Meissner's) plexus==. **Chewing** is a ==CN V3== brainstem stretch-reflex loop; **swallowing** progresses through voluntary oral, involuntary pharyngeal (<2 s, respiratory inhibition, vocal cord adduction), and esophageal stages. The stomach resists autodigestion via the ==alkaline mucus–$\text{HCO}_3^-$ barrier + tight junctions + $\text{PGE}_2/\text{PGI}_2$==, empties via the antral **pyloric pump** heavily braked by **duodenal enterogastric reflexes & CCK (fats)/secretin (acid)**, and vomits via **antiperistalsis → deep inspiration → glottis/nasopharynx closure → diaphragmatic + abdominal wall squeeze**.
+> **Study Guide Scope:** Enteric nervous system (ENS) & "gut-brain" (myenteric vs. submucosal plexuses, neurotransmitters, extrinsic autonomic control, 3 GI reflex arcs); chewing (mastication) reflex & nerve; swallowing (deglutition) 3 stages, primary vs. secondary esophageal peristalsis, & LES disorders (**achalasia & reflux esophagitis/GERD**); gastric mucosal barrier & breakdown; **functions of the stomach**; gastric emptying ("pyloric pump") & duodenal factors preventing it; vomiting (emesis) reflex pathways & exact mechanical steps.
+> **Core Viva Takeaway:** The **ENS** (~100 million neurons) autonomously coordinates motility via the ==Myenteric (Auerbach's) plexus== and secretion/blood flow via the ==Submucosal (Meissner's) plexus==. **Chewing** is a ==CN V3== brainstem stretch-reflex loop; **swallowing** progresses through voluntary oral, involuntary pharyngeal (<2 s, respiratory inhibition, vocal cord adduction), and esophageal stages (**LES tone ~30 mm Hg** prevents **reflux esophagitis/GERD**, while failed VIP/NO relaxation causes **achalasia**). The stomach resists autodigestion via the ==alkaline mucus–$\text{HCO}_3^-$ barrier + tight junctions + $\text{PGE}_2/\text{PGI}_2$==, performs storage/mixing/secretion (with ==**Intrinsic Factor**== as its *only* function essential for life), empties via the antral **pyloric pump** heavily braked by **duodenal enterogastric reflexes & CCK (fats)/secretin (acid)**, and vomits via **antiperistalsis → deep inspiration → glottis/nasopharynx closure → diaphragmatic + abdominal wall squeeze**.
 
 ---
 
@@ -141,8 +144,9 @@ Swallowing is a tightly coordinated act because the **pharynx is a shared condui
   - Lower **~3 cm** of esophageal circular smooth muscle forms the **LES (gastroesophageal sphincter)**, maintaining a resting tonic intraluminal pressure of ==**~30 mm Hg**== (preventing acid reflux, reinforced by valve-like collapse of the short intra-abdominal esophageal segment when intra-abdominal pressure rises).
   - Ahead of each peristaltic wave, **myenteric inhibitory neurons** (releasing ==**VIP and NO**==) trigger ==**receptive relaxation**== of the LES, the entire stomach, and slightly the duodenum.
 
-> [!warning] Clinical Viva Pearls: Achalasia & Swallowing Paralysis
-> - **Achalasia (Megaesophagus):** Degeneration/damage of inhibitory neurons in the **myenteric plexus** of the lower 2/3 of the esophagus $\to$ ==**failure of LES receptive relaxation**== + spastic lower esophagus. Food stagnates for hours; esophagus dilates massively (holding up to **1 L**), leading to dysphagia, stasis ulceration, infection, or rupture. Treated with **pneumatic balloon dilation** or smooth-muscle antispasmodics.
+> [!warning] Clinical Viva Pearls: LES Disorders (Achalasia vs. Reflux Esophagitis / GERD) & Swallowing Paralysis
+> - **Achalasia (Megaesophagus):** Degeneration/damage of inhibitory neurons (VIP/NO) in the **myenteric plexus** of the lower 2/3 of the esophagus $\to$ ==**failure of LES receptive relaxation**== + spastic lower esophagus. Food stagnates for hours; esophagus dilates massively (holding up to **1 L**), leading to dysphagia, stasis ulceration, infection, or rupture. Treated with **pneumatic balloon dilation** or smooth-muscle antispasmodics.
+> - **Reflux Esophagitis (GERD — Gastroesophageal Reflux Disease):** The exact opposite LES failure — **incompetent / hypotensive LES** (resting tone falls well below normal ~30 mm Hg) or frequent **transient LES relaxations (TLESRs)**, aggravated by loss of the **intra-abdominal esophageal flap-valve** (e.g., **sliding hiatal hernia**), raised intra-abdominal pressure (**obesity, pregnancy**), or LES-relaxing triggers (**fatty meals/CCK, caffeine, alcohol, nicotine, chocolate**). Because the esophageal mucosa (non-keratinized stratified squamous epithelium, except minimal compound mucous glands in the lower 1/8) cannot resist gastric HCl and pepsin, chronic reflux causes ==**heartburn (pyrosis), mucosal inflammation/ulceration (reflux esophagitis)**==, peptic strictures, and chronic adaptive **intestinal metaplasia (Barrett's esophagus)** — a premalignant precursor to esophageal adenocarcinoma.
 > - **Swallowing Paralysis:** Damage to **CN V, IX, or X**, brainstem center (polio/encephalitis), neuromuscular junction (myasthenia gravis, botulism), or **deep general anesthesia** $\to$ failed glottic closure (aspiration/choking) and nasal regurgitation.
 
 ---
@@ -170,7 +174,20 @@ When the barrier's permeability rises, luminal $\text{H}^+$ back-diffuses into t
 
 ---
 
-## 5. Gastric Emptying & Factors Preventing (Inhibiting) It
+## 5. Functions of the Stomach, Gastric Emptying & Factors Preventing It
+
+### Summary: Physiological Functions of the Stomach
+1. **Motor Functions:**
+   - **Temporary Storage:** Accommodates **0.8–1.5 L** of ingested food at low pressure via **vagovagal receptive relaxation** of the orad body/fundus.
+   - **Mechanical Mixing:** Peristaltic waves (~3/min) and antral **retropulsion** churn food with gastric secretions into semifluid **chyme**.
+   - **Controlled Emptying:** Metered delivery of chyme into the duodenum via the **pyloric pump** regulated by duodenal negative feedback.
+2. **Secretory & Digestive Functions** *(see [[Gastric, Pancreatic and Biliary Secretions (Physiology)]])*:
+   - **Hydrochloric Acid (HCl):** Denatures dietary proteins, converts inactive **pepsinogen $\to$ active pepsin**, destroys swallowed microorganisms (**bactericidal barrier**), and solubilizes dietary **iron ($\text{Fe}^{3+} \to \text{Fe}^{2+}$)** and **$\text{Ca}^{2+}$** for absorption.
+   - **Pepsinogen / Pepsin:** Initiates enzymatic **protein digestion** (~10–20% of total protein digestion, optimal pH 1.8–3.5); minor **gastric lipase** begins fat breakdown.
+   - ==**Intrinsic Factor (IF) ★ *(ONLY Function Strictly Essential for Life!)*:**== Co-secreted by parietal cells; indispensable for **Vitamin $\text{B}_{12}$ absorption in the terminal ileum** (absence $\to$ **pernicious anemia**). *(Patients survive total gastrectomy without gastric acid or pepsin, but REQUIRE lifelong parenteral Vitamin $\text{B}_{12}$!)*
+   - **Alkaline Mucus & $\text{HCO}_3^-$:** Forms the **gastric mucosal barrier** protecting the stomach wall from autodigestion.
+3. **Endocrine / Paracrine Regulation:** Secretes **gastrin** (antral G cells), **somatostatin** (D cells), **histamine** (ECL cells), and **ghrelin** (orexigenic hunger hormone).
+4. **Limited Absorption:** Negligible nutrient absorption (tight mucosal barrier), but absorbs small amounts of **water, alcohol, and lipid-soluble weak acids (aspirin/NSAIDs)**.
 
 ### Gastric Motor Mechanics: Storage, Mixing & the "Pyloric Pump"
 1. **Storage (Orad Stomach — upper 2/3 of body):** Food entering stretches the stomach wall $\to$ ==**vagovagal reflex**== reduces muscular wall tone so the stomach accommodates **0.8–1.5 L** with minimal rise in intragastric pressure.
@@ -265,3 +282,7 @@ flowchart TD
 >    (1) Duodenal **distension**, (2) duodenal mucosal **irritation**, (3) **acidity** (pH <3.5–4.0 $\to$ secretin + enterogastric reflex), (4) **osmolality** (hypertonic/hypotonic), and (5) **fat & protein breakdown products** (CCK, GIP).
 > 10. **Where is the chemoreceptor trigger zone (CTZ) located, and what is the primary driving force expelling vomitus?**
 >     The CTZ lies in the **area postrema** on the lateral walls/floor of the **4th ventricle**. Vomitus is expelled primarily by **simultaneous strong downward contraction of the diaphragm and forceful contraction of all abdominal wall muscles** (with closed glottis, elevated soft palate, open UES, and completely relaxed LES).
+> 11. **What is the pathophysiology of reflux esophagitis (GERD), and what is its premalignant complication?**
+>     Incompetent/hypotensive **LES** (tone below ~30 mm Hg), frequent **transient LES relaxations (TLESRs)**, or loss of the intra-abdominal flap-valve (**hiatal hernia**) allows gastric HCl and pepsin to injure the non-resistant stratified squamous esophageal mucosa $\to$ **reflux esophagitis** (heartburn, ulceration, stricture) and chronic intestinal metaplasia (**Barrett's esophagus**).
+> 12. **Which single function of the stomach is strictly essential for human life, and why?**
+>     Secretion of **Intrinsic Factor** by **parietal cells** — without it, **Vitamin $\text{B}_{12}$** cannot be absorbed in the terminal ileum, inevitably leading to fatal **pernicious (megaloblastic) anemia** and neurologic degeneration unless bypassed parenterally.

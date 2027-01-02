@@ -11,31 +11,39 @@ tags:
   - physiology/git
   - viva
 sources:
+  - "GIT-I Module Study Guide (AY2025 — Islamic International Medical College, Blocks E, F & G: Physiology)"
   - "Important Viva Questions (2nd Year MBBS — Physiology: GIT & Liver Physiology)"
   - "Guyton and Hall Textbook of Medical Physiology (13th Ed), Ch. 63 (Slow Waves, Motilin & Law of the Gut), pp. 754, 758–759"
   - "Guyton and Hall Textbook of Medical Physiology (13th Ed), Ch. 64 (Movements of the Small Intestine, Colon & Defecation), pp. 768–772"
   - "Guyton and Hall Textbook of Medical Physiology (13th Ed), Ch. 65 (Bile Secretion by the Liver), p. 783"
-  - "Guyton and Hall Textbook of Medical Physiology (13th Ed), Ch. 67 (Paralysis of Defecation in Spinal Cord Injuries), p. 803"
+  - "Guyton and Hall Textbook of Medical Physiology (13th Ed), Ch. 67 (Paralysis of Defecation & Gastrointestinal Obstruction), pp. 803–804"
   - "Guyton and Hall Textbook of Medical Physiology (13th Ed), Ch. 71 (The Liver as an Organ), pp. 834–839"
 connections:
   - "prerequisite | Enteric Nervous System, Mastication, Swallowing and Gastric Physiology | Myenteric plexus polarization and slow waves drive intestinal motility"
+  - "prerequisite | GIT Smooth Muscle, Electrical Activity and GI Hormones | ICC slow-wave frequencies set segmentation rates and motilin triggers MMC"
   - "prerequisite | Small and Large Intestine (Gross Anatomy) | Teniae coli, haustra, and ileocecal junction structural basis"
   - "prerequisite | Rectum and Anal Canal | Internal smooth and external striated anal sphincter anatomy"
   - "prerequisite | Liver and Gallbladder (Gross Anatomy) | Portal triad, sinusoids, and biliary tree anatomical drainage"
+  - "related | Gut Microbiome, Bowel Disorders and Lifestyle Factors | Microbiome, constipation, diarrhea mechanisms, Hirschsprung disease, and lifestyle bowel factors"
   - "related | Heme Synthesis, Degradation, Bilirubin and Jaundice | Biochemical heme breakdown, UGT1A1 conjugation, and congenital hyperbilirubinemias"
   - "related | Urea Cycle, Hyperammonemia and Citrullinemia | Hepatic ammonia detoxification to urea prevents hepatic coma"
-  - "related | Intestinal Digestion, Absorption, Malabsorption and ALT | Transaminases and alkaline phosphatase differentiate liver injury patterns"
-  - "compare | Micturition Reflex, Edema and Renal Acid-Base Balance | S2-S4 sacral parasympathetic pelvic nerve reflex mirrors defecation"
 publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> **Study Guide Scope:** Small intestine movements (segmentation, peristalsis, law of the gut, MMC, peristaltic rush, gastroileal reflex & ileocecal valve); large intestine movements (haustrations & mass movements via gastrocolic/duodenocolic reflexes); defecation reflex (intrinsic vs. sacral S2–S4 parasympathetic reflex, sphincters, voluntary Valsalva control); comprehensive liver functions (vascular/blood storage/Kupffer filtration, metabolic, bile secretion, storage, detoxification); jaundice (definition, threshold, 3 physiological types, causes & diagnostic lab differentiation).
-> **Core Viva Takeaway:** Small intestine mixes via ICC slow-wave **segmentation** (max **12/min** duodenum $\to$ **8–9/min** ileum) and propels slowly (**~1 cm/min**, 3–5 h total) under the **law of the gut**; the colon mixes via **haustrations** and propels 1–3×/day via **mass movements** (strongest after breakfast). **Defecation** combines a weak intrinsic myenteric reflex with a powerful ==**sacral (S2–S4) pelvic nerve parasympathetic reflex**== plus voluntary **pudendal** external sphincter relaxation. The **liver** stores ~450 mL blood, clears >99% of portal bacteria (**Kupffer cells**), buffers glucose, makes urea & ~90% of plasma proteins/clotting factors, and excretes **bilirubin**; **jaundice** (>1.5–2.0 mg/dL) separates cleanly into **hemolytic** (indirect, acholuric, $\uparrow\uparrow$ urine urobilinogen), **hepatic** (biphasic, $\uparrow\uparrow$ AST/ALT), and **obstructive** (direct, yellow urine foam, **absent urobilinogen**, **clay stools**, $\uparrow\uparrow$ ALP/GGT).
+> **Study Guide Scope:** **Functions of the small intestine**; small intestine movements (segmentation, peristalsis, law of the gut, MMC, peristaltic rush, gastroileal reflex & ileocecal valve) & **abnormal small intestine motility patterns** (paralytic ileus, mechanical obstruction levels, peristaltic rush, dumping syndrome); large intestine movements (haustrations & mass movements via gastrocolic/duodenocolic reflexes); defecation reflex (intrinsic vs. sacral S2–S4 parasympathetic reflex, sphincters, voluntary Valsalva control); comprehensive liver functions (vascular/blood storage/Kupffer filtration, metabolic, bile secretion, storage, detoxification); jaundice (definition, threshold, 3 physiological types, causes & diagnostic lab differentiation).
+> **Core Viva Takeaway:** The **small intestine** is the primary site of digestion and absorption (~600× surface amplification); it mixes via ICC slow-wave **segmentation** (max **12/min** duodenum $\to$ **8–9/min** ileum) and propels slowly (**~1 cm/min**, 3–5 h total) under the **law of the gut** (disrupted in **paralytic ileus, mechanical obstruction, peristaltic rush, and dumping syndrome**). The colon mixes via **haustrations** and propels 1–3×/day via **mass movements** (strongest after breakfast; see also [[Gut Microbiome, Bowel Disorders and Lifestyle Factors]]). **Defecation** combines a weak intrinsic myenteric reflex with a powerful ==**sacral (S2–S4) pelvic nerve parasympathetic reflex**== plus voluntary **pudendal** external sphincter relaxation. The **liver** stores ~450 mL blood, clears >99% of portal bacteria (**Kupffer cells**), buffers glucose, makes urea & ~90% of plasma proteins/clotting factors, and excretes **bilirubin**; **jaundice** (>1.5–2.0 mg/dL) separates cleanly into **hemolytic** (indirect, acholuric, $\uparrow\uparrow$ urine urobilinogen), **hepatic** (biphasic, $\uparrow\uparrow$ AST/ALT), and **obstructive** (direct, yellow urine foam, **absent urobilinogen**, **clay stools**, $\uparrow\uparrow$ ALP/GGT).
 
 ---
 
-## 1. Small Intestine Movements
+## 1. Small Intestine Functions, Movements & Abnormal Motility
+
+### Summary: Physiological Functions of the Small Intestine
+1. **Complete Chemical Digestion:** Receives pancreatic enzymes and bile in the duodenum and completes luminal + **brush-border** hydrolysis of carbohydrates (disaccharidases), proteins (peptidases, enterokinase), and lipids.
+2. **Primary Site of Nutrient, Water & Electrolyte Absorption (~90%+):** Specialized folds—**valvulae conniventes (Kerckring's folds)** (3×), **villi** (10×), and **microvilli (brush border)** (20×)—amplify absorptive surface area ==**~600-fold**== (~250 $\text{m}^2$). Duodenum/jejunum absorb most nutrients, **iron**, and **folate**; **terminal ileum** specifically absorbs ==**Vitamin $\text{B}_{12}$–Intrinsic Factor**== and ==**~94% of bile salts**==.
+3. **Secretion:** **Brunner's glands** (duodenum, ~200 mL/day, pH 8.0–8.9) secrete protective alkaline mucus; **crypts of Lieberkühn** (~1,800 mL/day, pH 7.5–8.0) provide an aqueous vehicle for absorption.
+4. **Motility (Mixing, Slow Transit & Fasting Housekeeping):** Segmentation mixes chyme, slow peristalsis (~1 cm/min) ensures 3–5 h absorptive contact, and the fasting **MMC** clears residual debris.
+5. **Endocrine & Immune Functions:** Enteroendocrine cells secrete ==**CCK (I cells), Secretin (S cells), GIP (K cells), and Motilin (M cells)**==; **Peyer's patches**, Paneth cells (defensins/lysozyme), and secretory IgA defend against enteric pathogens.
 
 Small intestinal motility optimizes contact between chyme, digestive enzymes, and absorptive villi before slowly advancing contents to the colon.
 
@@ -65,9 +73,28 @@ Small intestinal motility optimizes contact between chyme, digestive enzymes, an
 - **Gastroileal Reflex:** Eating a meal reflexively intensifies ileal peristalsis and relaxes the ileocecal sphincter, pushing chyme into the cecum.
 - **Colonoileal (Cecal Feedback) Reflex:** Distension or irritation of the cecum (e.g., **acute appendicitis**) triggers myenteric and prevertebral sympathetic reflexes causing **ileocecal sphincter spasm** and **ileal paralysis**.
 
+### D. Abnormal Small Intestine Motility Patterns ★
+
+| Disorder / Pattern | Neural / Hormonal Mechanism | Key Clinical & Physiological Consequences |
+| :--- | :--- | :--- |
+| **1. Paralytic (Adynamic) Ileus** | **Functional arrest of peristalsis** with NO physical blockage — driven by intense **sympathetic inhibition** of the ENS via the **peritoneointestinal reflex** (peritonitis, abdominal surgery, bowel handling, trauma, severe pain, hypokalemia, or ischemia) | Diffuse abdominal distension, fluid and gas sequestration into lumen (third-spacing $\to$ dehydration), bilious vomiting, constipation, and ==**absent bowel sounds**== (*silent abdomen*). |
+| **2. Mechanical Intestinal Obstruction** | Physical luminal blockage from **cancer**, **fibrotic ulcer/postoperative adhesions**, localized **spasm**, or intussusception/volvulus; proximal bowel initially hyper-contracts (**high-pitched tinkling bowel sounds** & colicky pain) before fatiguing | Electrolyte and acid-base derangements depend critically on the **anatomical level of obstruction** (see Figure 1 & breakdown below). |
+| **3. Peristaltic Rush** | Intense mucosal irritation (infectious enteritis, bacterial toxins) triggers powerful, rapid **long-distance peristaltic waves** via autonomic/brainstem + intrinsic myenteric reflexes | Sweeps irritating chyme from upper SI into the colon within **minutes**, producing severe cramping and watery diarrhea (protective washout reflex). |
+| **4. Dumping Syndrome** | Loss of controlled pyloric metering (after **gastrectomy / pyloroplasty**) dumps **hyperosmolar chyme** rapidly into the jejunum | • **Early Dumping (15–30 min):** Osmotic fluid shift from plasma into jejunal lumen $\to$ hypovolemia, hypotension, tachycardia, diaphoresis, cramps & diarrhea (+ VIP/5-HT surge).<br>• **Late Dumping (1–3 h):** Rapid jejunal glucose absorption $\to$ exaggerated **GIP + insulin** surge $\to$ **reactive hypoglycemia**. |
+
+![[Physio GIT - Gastrointestinal Obstruction Levels.webp|390]]
+*Figure 1: Gastrointestinal obstruction at different levels showing the five classic causes (cancer, ulcer, spasm, paralytic ileus, adhesions) and distinct vomiting, constipation, and acid-base consequences (Guyton & Hall Medical Physiology, Ch. 67, Fig. 67-3, p. 804).*
+
+- **Acid-Base & Clinical Consequences by Level of Obstruction (Guyton Ch. 67, p. 804):**
+  - **Pyloric Obstruction (High):** Persistent vomiting of pure acidic gastric juice ($\text{H}^+$ & $\text{Cl}^-$ loss) $\to$ ==**metabolic alkalosis**== + malnutrition.
+  - **Obstruction Below Duodenum (Small Intestine):** Antiperistaltic reflux mixes alkaline pancreatic/biliary/intestinal juices with gastric acid $\to$ profuse vomiting, **severe dehydration & electrolyte loss**, with ==**minimal net acid-base shift**== (acid and base losses roughly cancel).
+  - **Distal Large Intestine Obstruction (Low):** Marked **constipation** for a week or more with mild initial vomiting; once the colon fills completely and blocks ileal emptying, severe vomiting ensues, risking **bowel rupture** or **circulatory shock**.
+
 ---
 
 ## 2. Large Intestine Movements
+
+*For colonic microbiome, constipation, diarrhea mechanisms, Hirschsprung's disease, and lifestyle factors affecting bowel movements, see [[Gut Microbiome, Bowel Disorders and Lifestyle Factors]].*
 
 The colon's **proximal half** specializes in **water and electrolyte absorption** (reducing 1,500–2,000 mL ileal chyme to ==**80–200 mL/day**== of semisolid feces), while the **distal half** specializes in **storage**. Movements are characteristically sluggish.
 
@@ -83,7 +110,7 @@ The colon's **proximal half** specializes in **water and electrolyte absorption*
 Normally the rectum stays empty due to a weak functional sphincter and sharp angulation ~20 cm from the anus (rectosigmoid junction). When a **mass movement** pushes feces into the rectum, rectal distension triggers two sequential reflexes.
 
 ![[Physio GIT - Defecation Reflex Pathways.webp|400]]
-*Figure 1: Afferent sensory fibers from the rectum, sacral parasympathetic efferents (pelvic nerves) reinforcing peristalsis and relaxing the internal anal sphincter, and voluntary cortical/somatic control (pudendal nerve) over the external anal sphincter (Guyton & Hall Medical Physiology, Ch. 64, Fig. 64-6, p. 772).*
+*Figure 2: Afferent sensory fibers from the rectum, sacral parasympathetic efferents (pelvic nerves) reinforcing peristalsis and relaxing the internal anal sphincter, and voluntary cortical/somatic control (pudendal nerve) over the external anal sphincter (Guyton & Hall Medical Physiology, Ch. 64, Fig. 64-6, p. 772).*
 
 ### Dual Reflex Control & Sphincter Innervation
 
@@ -108,7 +135,7 @@ flowchart TD
 
 > [!note] Clinical & Autonomic Reflex Pearls
 > - **Spinal Cord Transection (Above Conus Medullaris) & Newborns:** Loss of conscious cortical control over the pudendal nerve/EAS while the **S2–S4 sacral cord reflex stays intact** $\to$ automatic, involuntary defecation (patients with upper cord injury can trigger regular bowel movements using a small morning postprandial enema).
-> - **Habitual Voluntary Suppression:** Repeatedly ignoring natural reflexes blunts rectal responsiveness $\to$ severe **constipation**.
+> - **Habitual Voluntary Suppression:** Repeatedly ignoring natural reflexes blunts rectal responsiveness $\to$ severe **constipation** *(see [[Gut Microbiome, Bowel Disorders and Lifestyle Factors]])*.
 > - **Inhibitory Bowel Reflexes (Guyton Ch. 64):** **Peritoneointestinal reflex** (peritonitis $\to$ strong ENS inhibition/paralytic ileus), **renointestinal reflex**, and **vesicointestinal reflex** (kidney/bladder irritation inhibits gut motility).
 
 ---
@@ -118,7 +145,7 @@ flowchart TD
 The liver is the largest internal organ (**~1.5 kg**, ~2% of body weight), organized into **50,000–100,000 cylindrical liver lobules** built around a **central vein** with radiating two-cell-thick hepatic plates, **bile canaliculi**, **fenestrated sinusoids** (huge ~1 µm pores), **Spaces of Disse** draining into lymphatics, and resident macrophages (**Kupffer cells**).
 
 ![[Physio GIT - Liver Lobule Physiological Anatomy.webp|390]]
-*Figure 2: Basic structure of a liver lobule showing the portal triad (portal vein, hepatic artery, bile duct), fenestrated sinusoids, Kupffer cells, Space of Disse, terminal lymphatics, bile canaliculi, and central vein (Guyton & Hall Medical Physiology, Ch. 71, Fig. 71-1, p. 835).*
+*Figure 3: Basic structure of a liver lobule showing the portal triad (portal vein, hepatic artery, bile duct), fenestrated sinusoids, Kupffer cells, Space of Disse, terminal lymphatics, bile canaliculi, and central vein (Guyton & Hall Medical Physiology, Ch. 71, Fig. 71-1, p. 835).*
 
 ### Comprehensive Classification of Liver Functions (Guyton Ch. 71)
 
@@ -234,3 +261,7 @@ flowchart TD
 > 10. **How do urine bilirubin, urine urobilinogen, stool color, and the van den Bergh test distinguish hemolytic from complete obstructive jaundice?**
 >     - **Hemolytic:** **Indirect** van den Bergh, **absent urine bilirubin** (albumin-bound UCB cannot filter), **$\uparrow\uparrow$ urine urobilinogen**, normal/dark stools, normal LFTs.
 >     - **Complete Obstructive:** **Direct** van den Bergh, **strongly positive urine bilirubin** (intense yellow foam on shaking), **absent urine urobilinogen**, **clay-colored (acholic) stools**, and **$\uparrow\uparrow\uparrow$ ALP/GGT**.
+> 11. **Differentiate the acid-base and clinical consequences of pyloric obstruction, obstruction below the duodenum, and distal colonic obstruction.**
+>     **Pyloric obstruction** loses pure gastric HCl $\to$ **metabolic alkalosis**; **obstruction below the duodenum** vomits mixed gastric acid + alkaline pancreatic/intestinal juices $\to$ severe dehydration with **little net acid-base change**; **distal colonic obstruction** causes severe **constipation** first, then late severe vomiting with risk of rupture or shock.
+> 12. **Contrast paralytic ileus with early vs. late dumping syndrome.**
+>     **Paralytic (adynamic) ileus** is functional peristaltic arrest from intense **sympathetic inhibition** (e.g., peritoneointestinal reflex after surgery/peritonitis) causing a silent, distended abdomen. **Dumping syndrome** (post-gastrectomy loss of pyloric metering) causes **early dumping (15–30 min)** from hyperosmolar fluid shift into the jejunum (hypotension, cramps, diarrhea) and **late dumping (1–3 h)** from rapid glucose absorption triggering an exaggerated insulin surge (**reactive hypoglycemia**).
