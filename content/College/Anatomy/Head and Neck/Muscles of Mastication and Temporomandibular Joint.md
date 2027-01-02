@@ -9,24 +9,27 @@ date: 2027-01-01
 tags:
   - college
   - anatomy/head-and-neck
+  - anatomy/git
   - anatomy/musculoskeletal
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Anatomy: Head & Neck)
-  - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1505–1511, 1605–1609)
+  - GIT-I Module - AY2025.pdf (Block A — Mandible & TMJ / Apparatus of Mastication)
+  - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1502–1511, 1605–1609, 1669)
 connections:
   - "prerequisite | Temporal Bone | Mandibular fossa and articular tubercle form upper TMJ"
   - "prerequisite | Pterygopalatine and Infratemporal Fossae | Pterygoid muscles and CN V3 occupy infratemporal fossa"
   - "prerequisite | Foramen Rotundum, Ovale and Spinosum | CN V3 exits foramen ovale to supply mastication muscles"
-  - "related | Trigeminal Nerve (CN V) | Mandibular division V3 innervates all four mastication muscles"
+  - "related | Trigeminal and Mandibular Nerve (CN V, Pulpitis and Dental Block) | Inferior alveolar nerve enters mandibular foramen for lower teeth"
+  - "related | Oral Cavity, Oral Vestibule and Sublingual Gland | Sublingual fossa and mylohyoid line anchor oral floor"
   - "related | Parotid Gland | Overlies masseter and posterior aspect of TMJ capsule"
   - "disease | TMJ Dislocation | Condyle slips anterior to articular tubercle locking jaw open"
 publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers the **four primary muscles of mastication (origins, insertions, actions, nerve supply, and table-model identification)** and the **temporomandibular joint (articular surfaces, articular disc, exact ligament attachments, mechanics, and dislocation)**.
-> All four muscles of mastication develop from the **1st pharyngeal arch** and are innervated by the **mandibular nerve (CN V₃)** — three **elevate (close)** the jaw (**temporalis, masseter, medial pterygoid**), while ==**lateral pterygoid** is the ONLY muscle of mastication that **depresses (opens)** the jaw==!
+> Covers the **four primary muscles of mastication (origins, insertions, actions, nerve supply, and table-model identification)**, the **temporomandibular joint (articular surfaces, articular disc, exact ligament attachments, mechanics, and dislocation)**, and **GIT-I Block A osteology & landmarks of the mandible with lower jaw dental anesthesia landmarks**.
+> All four muscles of mastication develop from the **1st pharyngeal arch** and are innervated by the **mandibular nerve (CN V₃)** — three **elevate (close)** the jaw (**temporalis, masseter, medial pterygoid**), while ==**lateral pterygoid** is the ONLY muscle of mastication that **depresses (opens)** the jaw==! On the medial mandibular ramus, the **lingula** protects the **mandibular foramen** — the key target landmark for an **inferior alveolar nerve block**.
 
 ---
 
@@ -99,7 +102,51 @@ publish: true
 
 ---
 
-## 5. High-Yield Viva Questions
+## 5. Osteology & Landmarks of the Mandible + Dental Anesthesia Landmarks
+
+The **mandible** is the **largest, strongest, and only mobile bone of the face**, consisting of a horizontal horseshoe-shaped **body** meeting two vertical **rami** bilaterally at the **angle of the mandible**.
+
+![[GIT Mandible - Medial and Lateral Views.webp|430]]
+*Medial (A) and lateral (B) aspects of the mandible showing all key osteological landmarks, foramina, salivary fossae, and muscular/ligamentous attachments (Snell Fig. 12.8).*
+
+### Parts & Key Landmarks of the Mandible (OSPE / Bone Viva Table)
+
+| Part & Surface | Landmark | Exact Location & High-Yield Attachment / Transmitted Structure |
+| :--- | :--- | :--- |
+| **Body — External (Lateral) Surface** | **Symphysis menti** | Faint vertical midline ridge marking embryonic fusion of right & left mandibular halves |
+| | **Mental protuberance** | Triangular midline prominence forming the chin (flanked by mental tubercles) |
+| | ==**Mental foramen**== | Located ==**inferior to the 2nd premolar tooth**==; transmits **mental nerve & vessels** (terminal cutaneous branches of inferior alveolar NV bundle supplying lower lip & chin) |
+| | **Alveolar arch (part)** | Upper border of body containing **16 alveolar sockets** for adult lower teeth |
+| | **External oblique line** | Ridge sweeping upward from mental tubercle into anterior border of ramus; gives attachment to **buccinator** (posteriorly) and depressor muscles of lower lip |
+| **Body — Internal (Medial) Surface** | ==**Mylohyoid line**== | Oblique ridge running backward and upward from mental spines to behind the 3rd molar; gives origin to **mylohyoid muscle** (oral floor diaphragm) & **superior pharyngeal constrictor** (posteriorly) |
+| | **Sublingual fossa** | Smooth depression **ABOVE the anterior part** of the mylohyoid line → houses the **sublingual salivary gland** |
+| | **Submandibular fossa** | Larger depression **BELOW the posterior part** of the mylohyoid line → houses the superficial part of the **submandibular salivary gland** |
+| | ==**Genial tubercles (Mental spines)**== | Two pairs of midline spines behind symphysis menti:<br/>• **Superior genial tubercles** → origin of **genioglossus**<br/>• **Inferior genial tubercles** → origin of **geniohyoid** |
+| | **Digastric fossa** | Roughened depression on inferior border (base) beside midline → insertion of **anterior belly of digastric** |
+| **Ramus — Borders & Processes** | **Angle of mandible** | Junction of posterior border of ramus & base of body; lateral = **masseter**, medial = **medial pterygoid**, posterior border = **stylomandibular ligament** |
+| | **Coronoid process** *(anterior)* | Flat triangular projection → insertion of **temporalis** muscle |
+| | **Condyloid process** *(posterior)* | **Head** articulates in TMJ; **neck** bears the anterior **pterygoid fovea** → insertion of **lateral pterygoid** |
+| | **Mandibular notch** | Concave U-shaped notch between coronoid & condyloid processes; transmits **masseteric nerve & vessels** |
+| **Ramus — Medial Surface** | ==**Mandibular foramen**== | Center of medial surface of ramus; leads into the **mandibular canal** (→ mental foramen + anterior incisive canal); transmits **inferior alveolar nerve & vessels** |
+| | ==**Lingula**== | Sharp tongue-like bony spine immediately **anterior/medial to the mandibular foramen** → attachment of **sphenomandibular ligament** *(key landmark for IAN block!)* |
+| | **Mylohyoid groove** | Runs downward & forward from mandibular foramen → lodges **mylohyoid nerve & vessels** (supplies mylohyoid & anterior belly of digastric) |
+
+### Lower Jaw Dental Anesthesia Landmarks
+*(For complete CN V₃ branches, pulpitis pathways, and block complications, see [[Trigeminal and Mandibular Nerve (CN V, Pulpitis and Dental Block)]].)*
+
+- **1. Inferior Alveolar Nerve (IAN) Block (Primary Lower Jaw Block):**
+  - **Anatomical Target:** **Pterygomandibular space** immediately posterior to the **lingula** where the inferior alveolar nerve enters the ==**mandibular foramen**== *(on the medial surface of the ramus, ~1 cm above the occlusal plane of the lower molars, just lateral to the pterygomandibular raphe)*.
+  - **Area Anesthetized:** **All mandibular teeth on the ipsilateral side** (via inferior alveolar & incisive branches) **PLUS the skin/mucosa of the ipsilateral lower lip, chin, and labial gingiva** (via its terminal **mental nerve**).
+  - **Why Supplemental Nerve Blocks Are Needed:**
+    - **Lingual Nerve:** Lies immediately **anterior and medial** to the IAN in the pterygomandibular space — usually anesthetized simultaneously during an IAN block *(anesthetizing the **lingual gingiva**, floor of mouth, and anterior ⅔ of tongue)*.
+    - **Long Buccal Nerve (CN V₃):** Runs separately across the anterior border of the ramus and is **NOT blocked** by a standard IAN injection — requires a separate local infiltration to anesthetize the **buccal gingiva/mucosa of the lower molar teeth** during molar extractions!
+- **2. Mental Nerve Block:**
+  - **Anatomical Target:** ==**Mental foramen**==, palpated directly ==**below the apex of the lower 2nd premolar tooth**==.
+  - **Area Anesthetized:** Soft tissues of the **ipsilateral lower lip, chin, and anterior labial gingiva** *(does NOT reliably anesthetize the molar/premolar dental pulps unless anesthetic diffuses backward into the incisive canal)*.
+
+---
+
+## 6. High-Yield Viva Questions
 
 > [!question] Rapid-Fire Table Viva Q&A
 > 1. **Name the four muscles of mastication and their common nerve supply.**
@@ -118,3 +165,7 @@ publish: true
 >    **To the right (the paralyzed side)**, because the unopposed healthy **left lateral pterygoid** pushes the jaw toward the weakened right side.
 > 7. **What is the anatomical direction of force used to reduce an anteriorly dislocated TMJ?**
 >    Press **downward** (to overcome masseter/temporalis spasm and clear the articular tubercle) and then **backward** (to seat the condyle back into the mandibular fossa).
+> 8. **Identify the key medial landmarks of the mandible: what attaches to the superior vs. inferior genial tubercles, the mylohyoid line, and the lingula?**
+>    **Superior genial tubercles:** genioglossus. **Inferior genial tubercles:** geniohyoid. **Mylohyoid line:** mylohyoid muscle (separating **sublingual fossa** above from **submandibular fossa** below). **Lingula:** sphenomandibular ligament (shielding the **mandibular foramen**).
+> 9. **Which exact mandibular landmark is targeted in an inferior alveolar nerve block, and which nerve must be supplemented for lower molar buccal gingival anesthesia?**
+>    Target the **mandibular foramen** immediately behind the **lingula** on the medial ramus (anesthetizing all ipsilateral lower teeth + lower lip/chin via mental nerve; lingual nerve is usually co-blocked). The **long buccal nerve (CN V₃)** must be blocked separately to anesthetize the **buccal gingiva of the lower molars**.
