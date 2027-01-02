@@ -7,6 +7,11 @@ aliases:
   - Branches of External Carotid Artery
   - Carotid Bifurcation
   - Carotid Sinus and Carotid Body
+  - Subclavian Artery
+  - Veins of the Neck
+  - Internal Jugular Vein
+  - External Jugular Vein
+  - Jugular Venous Pulse (JVP)
 date: 2027-01-01
 tags:
   - college
@@ -14,26 +19,40 @@ tags:
   - anatomy/vasculature
   - viva
 sources:
+  - Head  Neck Module - AY2025.pdf
   - Important Viva Questions (2nd Year MBBS — Anatomy: Head & Neck)
-  - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1558–1567, 1632–1641)
+  - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1558–1567, 1617–1620, 1632–1650)
 connections:
   - "prerequisite | Deep Cervical Fascia and Infrahyoid Muscles | Common and internal carotids ascend inside carotid sheath"
-  - "related | Triangles of the Neck | Bifurcation occurs in carotid triangle at upper thyroid border"
+  - "related | Triangles of the Neck | Bifurcation in carotid triangle; 3rd subclavian in omoclavicular triangle"
   - "related | Temporal Bone | Internal carotid enters skull through petrous carotid canal"
   - "related | Pterygopalatine and Infratemporal Fossae | Maxillary artery is larger terminal branch of ECA"
   - "related | Parotid Gland | ECA terminates inside parotid behind neck of mandible"
   - "related | Thyroid Gland | Superior thyroid artery is first anterior branch of ECA"
   - "related | Tongue Anatomy and Nerve Supply | Lingual artery supplies tongue from anterior aspect of ECA"
+  - "related | Foramen Magnum and Jugular Foramen | Sigmoid sinus continues through jugular foramen as IJV"
 publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers the **carotid bifurcation**, **carotid sinus & carotid body**, full course and **all 8 branches of the external carotid artery (ECA)** grouped by surface, the **4 parts and intracranial branches of the internal carotid artery (ICA)** (including Circle of Willis contribution), and **ECA vs. ICA distinguishing features in the neck**.
-> The **common carotid artery** bifurcates at the **upper border of the thyroid cartilage (C3–C4)**; the **ECA gives off 8 branches** (6 collateral + 2 terminal inside the parotid), whereas the **ICA gives NO branches in the neck** and supplies the brain and orbit.
+> Covers the **master vascular plan of the neck** (**carotid & subclavian arterial systems** plus **IJV, EJV, AJV & subclavian veins**), the **carotid bifurcation, sinus & body**, **all 8 ECA branches**, the **4 parts & intracranial branches of the ICA** (Circle of Willis), **ECA vs. ICA differentiation**, the **subclavian artery (1st, 2nd & 3rd parts)**, **superficial & deep veins of the neck**, and the **clinical monitoring of the Jugular Venous Pulse (JVP) in heart disease**.
+> The **CCA** bifurcates at **C3–C4** (**ECA = 8 branches; ICA = ZERO neck branches**), **scalenus anterior** divides the **subclavian artery into 3 parts** (3rd part compressible against 1st rib!), and the **right IJV** acts as a direct valveless **manometer of right atrial pressure (JVP)**.
 
 ---
 
-## 1. Common Carotid Artery, Bifurcation, Carotid Sinus & Carotid Body
+## 1. Master Overview of Main Neck Vessels & Common Carotid Artery
+
+### Quick Reference: Major Arteries & Veins of the Neck
+
+| System | Vessel | Key Anatomical Compartment & Role |
+| :--- | :--- | :--- |
+| **Arteries** | **Common Carotid (CCA) → ECA & ICA** | Ascends inside **carotid sheath**; bifurcates at **C3–C4** into **ECA** (extracranial head/neck) & **ICA** (brain/orbit) |
+| **Arteries** | **Subclavian Artery (Parts 1, 2 & 3)** | Root of neck → arches over cervical pleura & 1st rib (**scalenus anterior** divides into 3 parts) → supplies neck, posterior brain (vertebral), thoracic wall & upper limb |
+| **Deep Veins** | **Internal Jugular Vein (IJV)** | Continuation of sigmoid sinus inside **carotid sheath** (lateral to CCA/ICA) → joins subclavian vein → **brachiocephalic vein** |
+| **Deep Veins** | **Subclavian Vein** | Continuation of axillary vein **anterior to scalenus anterior** → joins IJV behind sternoclavicular joint |
+| **Superficial Veins** | **External (EJV) & Anterior (AJV) Jugular Veins** | Superficial to investing fascia; **EJV** crosses SCM obliquely to subclavian vein; **AJVs** form **jugular venous arch** in space of Burns → EJV |
+
+### Common Carotid Artery, Bifurcation, Carotid Sinus & Carotid Body
 
 - **Origin (Asymmetric):**
   - **Right CCA:** Branch of the **brachiocephalic trunk** behind the right sternoclavicular joint.
@@ -136,7 +155,70 @@ During neck surgery (e.g., carotid endarterectomy or trauma), distinguishing the
 
 ---
 
-## 6. High-Yield Viva Questions
+## 6. Subclavian Artery (Focus on 3rd Part + Parts 1 & 2 Context)
+
+Like the common carotid arteries, the subclavian arteries have **asymmetric origins**: the **right subclavian** arises from the **brachiocephalic trunk** (behind the right sternoclavicular joint), whereas the **left subclavian** arises directly from the **arch of the aorta** (Snell p. 1641). Each arches over the cervical pleura and 1st rib, continuing as the **axillary artery** at the **outer border of the 1st rib**.
+
+![[Neck - Prevertebral Muscles and Root of Neck.webp|360]]
+*Root of the neck showing **scalenus anterior** dividing the subclavian artery into its 1st, 2nd, and 3rd parts, alongside the thyrocervical trunk, costocervical trunk, vertebral artery, internal thoracic artery, subclavian vein, IJV, and EJV (Snell Fig. 12.54).*
+
+> [!tip] Classic Branch Mnemonic: **"VIT-C-D"**
+> - **1st Part (3):** **V**ertebral, **I**nternal thoracic, **T**hyrocervical trunk
+> - **2nd Part (1):** **C**ostocervical trunk
+> - **3rd Part (0 or 1):** **D**orsal scapular artery *(Snell notes 3rd part usually has no branches, though dorsal scapular / transverse cervical or suprascapular may arise here)*
+
+| Part | Relation to Scalenus Anterior | Exact Branches & Course Highlights (Snell pp. 1642–1643) |
+| :--- | :--- | :--- |
+| **1st Part** | **Medial** to scalenus anterior | 1. **Vertebral artery:** Ascends C6–C1 transverse foramina → foramen magnum → joins opposite side to form **basilar artery** (posterior brain & Circle of Willis).<br/>2. **Internal thoracic artery:** Descends behind 1st costal cartilage (~1 fingerbreadth lateral to sternum) → superior epigastric & musculophrenic.<br/>3. **Thyrocervical trunk:** Gives **inferior thyroid** (close to RLN!), **suprascapular**, and **transverse cervical** arteries. |
+| **2nd Part** | **Posterior** to scalenus anterior *(inside interscalene triangle)* | **Costocervical trunk** (sole branch) → arches over dome of pleura → divides into **superior intercostal artery** (1st & 2nd intercostal spaces) & **deep cervical artery**. |
+| ==**3rd Part**== *(High-Yield Focus!)* | **Lateral** to scalenus anterior *(in **supraclavicular / omoclavicular triangle**)* | Rests directly on the **upper surface of the 1st rib**, closely related to the **trunks/divisions of the brachial plexus** → becomes **axillary artery** at outer border of 1st rib.<br/>**Branch:** Usually gives **dorsal scapular artery** *(or no branches; occasionally transverse cervical/suprascapular)*. |
+
+> [!important] Emergency Hemostasis Pearl: Compressing the 3rd Part of the Subclavian Artery (Snell p. 1643)
+> Because the **3rd part of the subclavian artery** is the most superficial segment and lies directly on the **upper surface of the 1st rib** in the supraclavicular fossa (posterior triangle), **firm downward and backward pressure** behind the middle third of the clavicle **compresses the artery against the 1st rib** to arrest life-threatening **axillary or brachial arterial hemorrhage** in the upper limb!
+
+---
+
+## 7. Superficial & Deep Veins of the Neck (Master Comparison Table)
+
+| Vein | Plane | Formation & Course (Snell pp. 1617–1620, 1645–1650) | Major Tributaries & Termination | High-Yield Clinical Correlations |
+| :--- | :---: | :--- | :--- | :--- |
+| **Internal Jugular Vein (IJV)** | **Deep** | Direct continuation of **sigmoid sinus** exiting **jugular foramen** (superior bulb) → descends vertically inside **carotid sheath** lateral to ICA/CCA & CN X → inferior bulb (contains a bicuspid valve) | **Tributaries:** Inferior petrosal sinus, **facial**, **lingual**, **pharyngeal**, **superior & middle thyroid veins**.<br/>**Ends:** Joins **subclavian vein** behind sternoclavicular joint → **brachiocephalic vein**. | - **Central venous catheterization** via **Sedillot's triangle** (lesser supraclavicular fossa between sternal & clavicular SCM heads).<br/>- **Laceration:** Fascial tethering prevents collapse → hematoma & **air embolism**; never blindly clamp (CN X/XII nearby).<br/>- **Right IJV** = primary **JVP** assessment site! |
+| **External Jugular Vein (EJV)** | **Superficial** | Formed behind angle of mandible by ==**posterior division of retromandibular vein + posterior auricular vein**== → descends **obliquely superficial to SCM** (deep to platysma) | **Tributaries:** Posterior external jugular, transverse cervical, suprascapular, **anterior jugular vein**.<br/>**Ends:** Pierces investing deep fascia just above clavicle → drains into **subclavian vein**. | - ==**Danger of Fatal Air Embolism:**== Where EJV pierces the tough **investing deep fascia above the clavicle**, its wall is firmly tethered open; if severed here, negative inspiratory pressure sucks air directly into the right heart! |
+| **Anterior Jugular Vein (AJV)** | **Superficial** | Begins in **submental region** → descends vertically close to anterior midline → pierces investing fascia into **suprasternal space of Burns** | Left & right AJVs unite via transverse ==**jugular venous arch**== in space of Burns → turns sharply laterally deep to SCM → drains into **EJV** (or subclavian vein). | - Vulnerable in midline neck incisions (**tracheostomy** and **thyroidectomy**) — maintain strict midline dissection. |
+| **Subclavian Vein** | **Deep** | Continuation of axillary vein at outer border of 1st rib → passes **anterior to scalenus anterior & phrenic nerve** (posterior to medial ⅓ of clavicle) | Receives **EJV** + **thoracic duct** (left) or **right lymphatic duct** (right).<br/>**Ends:** Joins IJV → **brachiocephalic vein**. | - Site of **subclavian central venous catheterization** (risk of pneumothorax due to underlying cervical pleura) & effort-induced thrombosis. |
+
+---
+
+## 8. Clinical Importance of Monitoring Jugular Venous Pulse (JVP) in Heart Diseases
+
+- **Anatomical Basis ("Internal Manometer"):** The ==**right internal jugular vein (IJV)**== is the clinical gold standard because it forms a **direct, straight, continuous column of blood** through the right brachiocephalic vein and SVC straight into the **right atrium** with **no obstructing valves** — making it a live bedside **manometer of Right Atrial Pressure / Central Venous Pressure (CVP)**! *(Snell p. 1619 notes the EJV can also indicate gross venous pressure elevation, but IJV is preferred because EJV has valves and enters the subclavian vein at a right angle.)*
+- **Measurement Technique & Normal Value:** Position the patient reclining at **45°** with the neck relaxed and turned slightly to the left; measure the vertical height of the top of the venous pulsation above the **sternal angle (Angle of Louis)** (which lies ~5 cm above the center of the right atrium).
+  - **Normal JVP:** ==**<3–4 cm above the sternal angle**== (corresponding to **<8–9 cm $\text{H}_2\text{O}$** total right atrial pressure).
+
+### Bedside Distinction: JVP vs. Carotid Arterial Pulse
+
+| Clinical Feature | Jugular Venous Pulse (JVP — Right IJV) | Carotid Arterial Pulse |
+| :--- | :--- | :--- |
+| **Waveform Character** | **Biphasic / double-peaked** per cardiac cycle ($a$ & $v$ waves) | **Single**, brisk outward upstroke |
+| **Palpability** | **Visible, NOT palpable** (soft undulating flicker) | **Readily palpable** (bounding thrust) |
+| **Effect of Inspiration** | **Drops on inspiration** *(↓ intrathoracic pressure pulls blood into thorax)* | Unchanged |
+| **Light Pressure at Root of Neck** | **Obliterated** (stops pulsation above finger) | Not obliterated |
+| **Posture & Hepatojugular Reflux** | **Falls when sitting up**; **rises transiently** with firm RUQ abdominal compression (**hepatojugular reflux**) | Unchanged by posture or abdominal pressure |
+
+### Diagnostic JVP Abnormalities in Specific Heart Diseases
+
+| Cardiac / Mediastinal Condition | Classic JVP Finding | Hemodynamic Mechanism |
+| :--- | :--- | :--- |
+| **Right-Sided Heart Failure** *(e.g., Cor pulmonale, CHF)* | **Persistently elevated JVP** + sustained positive **hepatojugular reflux** | Volume overload & elevated right atrial filling pressure |
+| **Tricuspid Regurgitation (TR)** | ==**Giant (large) $v$-waves**== *(often visible systolic earlobe pulsation)* | High-pressure RV systolic regurgitant jet directly into RA & IJV |
+| **Constrictive Pericarditis** *(also restrictive CM / RV MI)* | Elevated JVP + ==**Kussmaul's sign**== *(paradoxical **rise** in JVP on inspiration)* + steep $y$ descent | Rigid pericardial shell prevents RV from expanding to accommodate inspiratory venous return |
+| **Cardiac Tamponade** | **Elevated JVP** *(component of **Beck's triad**: ↑ JVP, hypotension, muffled heart sounds)* with blunted/absent $y$ descent | High pericardial pressure compresses all chambers, impeding diastolic filling |
+| **Superior Vena Cava (SVC) Obstruction** | ==**Markedly elevated, NON-pulsatile JVP**== + facial/neck plethora (*Pemberton's sign*) | Mechanical blockage prevents right atrial pressure waveforms from transmitting up into IJV |
+| **Complete (3rd-Degree) Heart Block** *(AV dissociation)* | ==**Cannon $a$-waves**== *(intermittent massive venous surges)* | Right atrium contracts forcefully against a **closed tricuspid valve** during simultaneous ventricular systole |
+
+---
+
+## 9. High-Yield Viva Questions
 
 > [!question] Rapid-Fire Table Viva Q&A
 > 1. **At what exact anatomical level does the common carotid artery bifurcate, and in which triangle?**
@@ -153,3 +235,9 @@ During neck surgery (e.g., carotid endarterectomy or trauma), distinguishing the
 >    Reduced flow through the **ophthalmic artery** (and its end-artery **central retinal artery**) causes **ipsilateral visual loss**, while reduced flow through the **middle cerebral artery (MCA)** causes **contralateral** motor/sensory deficits (Snell p. 1640).
 > 7. **Distinguish the carotid sinus from the carotid body.**
 >    The **carotid sinus** is a dilation of the terminal CCA/ICA origin acting as a **baroreceptor** (CN IX), while the **carotid body** is a small glomus organ behind the bifurcation acting as a **chemoreceptor** sensitive to hypoxia and hypercapnia (CN IX ± CN X).
+> 8. **Which muscle divides the subclavian artery into three parts, and how can you arrest upper-limb hemorrhage using its 3rd part?**
+>    **Scalenus anterior** divides it into 1st (medial — vertebral, internal thoracic, thyrocervical), 2nd (posterior — costocervical), and 3rd (lateral — usually dorsal scapular/none) parts. Pressing firmly **downward and backward** in the supraclavicular fossa compresses the **3rd part against the upper surface of the 1st rib**.
+> 9. **Why is a laceration of the external jugular vein just above the clavicle uniquely dangerous?**
+>    Where the EJV pierces the tough **investing deep cervical fascia** above the clavicle, the fascia adheres to its adventitia and holds its lumen open; negative intrathoracic pressure during inspiration can draw air into the vein causing **fatal venous air embolism**.
+> 10. **Why is the right internal jugular vein used to assess JVP, and what do giant $v$-waves, cannon $a$-waves, and Kussmaul's sign signify?**
+>     The **right IJV** runs in a straight valveless line into the SVC and right atrium (true CVP manometer; normal <3–4 cm above sternal angle at 45°). **Giant $v$-waves** = tricuspid regurgitation; **cannon $a$-waves** = complete heart block (AV dissociation); **Kussmaul's sign** (inspiratory JVP rise) = constrictive pericarditis.

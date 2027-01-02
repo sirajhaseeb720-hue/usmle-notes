@@ -7,6 +7,11 @@ aliases:
   - Middle Cranial Fossa
   - Posterior Cranial Fossa
   - Base of Skull
+  - Norma Frontalis
+  - Norma Lateralis
+  - Norma Occipitalis
+  - Norma Basalis Externa
+  - Temporal Fossa
 date: 2027-01-01
 tags:
   - college
@@ -14,6 +19,7 @@ tags:
   - anatomy/osteology
   - viva
 sources:
+  - Head  Neck Module - AY2025.pdf
   - Important Viva Questions (2nd Year MBBS — Anatomy: Head & Neck)
   - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1480–1500)
 connections:
@@ -23,13 +29,13 @@ connections:
   - "related | Foramen Magnum and Jugular Foramen | Principal neurovascular exits of posterior cranial fossa"
   - "related | Meninges and Dural Folds | Line cranial cavity and partition cranial fossae"
   - "related | Pterion and Middle Meningeal Artery | Thinnest lateral skull wall overlying anterior MMA"
-  - "related | Trigeminal Nerve (CN V) | Exits middle cranial fossa via three openings"
+  - "related | Trigeminal and Mandibular Nerve (CN V, Pulpitis and Dental Block) | Exits middle cranial fossa via three openings"
   - "disease | Basilar Skull Fracture | Fossa-specific blood and CSF leaks with CN palsy"
 publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers the **osteology of the skull (cranium vs. facial skeleton)**, **cranial vault and cavity**, and the **boundaries, floors, openings, contents, and fractures of the anterior, middle, and posterior cranial fossae**.
+> Covers the **osteology of the skull (cranium vs. facial skeleton)**, **external skull views (normae frontalis, occipitalis, lateralis & basalis externa)**, **temporal fossa boundaries & contents**, **unified external skull-base foramina**, **cranial vault and cavity**, and the **boundaries, floors, openings, contents, and fractures of the anterior, middle, and posterior cranial fossae**.
 > Internally, the base of the skull descends like three steps—separated by the **lesser wing of the sphenoid** (anterior/middle) and the **superior border of the petrous temporal bone** (middle/posterior).
 
 ---
@@ -57,7 +63,53 @@ publish: true
 
 ---
 
-## 2. Cranial Cavity & Overview of the Three Cranial Fossae
+## 2. External Views of the Skull (Normae), Temporal Fossa & External Skull Base
+
+| Anterior View (*Norma Frontalis*) | Lateral View (*Norma Lateralis*) |
+| :---: | :---: |
+| ![[Skull - Anterior Aspect (Norma Frontalis).webp\|320]] | ![[Skull - Lateral Aspect and Temporal Bone.webp\|320]] |
+| *Norma frontalis illustrating frontal, nasal, zygomatic, maxillary, and mandibular bones, orbital margins, piriform nasal aperture, and facial foramina (Snell Fig. 12.1).* | *Norma lateralis highlighting the pterion, coronal/lambdoid sutures, temporal lines, temporal fossa, zygomatic arch, and external acoustic meatus (Snell Fig. 12.3).* |
+
+### A. External Views of the Skull (Normae) Master Identification Table
+
+| External View (Norma) | Bones Visible | Key Landmarks, Boundaries & High-Yield Features (Snell pp. 1486–1491) |
+| :--- | :--- | :--- |
+| **Norma Frontalis** *(Anterior View)* | **Frontal**, **zygomatic** (2), **maxillae** (2), **nasal** (2), lacrimal (2), ethmoid/vomer (within cavity), **mandible** | - **Orbital Margins:** Superior = **frontal bone** (bears ==supraorbital notch/foramen==); Lateral = **zygomatic bone**; Inferior = **maxilla & zygomatic** (below rim lies ==infraorbital foramen==); Medial = **frontal bone & frontal process of maxilla**.<br/>- **Piriform (Anterior) Nasal Aperture:** Bounded superiorly by **nasal bones** and laterally/inferiorly by **maxillae** (meeting at anterior nasal spine); divided internally by bony septum (**vomer** + perpendicular plate of ethmoid).<br/>- **Mandible:** Horizontal body (with ==mental foramen== below 2nd premolar) & symphysis menti. |
+| **Norma Occipitalis** *(Posterior View)* | Posterior **parietal bones** (2), **squamous occipital**, **mastoid parts of temporal bones** (2) | - **Sagittal suture** meets **lambdoid suture** at **lambda** (site of posterior fontanelle).<br/>- **External occipital protuberance (inion):** Midline elevation attaching trapezius & ligamentum nuchae.<br/>- **Superior & inferior nuchal lines** curve laterally from the protuberance and external occipital crest (muscle & fascia attachments). |
+| **Norma Lateralis** *(Lateral View)* | **Frontal**, **parietal**, **squamous occipital**, **temporal** (squamous, tympanic, mastoid, styloid, zygomatic parts), **greater wing of sphenoid**, **zygomatic**, **maxilla**, **mandible** | - ==**Pterion:**== H-shaped junction of frontal, parietal, squamous temporal & greater wing of sphenoid — thinnest lateral skull wall overlying anterior division of **middle meningeal artery** (see `[[Pterion and Middle Meningeal Artery]]`).<br/>- **Asterion:** Junction of parietomastoid, occipitomastoid & lambdoid sutures (overlies transverse–sigmoid sinus junction).<br/>- **Zygomatic arch:** Formed by zygomatic process of temporal + temporal process of zygomatic.<br/>- **External acoustic meatus (EAM)**, suprameatal crest/triangle, superior & inferior temporal lines, **temporal & infratemporal fossae**. |
+| **Norma Basalis Externa** *(Inferior / External Skull Base)* | **Anterior:** Maxillae & palatine bones.<br/>**Middle:** Vomer, sphenoid, petrous/tympanic temporal, basilar occipital.<br/>**Posterior:** Occipital & mastoid/styloid temporal | - **Anterior zone:** **Hard palate** (palatine processes of maxillae + horizontal plates of palatine bones) framed by upper alveolar arch.<br/>- **Middle zone:** Posterior nasal apertures (**choanae**) separated by **vomer** & flanked by **medial/lateral pterygoid plates** (pterygoid hamulus); body & **greater wings of sphenoid** (spine of sphenoid, auditory tube groove); **petrous temporal** & mandibular fossa/articular tubercle; **basilar occipital** (pharyngeal tubercle).<br/>- **Posterior zone:** **Foramen magnum**, paired **occipital condyles** (articulate with atlas C1), **mastoid & styloid processes**, external occipital protuberance & nuchal lines. |
+
+### B. Temporal Fossa: Boundaries & Contents
+
+| Feature | Exact Anatomical Details |
+| :--- | :--- |
+| **Superior & Posterior** | **Superior temporal line** *(attaches temporal fascia; temporalis muscle rises up to the inferior temporal line)* |
+| **Anterior** | Posterior surface of **frontal process of zygomatic bone** and **zygomatic process of frontal bone** |
+| **Lateral** | **Zygomatic arch** *(inferiorly, the fossa communicates freely deep to the arch with the **infratemporal fossa**)* |
+| **Floor** | The **4 bones meeting at the pterion**: frontal, parietal, squamous temporal, and greater wing of sphenoid |
+| **Contents** | **Temporalis muscle**, **deep temporal nerves** (from CN V₃) & **deep temporal vessels** (from maxillary artery), zygomaticotemporal nerve *(superficial temporal vessels & auriculotemporal nerve ascend superficial to the temporal fascia)* |
+
+### C. Unified External Skull-Base Foramina & Contents Table
+
+Cross-reference key cranial-base foramina notes: `[[Foramen Rotundum, Ovale and Spinosum]]` and `[[Foramen Magnum and Jugular Foramen]]`.
+
+| Zone | Foramen / Canal | Bone / Location | Major Structures Transmitted |
+| :--- | :--- | :--- | :--- |
+| **Anterior (Palate)** | **Incisive fossa (foramen)** | Anterior midline of hard palate (behind central incisors) | **Nasopalatine nerve (CN V₂)** & terminal **greater palatine (sphenopalatine) vessels** |
+| **Anterior (Palate)** | **Greater & lesser palatine foramina** | Posterolateral hard palate (palatine bone) | **Greater palatine** & **lesser palatine nerves (CN V₂) and vessels** (to hard & soft palate) |
+| **Middle** | **Foramen ovale** *(see `[[Foramen Rotundum, Ovale and Spinosum]]`)* | Greater wing of sphenoid (posterolateral to lateral pterygoid plate) | **Mandibular nerve (CN V₃)**, accessory meningeal artery, **lesser petrosal nerve**, emissary vein (*MALE*) |
+| **Middle** | **Foramen spinosum** *(see `[[Foramen Rotundum, Ovale and Spinosum]]`)* | Greater wing of sphenoid (posterolateral to foramen ovale) | **Middle meningeal artery & vein**, meningeal branch of CN V₃ (nervus spinosus) |
+| **Middle** | **Foramen lacerum** | Between petrous apex, greater wing of sphenoid & basilar occipital | ==**Closed inferiorly by fibrocartilage in life**==; **ICA** crosses *superior* to it (does not traverse inferior opening); pierced only by tiny emissary veins & meningeal branches |
+| **Middle** | **Carotid canal** | Inferior surface of petrous temporal bone | **Internal carotid artery (ICA)** & internal carotid sympathetic plexus |
+| **Middle** | **Petrotympanic (squamotympanic) fissure** | Posterior margin of mandibular fossa (temporal bone) | **Chorda tympani nerve (CN VII)** & anterior tympanic artery |
+| **Posterior** | ==**Stylomastoid foramen**== | Between **styloid** and **mastoid processes** of temporal bone | ==**Facial nerve (CN VII)**== (motor exit to face) & **stylomastoid artery** |
+| **Posterior** | **Jugular foramen** *(see `[[Foramen Magnum and Jugular Foramen]]`)* | Between petrous temporal & occipital bones (medial to styloid) | **Inferior petrosal sinus**, **CN IX, X, XI**, and **sigmoid sinus → internal jugular vein (IJV)** |
+| **Posterior** | ==**Hypoglossal canal**== | Anterosuperior to each **occipital condyle** (occipital bone) | ==**Hypoglossal nerve (CN XII)**== & meningeal branch of ascending pharyngeal artery |
+| **Posterior** | **Foramen magnum** *(see `[[Foramen Magnum and Jugular Foramen]]`)* | Center of posterior occipital base | **Medulla oblongata** & meninges, **spinal roots of CN XI**, **vertebral arteries**, anterior/posterior spinal arteries |
+
+---
+
+## 3. Cranial Cavity & Overview of the Three Cranial Fossae
 
 - **Contents of the Cranial Cavity:** Brain, surrounding meninges, proximal portions of the 12 pairs of cranial nerves, cerebral arteries, veins, and dural venous sinuses.
 - **Step-like Partition of the Internal Base:**
@@ -75,7 +127,7 @@ flowchart TD
 
 ---
 
-## 3. Boundaries, Floors & Contents of the Three Cranial Fossae
+## 4. Boundaries, Floors & Contents of the Three Cranial Fossae
 
 | Feature | Anterior Cranial Fossa | Middle Cranial Fossa | Posterior Cranial Fossa |
 | :--- | :--- | :--- | :--- |
@@ -96,7 +148,7 @@ flowchart TD
 
 ---
 
-## 4. Clinical Correlations: Cranial Fossa Fractures
+## 5. Clinical Correlations: Cranial Fossa Fractures
 
 | Fracture Site | Anatomical Structures Torn | Classic Clinical Signs |
 | :--- | :--- | :--- |
@@ -110,7 +162,7 @@ flowchart TD
 
 ---
 
-## 5. High-Yield Viva Questions
+## 6. High-Yield Viva Questions
 
 > [!question] Rapid-Fire Table Viva Q&A
 > 1. **Hold the skull in anatomical position. How do you verify it?**

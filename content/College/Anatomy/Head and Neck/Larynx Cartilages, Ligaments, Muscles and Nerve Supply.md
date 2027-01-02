@@ -6,6 +6,8 @@ aliases:
   - Intrinsic Muscles of the Larynx
   - Nerve Supply of the Larynx
   - Conus Elasticus and Quadrangular Membrane
+  - Hyoid Bone
+  - Laryngeal Foreign Body
 date: 2027-01-01
 tags:
   - college
@@ -13,8 +15,9 @@ tags:
   - anatomy/larynx
   - viva
 sources:
+  - Head  Neck Module - AY2025.pdf
   - Important Viva Questions (2nd Year MBBS — Anatomy: Head & Neck)
-  - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1777–1796)
+  - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1514, 1754, 1777–1796, 1850)
   - Junqueira's Basic Histology (Ch. 17, pp. 363–365)
 connections:
   - "compare | True and False Vocal Cords | Compares vocal and vestibular folds formed by intrinsic laryngeal membranes"
@@ -27,8 +30,8 @@ publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers **gross anatomy & model identification of the larynx**, the **9 laryngeal cartilages** (with cartilage histology), **extrinsic & intrinsic ligaments/membranes** (quadrangular membrane & conus elasticus), **all intrinsic laryngeal muscles** grouped by action, **motor & sensory nerve supply**, and **blood supply & lymphatic drainage**.
-> The larynx (adult vertebral level **C3–C6**; body C4–C6) acts as a **protective airway sphincter** and **organ of phonation**: **all intrinsic muscles are supplied by the recurrent laryngeal nerve EXCEPT the cricothyroid (external laryngeal nerve)**, and its **sole abductor is the posterior cricoarytenoid**.
+> Covers **gross anatomy & model identification of the larynx**, **hyoid bone suspension of the larynx**, the **9 laryngeal cartilages** (with cartilage histology), **extrinsic & intrinsic ligaments/membranes** (quadrangular membrane & conus elasticus), **all intrinsic laryngeal muscles** grouped by action, **motor & sensory nerve supply**, **blood supply & lymphatic drainage**, and **foreign body impaction symptoms by anatomical site**.
+> The larynx (adult vertebral level **C3–C6**; suspended from the **C3 hyoid bone**) acts as a **protective airway sphincter** and **organ of phonation**: **all intrinsic muscles are supplied by the recurrent laryngeal nerve EXCEPT the cricothyroid (external laryngeal nerve)**, and its **sole abductor is the posterior cricoarytenoid**.
 
 ---
 
@@ -58,7 +61,14 @@ When handed a **larynx model** in table viva, orient it immediately: the **laryn
 
 ---
 
-## 2. The Nine Laryngeal Cartilages & Two Synovial Joints
+## 2. Hyoid Bone Support, Nine Laryngeal Cartilages & Two Synovial Joints
+
+### Hyoid Bone Support of the Larynx (Snell pp. 1514, 1783, 1850)
+- **Structure & Level:** A mobile, unpaired, ==**U-shaped "floating" bone at C3**== — the **only bone in the body that articulates with NO other bone** (suspended from the styloid processes of the skull by the **stylohyoid ligaments**). Composed of a central **body**, two **greater cornua (horns)**, and two **lesser cornua (horns)**.
+- **Mechanical Suspension of the Larynx:** Suspends the entire larynx below via the ==**thyrohyoid membrane**== (connecting upper border of thyroid cartilage to hyoid) and anchors the anterior epiglottis via the ==**hyoepiglottic ligament**==.
+- **Role in Swallowing:** Because the **suprahyoid muscles** (*digastric, stylohyoid, mylohyoid, geniohyoid*) insert onto the hyoid, their contraction during swallowing pulls the hyoid — and therefore the suspended **larynx** — **upward and forward** beneath the tongue base, folding the epiglottis posteriorly to seal the laryngeal inlet and prevent aspiration. *(Forensic pearl: Fracture of the hyoid greater cornu is a classic autopsy sign of manual strangulation.)*
+
+### The Nine Laryngeal Cartilages (3 Unpaired + 3 Paired)
 
 The laryngeal skeleton consists of **9 cartilages** (**3 unpaired + 3 paired**). Examiners love testing **cartilage histology** (verified with Junqueira Ch. 17, p. 363): **hyaline cartilages calcify with age**, whereas **elastic cartilages never calcify**.
 
@@ -169,6 +179,16 @@ flowchart TD
 - **Glottic Carcinoma Prognosis (Lymphatic Watershed):** Because the true vocal cords have **virtually no lymphatics** and cause **early persistent hoarseness** when even a tiny lesion alters vibration, **early glottic squamous cell carcinoma rarely metastasizes early to lymph nodes** and carries the **best prognosis** of all laryngeal cancers. By contrast, supraglottic cancers spread rapidly to bilateral upper deep cervical nodes.
 - **Cough Reflex Arc:** **Afferent limb** above the vocal cords = **internal laryngeal nerve** (and RLN below vocal cords) → nucleus solitarius → nucleus ambiguus → **efferent limb** via **RLN** (glottic closure then sudden abduction) + spinal nerves to expiratory muscles. Loss of internal laryngeal nerve abolishes supraglottic sensation → **silent aspiration**.
 - **Piriform Fossa Foreign Bodies:** Sharp objects (e.g., fishbones) commonly lodge in the **piriform fossa** ("smuggler's fossa"). Careless instrumentation can lacerate the **internal laryngeal nerve** lying immediately submucosa.
+### Foreign Body Impaction Symptoms by Anatomical Site (High-Yield Clinical Table)
+
+| Anatomical Site of Impaction | Classic Clinical Presentation | Key Anatomical Risk & Emergency Management |
+| :--- | :--- | :--- |
+| **1. Vallecula / Base of Tongue** | Sharp **fishbone/pin pain on swallowing**, localized pricking discomfort; **no stridor** or dyspnea | Easily visualized via mirror/laryngoscope and extracted with forceps |
+| **2. Piriform Fossa (Recess)** | **Sharp localized lateral throat pain**, violent gagging, **drooling**, dysphagia (Snell p. 1754) | ==**Internal laryngeal nerve**== lies directly submucosally — careless instrumentation risks nerve injury → lost supraglottic cough reflex & **silent aspiration**! |
+| **3. Laryngeal Inlet / Supraglottis** | Sudden violent ==**paroxysmal coughing**==, choking, **inspiratory stridor**, hoarseness | Triggered by reflex laryngospasm via internal laryngeal nerve afferents |
+| **4. Rima Glottidis (Vocal Cords)** *(==Narrowest Adult Airway==)* | ==**Complete aphonia**== (cannot speak or cough), severe **inspiratory stridor**, rapid cyanosis & collapse (**"café coronary"**) | Immediate ==**Heimlich maneuver**== (abdominal thrusts) → if unsuccessful, emergency ==**cricothyroidotomy**== through the **median cricothyroid ligament**! |
+| **5. Subglottic Space / Trachea** *(==Narrowest in Infants = Cricoid Ring==)* | **Biphasic stridor**, audible tracheal slap/wheeze, persistent brassy cough | Rigid bronchoscopy; if an aspirated object passes the carina, it classically enters the ==**right main bronchus**== (wider, shorter, and more vertical than the left) |
+
 - **Pediatric vs. Adult Airway Obstruction:** Because the **cricoid cartilage** is the narrowest point in infants and forms an unyielding complete ring, even mild subglottic mucosal edema (e.g., viral **croup**) dramatically narrows the lumen causing barky cough and inspiratory stridor.
 
 ---

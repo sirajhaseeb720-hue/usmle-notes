@@ -14,13 +14,15 @@ tags:
   - anatomy/cranial-nerves
   - viva
 sources:
+  - Head  Neck Module - AY2025.pdf
   - Important Viva Questions (2nd Year MBBS — Anatomy: Head & Neck)
   - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1470, 1531, 1537–1538, 1666–1674)
 connections:
-  - "prerequisite | Temporal Bone | Facial nerve traverses facial canal to stylomastoid foramen"
+  - "prerequisite | Temporal Bone | Facial nerve traverses IAM and facial canal to stylomastoid foramen"
   - "prerequisite | Parotid Gland | CN VII splits into five terminal branches inside parotid"
+  - "related | Gross Anatomy of the Face (Muscles, Vessels and Nerves) | Extracranial CN VII supplies all muscles of facial expression"
   - "prerequisite | Foramen Rotundum, Ovale and Spinosum | CN V2 and V3 exit middle fossa here"
-  - "prerequisite | Trigeminal Nerve (CN V) | Sensory divisions V2 and V3 affected in trigeminal neuralgia"
+  - "prerequisite | Trigeminal and Mandibular Nerve (CN V, Pulpitis and Dental Block) | Sensory divisions V2 and V3 affected in trigeminal neuralgia"
   - "related | Submandibular Gland | Chorda tympani conveys anterior tongue taste and salivation"
   - "related | Tongue Anatomy and Nerve Supply | CN VII supplies taste and CN V3 sensation to anterior tongue"
   - "compare | Bell's Palsy vs UMN Facial Palsy | Forehead paralysis distinguishes LMN from UMN facial lesion"
@@ -28,12 +30,23 @@ publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers the **anatomical basis, lesion localization, clinical features, UMN vs. LMN differentiation, and management of Bell's palsy (facial nerve palsy)** alongside the **anatomical basis, sensory divisions, pathophysiology, and management of trigeminal neuralgia (tic douloureux)**.
+> Covers the **brainstem origin, cerebellopontine angle (CPA), internal acoustic meatus (IAM), and intrapetrous course of CN VII**, the **anatomical basis, lesion localization, clinical features, UMN vs. LMN differentiation, and management of Bell's palsy**, alongside the **anatomical basis, sensory divisions, pathophysiology, and management of trigeminal neuralgia (tic douloureux)**.
 > **Bell's palsy** is an acute **idiopathic lower motor neuron (LMN) paralysis of CN VII** (typically from inflammation/edema inside the bony facial canal) paralyzing **both upper and lower halves of the ipsilateral face**, whereas **trigeminal neuralgia** produces brief, agonizing **electric-shock pain along CN V₂ and/or V₃** (usually sparing V₁).
 
 ---
 
 ## 1. Facial Nerve (CN VII) Course & Lesion Localization
+
+### Brainstem Origin → Cerebellopontine Angle (CPA) → Internal Acoustic Meatus (IAM) → Facial Canal
+
+Before branching inside the petrous temporal bone (and exiting to supply the facial muscles — see `[[Gross Anatomy of the Face (Muscles, Vessels and Nerves)]]`), CN VII begins as two roots in the lower pons (Snell pp. 1670–1671):
+
+| Segment | Exact Anatomical Pathway & High-Yield Viva Points |
+| :--- | :--- |
+| **1. Brainstem Nuclei (Lower Pons)** | - **Main Motor Nucleus:** Lies deep in the **lower pons**; its efferent axons sweep dorsomedially **around the abducens (CN VI) nucleus** (the **internal genu** of CN VII), raising the ==**facial colliculus**== on the floor of the 4th ventricle before exiting ventrolaterally.<br/>- **Nervus Intermedius (Sensory & Parasympathetic Root):** Carries preganglionic parasympathetic secretomotor fibers from the **superior salivatory (and lacrimal) nucleus** (lacrimal, nasal, submandibular & sublingual glands) and special sensory taste fibers (anterior ⅔ tongue) to the **nucleus of the solitary tract** *(plus minor external ear sensation to the spinal trigeminal nucleus)*. |
+| **2. Cerebellopontine Angle (CPA)** | Both the larger **motor root** and smaller **nervus intermedius** emerge at the **lateral pontomedullary junction (CPA)** directly medial to **CN VIII (vestibulocochlear nerve)** and cross the posterior cranial fossa alongside CN VIII and the labyrinthine artery *(classic site of **vestibular schwannoma**, causing combined CN VIII + CN VII deficits)*. |
+| **3. Internal Acoustic Meatus (IAM)** | Enters the ==**anterosuperior quadrant**== of the **IAM** in the petrous temporal bone *(memory hook: "7-Up, Coke Down" — CN VII anterosuperior, cochlear anteroinferior, vestibular nerves posteriorly)*. |
+| **4. Entry into Facial Canal** | At the fundus (bottom) of the IAM, CN VII enters the bony **facial canal** (labyrinthine segment), runs laterally over the inner ear to the medial wall of the tympanic cavity, and swells to form the ==**geniculate ganglion**== (taste cell bodies; origin of greater petrosal nerve) before making its sharp external genu backward above the promontory. |
 
 Understanding the branches given off **inside the petrous temporal bone (facial canal)** lets you pinpoint the exact site of any CN VII lesion in viva!
 
@@ -90,6 +103,8 @@ flowchart TD
 ---
 
 ## 3. Trigeminal Neuralgia (Tic Douloureux)
+
+*(For the complete course of CN V, mandibular nerve V₃ branches, dental pulpitis, and inferior alveolar nerve block, see `[[Trigeminal and Mandibular Nerve (CN V, Pulpitis and Dental Block)]]`.)*
 
 - **Definition:** A chronic neuropathic pain disorder affecting the **trigeminal nerve (CN V)** characterized by **sudden, brief (seconds to 2 minutes), paroxysmal attacks of excruciating, lancinating ("electric-shock" or "stabbing") unilateral facial pain**.
 - **Divisions Affected (Snell):**

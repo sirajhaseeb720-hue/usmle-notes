@@ -8,6 +8,11 @@ aliases:
   - Carotid Sheath
   - Infrahyoid Muscles
   - Strap Muscles of the Neck
+  - Deep Muscles of the Neck
+  - Prevertebral Muscles
+  - Scalene Muscles
+  - Scalenus Anterior Syndrome
+  - Spasmodic Torticollis
 date: 2027-01-01
 tags:
   - college
@@ -16,8 +21,9 @@ tags:
   - anatomy/muscles
   - viva
 sources:
+  - Head  Neck Module - AY2025.pdf
   - Important Viva Questions (2nd Year MBBS — Anatomy: Head & Neck)
-  - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1611, 1615–1616, 1621–1623, 1627–1630, 1687–1689, 1813–1814)
+  - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1611, 1615–1616, 1621–1630, 1687–1689, 1755, 1813–1814)
 connections:
   - "related | Triangles of the Neck | Investing fascia forms roofs; prevertebral fascia forms posterior floor"
   - "related | External and Internal Carotid Arteries | Common and internal carotid arteries ascend within carotid sheath"
@@ -25,12 +31,13 @@ connections:
   - "related | Danger Areas of Scalp, Face and Neck | Retropharyngeal and danger spaces conduct pus to mediastinum"
   - "related | Parotid Gland | Investing layer splits to form dense parotid capsule"
   - "related | Submandibular Gland | Investing layer splits around submandibular gland and forms stylomandibular ligament"
+  - "related | Nerves of the Neck (CN IX, X, XI, XII and Cervical Plexus) | Phrenic nerve descends on scalenus anterior under prevertebral fascia"
 publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers all layers and condensations of the **deep cervical fascia** (**investing**, **pretracheal**, **prevertebral**, **carotid sheath**, **axillary sheath**, and deep fascial spaces) along with the **four infrahyoid (strap) muscles** (planes, attachments, actions, **ansa cervicalis vs. C1 via CN XII** innervation, and goiter clinicals).
-> The deep cervical fascia compartmentalizes the neck into surgical planes that guide infection spread; all infrahyoid muscles are innervated by the **ansa cervicalis (C1–C3)** **except thyrohyoid**, which is supplied by **C1 fibers hitchhiking via CN XII**.
+> Covers all layers and condensations of the **deep cervical fascia** (**investing**, **pretracheal**, **prevertebral**, **carotid sheath** & its fascial merging, **axillary sheath**, and deep fascial spaces including **prevertebral Pott's cold abscess**), the **four infrahyoid (strap) muscles**, the **deep (prevertebral & scalene) muscles of the neck** with **thoracic outlet / scalenus anterior syndrome**, and **spasmodic vs. congenital torticollis**.
+> The deep cervical fascia compartmentalizes the neck into surgical planes that guide infection spread; all infrahyoid muscles are innervated by the **ansa cervicalis (C1–C3)** **except thyrohyoid** (**C1 via CN XII**), while **scalenus anterior** is the key landmark separating the **subclavian vein & phrenic nerve** anteriorly from the **subclavian artery & brachial plexus** posteriorly.
 
 ---
 
@@ -107,6 +114,10 @@ A tubular **local condensation of all three layers** of the deep cervical fascia
 | **Embedded in ANTERIOR wall** | **Ansa cervicalis** (superior & inferior roots) | *Not* inside the lumen; embedded directly in the anterior fascial wall |
 | **POSTERIOR to sheath (outside!)** | **Cervical sympathetic trunk** | Lies **behind the carotid sheath**, embedded in/on the **prevertebral fascia** — classic viva trap! |
 
+> [!important] Carotid Sheath Merging with Pretracheal Fascia (Clinical Infection Barrier)
+> - The carotid sheath **blends anteriorly with the pretracheal fascia** (and **posteriorly with the prevertebral fascia** and **laterally with the investing fascia**).
+> - Clinically, this dense fascial fusion acts as a ==**lateral and anterior barrier limiting sideways spread of deep neck infections**== (e.g., visceral or retropharyngeal abscesses), while leaving an open vertical fascial corridor that channels pus **inferiorly along the sheath directly into the superior mediastinum**!
+
 ---
 
 ## 3. Deep Fascial Spaces & Clinical Spread of Infections
@@ -116,6 +127,9 @@ A tubular **local condensation of all three layers** of the deep cervical fascia
 
 - **Retropharyngeal & Danger Space Abscess:** Pus, blood, or air behind the pharynx tracks directly downward into the **superior mediastinum** (retropharyngeal space) or **posterior mediastinum down to the diaphragm** (danger space) → lethal **mediastinitis**.
 - **Ludwig's Angina:** Rapidly spreading cellulitis of the **submandibular fascial space** (usually from lower molar dental infections); pushes the tongue upward and backward, threatening acute **airway obstruction** (Snell p. 1630).
+- **Prevertebral Space Clinical Conditions — Cervical Tuberculous Osteomyelitis (Pott's Disease / Cold Abscess) (Snell p. 1755):**
+  - Pus arising from tuberculosis of the cervical vertebral bodies collects **behind (posterior to) the tough prevertebral fascia**, producing a ==**midline bulge on the posterior pharyngeal wall**== *(contrast with an acute retropharyngeal lymph node abscess, which lies **anterior** to prevertebral fascia, is usually off-midline/unilateral, and may rupture directly into the pharynx)*.
+  - Restricted anteriorly by the strong prevertebral fascia, the tuberculous cold abscess tracks ==**laterally and downward behind the carotid sheath into the posterior triangle**== (pointing behind the sternocleidomastoid where the fascia is thinner) and can travel laterally along the ==**axillary sheath**== (prolongation of prevertebral fascia) directly into the **axilla and upper limb** — or rarely descend behind prevertebral fascia into the superior/posterior mediastinum!
 - **Collar-Stud (Dumbbell) Abscess:** Tuberculous liquefaction of deep cervical lymph nodes is initially confined beneath the tough **investing fascia**, then erodes through a narrow defect into the superficial fascia — producing a superficial swelling connected to a hidden deep abscess (Snell p. 1630).
 
 ---
@@ -150,7 +164,46 @@ The four paired **infrahyoid (strap) muscles** lie inferior to the hyoid bone in
 
 ---
 
-## 5. High-Yield Viva Questions
+## 5. Deep Muscles of the Neck (Prevertebral & Scalene) & Torticollis
+
+![[Neck - Prevertebral Muscles and Root of Neck.webp|380]]
+*Prevertebral region and root of the neck demonstrating **longus capitis**, **longus colli (cervicis)**, **scalenus anterior**, **scalenus medius**, the **phrenic nerve** bound to scalenus anterior, the **brachial plexus**, and the **subclavian artery and vein** (Snell Fig. 12.54).*
+
+### A. Deep Muscles of the Neck Master Table (Prevertebral & Scalene Groups)
+
+| Group | Muscle | Origin | Insertion | Nerve Supply | Primary Actions |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Prevertebral** *(Anterior Vertebral)* | **Longus colli** *(cervicis — vertical, superior & inferior oblique parts)* | Bodies & transverse processes of **C3–T3** | Anterior tubercle of **atlas (C1)**, bodies of **C2–C4** & transverse processes of **C5–C6** | Anterior rami of **C2–C6** | **Flexes and stabilizes cervical spine** (slight contralateral rotation) |
+| **Prevertebral** *(Anterior Vertebral)* | **Longus capitis** | Anterior tubercles of **C3–C6** transverse processes | **Basilar part of occipital bone** | Anterior rami of **C1–C3** | **Flexes head** at atlanto-occipital joint |
+| **Prevertebral** *(Anterior Vertebral)* | **Rectus capitis anterior** | Anterior surface of lateral mass of **atlas (C1)** | **Basilar part of occipital bone** (anterior to condyle) | Anterior rami of **C1–C2** | **Flexes and stabilizes head** at atlanto-occipital joint |
+| **Prevertebral** *(Anterior Vertebral)* | **Rectus capitis lateralis** | Transverse process of **atlas (C1)** | **Jugular process of occipital bone** | Anterior rami of **C1–C2** | **Laterally flexes and stabilizes head** at atlanto-occipital joint |
+| **Lateral Vertebral** *(Scalene)* | ==**Scalenus anterior**== | Anterior tubercles of **C3–C6** transverse processes | **Scalene tubercle** & ridge on upper surface of **1st rib** | Anterior rami of **C4–C6** | Flexes & laterally flexes neck; ==**elevates 1st rib**== *(accessory muscle of forced inspiration)* |
+| **Lateral Vertebral** *(Scalene)* | **Scalenus medius** *(largest scalene)* | Posterior tubercles of **C2–C7** transverse processes | Upper surface of **1st rib** *(posterior to subclavian groove)* | Anterior rami of **C3–C8** | Laterally flexes neck; **elevates 1st rib**. *Pierced by **dorsal scapular nerve (C5)** & upper roots of **long thoracic nerve (C5–C6)**!* |
+| **Lateral Vertebral** *(Scalene)* | **Scalenus posterior** | Posterior tubercles of **C4–C6** transverse processes | Outer surface of **2nd rib** | Anterior rami of **C6–C8** | Laterally flexes neck; **elevates 2nd rib** *(accessory muscle of forced inspiration)* |
+
+### B. Critical Relations of Scalenus Anterior & Thoracic Outlet Syndrome (Snell pp. 1625–1626)
+
+| Direction Relative to Scalenus Anterior | Key Structures (High-Yield Root of Neck Map) |
+| :--- | :--- |
+| **Anterior** | ==**Phrenic nerve**== (bound to anterior surface by prevertebral fascia, runs lateral → medial), ==**subclavian vein**==, transverse cervical & suprascapular arteries, IJV & carotid sheath |
+| **Posterior** *(Interscalene Triangle: scalenus anterior, scalenus medius & 1st rib)* | ==**Subclavian artery (2nd part)**==, ==**roots/trunks of brachial plexus**==, cervical pleura, and scalenus medius |
+| **Medial** | Vertebral artery & vein, sympathetic trunk, and **thoracic duct** *(left side)* |
+| **Lateral** | Emerging cervical plexus, brachial plexus trunks, and **3rd part of subclavian artery** |
+
+> [!warning] Clinical Correlation: Thoracic Outlet / Scalenus Anterior Syndrome
+> Narrowing of the **interscalene triangle** (between **scalenus anterior**, **scalenus medius**, and the **1st rib**) due to a **cervical rib**, fibrous band, or scalene hypertrophy compresses the ==**subclavian artery**== (diminished radial pulse on Adson's maneuver, upper-limb claudication/pallor) and the ==**lower trunk of the brachial plexus (C8–T1)**== (medial forearm/hand paresthesia and intrinsic hand muscle wasting). Structures **outside** the triangle (**subclavian vein** and **phrenic nerve**) are spared in pure interscalene compression (Snell p. 1626).
+
+### C. Spasmodic Torticollis vs. Congenital Muscular Torticollis (Wryneck) (Snell pp. 1624–1625)
+
+| Feature | Congenital Muscular Torticollis | Spasmodic Torticollis *(Cervical Dystonia)* |
+| :--- | :--- | :--- |
+| **Age & Etiology** | **Newborns / infants:** Stretching/tearing of SCM during difficult labor → intramuscular hematoma ("sternomastoid tumor") → fibrosis & permanent muscle shortening | **Adults:** Sustained or intermittent involuntary dystonic contraction/spasm of ==**sternocleidomastoid & trapezius**== *(plus deep cervical rotators)* — idiopathic focal dystonia *(historically termed psychogenic in Snell)* |
+| **Classic Head Posture** | **Head tilts laterally TOWARD the affected SCM**, while **chin/face rotates AWAY to the opposite side** (and looks slightly upward) | Same classic SCM deviation (**tilt toward contracted SCM, chin rotated to opposite side**) — often painful, episodic or sustained |
+| **Complications & Management** | Untreated → facial asymmetry & wedge-shaped cervical vertebrae; managed by early physiotherapy or surgical tenotomy | Managed with targeted **botulinum toxin injections** (first-line) ± anticholinergics; severe refractory cases historically treated by selective **CN XI (spinal accessory)** denervation |
+
+---
+
+## 6. High-Yield Viva Questions
 
 > [!question] Rapid-Fire Table Viva Q&A
 > 1. **State the "Rule of 2s" for the investing layer of deep cervical fascia.**
@@ -167,3 +220,7 @@ The four paired **infrahyoid (strap) muscles** lie inferior to the hyoid bone in
 >    Superiorly, the attachment of the **sternothyroid** muscle to the **oblique line of the thyroid cartilage** caps the upper pole and blocks upward expansion; inferiorly, the pretracheal fascia blends into the superior mediastinum with no bony/muscular barrier, permitting **retrosternal extension**.
 > 7. **Distinguish the retropharyngeal space from the danger space clinically.**
 >    Both lie behind the pharynx, separated by the thin **alar fascia**. The **retropharyngeal space** (anterior to alar fascia) ends in the **superior mediastinum (~T2–T4)**, whereas the **danger space** (between alar and prevertebral fascia) runs uninterrupted down into the **posterior mediastinum to the diaphragm**.
+> 8. **Where does a tuberculous cold abscess (Pott's disease) of the cervical spine track, and why?**
+>    Confined posterior to the tough **prevertebral fascia**, it first forms a **midline bulge in the posterior pharyngeal wall**, then tracks **laterally behind the carotid sheath into the posterior triangle** (pointing behind SCM) and can follow the **axillary sheath** directly into the **axilla/upper limb**.
+> 9. **Contrast the anterior vs. posterior relations of scalenus anterior, and state the classic head posture in torticollis.**
+>    **Anterior to scalenus anterior:** **phrenic nerve** and **subclavian vein**. **Posterior (interscalene triangle):** **subclavian artery** and **brachial plexus roots/trunks**. In torticollis (SCM spasm/contracture), the **head tilts toward the affected SCM** and the **chin rotates away to the opposite side**.
