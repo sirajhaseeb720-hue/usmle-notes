@@ -6,6 +6,8 @@ aliases:
   - Medial and Median Umbilical Ligaments
   - Stomach Rotation
   - Development of Foregut
+  - Development of Spleen
+  - Accessory Spleen
 date: 2027-01-01
 tags:
   - college
@@ -14,12 +16,13 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Embryology: Abdomen & GIT)
-  - GIT-I Module Study Guide (AY2025 — Block E: Development of Foregut)
-  - Langman's Medical Embryology (14th Ed, Ch. 7, pp. 115–124; Ch. 13, pp. 237–240; Ch. 15, pp. 249–260; Ch. 16, pp. 281–283)
+  - GIT-I Module Study Guide (AY2025 — Block E: Development of Foregut & Spleen)
+  - Langman's Medical Embryology (14th Ed, Ch. 6, p. 86; Ch. 7, pp. 114–124; Ch. 13, pp. 237–240; Ch. 15, pp. 249–260; Ch. 16, pp. 281–283)
 connections:
   - "related | GIT Arterial Supply and Innervation | Foregut, midgut, and hindgut territories match celiac, SMA, and IMA"
   - "related | Peritoneum, Omenta and Epiploic Foramen | Ventral and dorsal mesogastrium form lesser and greater omenta"
   - "related | Stomach (Gross Anatomy) | Ninety-degree clockwise rotation brings left vagus onto anterior wall"
+  - "related | Pancreas and Spleen (Gross Anatomy) | Mesodermal spleen develops inside dorsal mesogastrium forming gastrosplenic and splenorenal ligaments"
   - "related | GIT Embryology — Midgut, Abdominal Wall Defects and Inguinal Hernia | Continues gut tube development into midgut looping and fixation"
   - "related | GIT Embryology — Liver, Pancreas and Hindgut (Anal Canal) | Foregut endoderm buds form liver and pancreas; hindgut forms anal canal"
   - "related | Anterior Abdominal Wall and Rectus Sheath | Umbilical ligaments run beneath peritoneal folds on inner abdominal wall"
@@ -28,8 +31,8 @@ publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers the **germ layer and primitive gut tube origin of the GIT**, **dorsal vs. ventral mesentery derivatives**, **embryological remnants forming the median and medial umbilical ligaments**, **two-axis rotation of the stomach**, and **foregut congenital anomalies (TEF/esophageal atresia, pyloric stenosis, duodenal atresia)**.
-> Remember the two classic viva traps: **ventral mesentery exists ONLY in the foregut** (derived from septum transversum → falciform ligament & lesser omentum), and the **median umbilical ligament** is the obliterated **urachus (allantois)** whereas the paired **medial umbilical ligaments** are the obliterated **umbilical arteries**.
+> Covers the **germ layer and primitive gut tube origin of the GIT**, **dorsal vs. ventral mesentery derivatives**, **embryological remnants forming the median and medial umbilical ligaments**, **two-axis rotation of the stomach**, **development and congenital anomalies of the spleen (accessory spleen, polysplenia, asplenia/Ivemark)**, and **foregut congenital anomalies (TEF/esophageal atresia, pyloric stenosis, duodenal atresia)**.
+> Remember the three classic viva traps: **ventral mesentery exists ONLY in the foregut** (derived from septum transversum → falciform ligament & lesser omentum), the **median umbilical ligament** is the obliterated **urachus (allantois)** whereas the paired **medial umbilical ligaments** are the obliterated **umbilical arteries**, and the **spleen is purely MESODERMAL** (developing in the **dorsal mesogastrium**, NOT from foregut endoderm!).
 
 ---
 
@@ -107,6 +110,26 @@ flowchart TD
 
 - **Lesser Sac (Omental Bursa) Formation:** As the stomach rotates 90° clockwise, the dorsal mesogastrium balloons leftward and downward like a double-layered apron over the transverse colon; its anterior and posterior double layers fuse inferiorly to form the **4-layered greater omentum**, trapping the **lesser sac (omental bursa)** directly behind the stomach!
 
+### Development of the Spleen (Dorsal Mesogastrium Derivative)
+
+Although the spleen resides in the foregut territory and is supplied by the foregut **celiac trunk** (splenic artery; see [[Pancreas and Spleen (Gross Anatomy)]]), it is ==**purely MESODERMAL in origin — NOT endodermal!**==
+
+- **Origin (Week 5):** Appears in **Week 5** as a localized **mesodermal mesenchymal proliferation** between the two peritoneal leaves of the **dorsal mesogastrium** (see Langman Fig. 15.10 above).
+- **Peritoneal Ligament Formation (Effect of Stomach Rotation):**
+  - As the stomach undergoes **90° clockwise rotation**, the spleen is carried **leftward** into the left hypochondrium.
+  - The posterior part of the dorsal mesogastrium (between the spleen and dorsal midline) swings left and fuses with the parietal peritoneum of the posterior abdominal wall over the left kidney (via **Toldt fascia**), dividing the dorsal mesogastrium into **two adult ligaments**:
+    1. **Gastrosplenic (Gastrolienal) Ligament:** Connects the stomach's greater curvature to the splenic hilum (transmits short gastric & left gastro-omental vessels).
+    2. **Splenorenal (Lienorenal) Ligament:** Connects the splenic hilum to the left kidney / posterior body wall (transmits the **splenic vessels** and the **tail of the pancreas**).
+- **Fetal Hematopoiesis & Lobulation (Months 3–5):**
+  - During **months 3–5 of fetal life**, the spleen serves as a major **hematopoietic organ** (erythropoiesis & myelopoiesis) before hematopoietic activity shifts to bone marrow and the spleen matures into a secondary **lymphoid organ** (lymphopoiesis persists throughout life).
+  - The fetal spleen develops as **multiple mesenchymal lobules** that gradually fuse; incomplete obliteration of these fetal lobules leaves the characteristic **notches along the superior border** of the adult spleen (classic bedside palpation landmark!).
+
+| Splenic Congenital Anomaly | Embryological Mechanism | Clinical & Surgical Significance |
+| :--- | :--- | :--- |
+| **Accessory Spleen (Splenunculus)** | Failure of one or more **fetal splenic mesenchymal buds** to fuse with the main spleen | **Most common splenic anomaly (~10% of population)**; typically near the **splenic hilum**, gastrosplenic ligament, or tail of pancreas. ==**Surgical pearl:**== must be located and excised during splenectomy for **ITP or hereditary spherocytosis**, or hematologic disease recurs! |
+| **Polysplenia** | **Left-sided bilaterality (left isomerism / heterotaxy syndrome)** | Multiple small spleens associated with bilateral bilobed lungs, interrupted IVC with azygos continuation, and congenital heart defects |
+| **Asplenia (Ivemark Syndrome)** | **Right-sided bilaterality (right isomerism / heterotaxy syndrome)** | Complete absence of the spleen with bilateral trilobed lungs, midline liver, and complex cyanotic CHD; high risk of **overwhelming sepsis from encapsulated bacteria** (*S. pneumoniae, H. influenzae, N. meningitidis*) and **Howell-Jolly bodies** on peripheral smear |
+
 ---
 
 ## 5. Foregut Congenital Anomalies (GIT-I Module LO!)
@@ -134,3 +157,7 @@ flowchart TD
 >    **Proximal esophageal atresia with a distal tracheoesophageal fistula (~85–90%)**, causing choking on feeding and air in the stomach on X-ray.
 > 6. **How does the embryological cause of duodenal atresia differ from jejunoileal atresia?**
 >    **Duodenal atresia** results from **failure of recanalization** (double-bubble sign, Trisomy 21), whereas **jejunoileal atresia** results from an **in utero mesenteric vascular accident**.
+> 7. **When and from what germ layer does the spleen develop, what two ligaments does it divide the dorsal mesogastrium into, and why does the adult spleen have notches on its superior border?**
+>    Develops at **Week 5** from **splanchnic mesoderm** (NOT endoderm!) inside the **dorsal mesogastrium**. 90° clockwise stomach rotation splits the dorsal mesogastrium into the **gastrosplenic** and **splenorenal (lienorenal)** ligaments. **Superior border notches** are remnants of **fetal lobulation** (months 3–5, when the spleen is also hematopoietic).
+> 8. **What is an accessory spleen (splenunculus), where is it usually found, and why does it matter clinically?**
+>    An unfused fetal splenic mesenchymal lobule (~10% of people), usually at the **splenic hilum** or **tail of pancreas**. If missed during splenectomy for **ITP or hereditary spherocytosis**, it hypertrophies and causes **disease relapse**! *(Bonus: **asplenia/Ivemark** = right isomerism with Howell-Jolly bodies & encapsulated sepsis; **polysplenia** = left isomerism.)*
