@@ -16,8 +16,9 @@ tags:
   - anatomy/brainstem
   - viva
 sources:
+  - CNS  ANS Module - AY2025.pdf (Block C — Structure of Medulla, Pons, and Midbrain)
   - Important Viva Questions (2nd Year MBBS — Anatomy: Neuroanatomy)
-  - Snell's Clinical Neuroanatomy (Ch. 5, pp. 213–256; Ch. 11, pp. 351–390; Ch. 16, pp. 472–474)
+  - Snell's Clinical Neuroanatomy (Ch. 5, pp. 195–218 [PDF 213–256]; Ch. 11, pp. 351–390; Ch. 16, pp. 472–474)
   - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1564–1566, 1666–1682)
   - First Aid 2025 (Neurology, pp. 537–538)
 connections:
@@ -27,11 +28,12 @@ connections:
   - "related | Ventricles, CSF Circulation and Hydrocephalus | Rhomboid fossa forms floor of fourth ventricle; aqueduct in midbrain"
   - "related | Blood Supply of the Brain | Vertebrobasilar branches supply medulla, pons, and midbrain"
   - "related | Cerebellum | Attached to brainstem via superior, middle, and inferior peduncles"
+  - "disease | Lateral Medullary Syndrome | PICA infarct affecting nucleus ambiguus, spinal V, STT, ICP, and sympathetics"
 publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers **brainstem gross models (midbrain, pons, medulla oblongata)**, **rhomboid fossa (floor of 4th ventricle) landmarks and contents**, **medulla oblongata contents**, **midbrain parts, cerebral peduncle, and cranial nerves**, **facial colliculus**, **external cranial nerves leaving the pons**, and **cranial nerve nuclei (especially facial CN VII, trigeminal CN V, and glossopharyngeal CN IX)**.
+> Covers **CNS & ANS Module (Block C: Structure & Lesions of Medulla, Pons, and Midbrain)** and **Viva Questions**: **brainstem gross models & external cranial nerves**; **midbrain cross-sectional levels (inferior vs. superior colliculi), Weber/Benedikt syndromes, & cerebral aqueduct blockage (Parinaud syndrome)**; **pons cross-sectional levels (facial colliculus vs. trigeminal nuclei) & pontine syndromes (Millard–Gubler, Foville, AICA, Locked-in, pontine hemorrhage)**; **medulla oblongata (all 4 internal levels), Medial (Dejerine) vs. Lateral (Wallenberg) medullary syndromes, & raised posterior fossa pressure ("coning")**; **rhomboid fossa (floor of 4th ventricle)**; and **cranial nerve nuclei (CN V, VII, IX)**.
 > The brainstem links the spinal cord to the diencephalon, houses **CN III–XII nuclei** organized medially (motor) to laterally (sensory) around the **sulcus limitans**, and forms the diamond-shaped **rhomboid fossa** floor of the 4th ventricle.
 
 ---
@@ -71,6 +73,24 @@ Transversely, a coronal line through the **cerebral aqueduct (of Sylvius)** divi
 ![[CNS - Midbrain Cross Section.webp|360]]
 *Cross-section of midbrain at the superior colliculus level showing tectum, cerebral aqueduct, tegmentum (CN III, red nucleus, medial lemniscus), substantia nigra, and crus cerebri (First Aid 2025).*
 
+### Internal Cross-Sectional Levels of the Midbrain (Snell Ch. 5)
+
+| Structure / Zone | **1. Level of Inferior Colliculus** *(Lower Midbrain)* | **2. Level of Superior Colliculus** *(Upper Midbrain)* |
+| :--- | :--- | :--- |
+| **Tectum** | **Inferior colliculus** (auditory relay — receives **lateral lemniscus**) | **Superior colliculus** (visual reflexes) + **pretectal nucleus** (pupillary light reflex) |
+| **Cranial Nerve Nuclei** | ==**Trochlear nucleus (CN IV)**== *(axons curve dorsally, decussate in superior medullary velum, & exit dorsally)*; mesencephalic nucleus of CN V | ==**Oculomotor nucleus & Edinger-Westphal nucleus (CN III)**== *(axons pass ventrally through red nucleus to exit in interpeduncular fossa)*; mesencephalic V nucleus |
+| **Signature Tegmental Feature** | ==**Decussation of the superior cerebellar peduncles (SCP)**== in midline tegmentum | ==**Red nucleus**== (prominent round vascular nucleus; gives rise to crossed rubrospinal tract) + dorsal/ventral tegmental decussations |
+| **Ascending Lemnisci** | **Medial, spinal, trigeminal, AND lateral lemnisci** (all 4 present) | **Medial, spinal, & trigeminal lemnisci** *(lateral lemniscus already terminated in inferior colliculus)* |
+| **Ventral Structures** | **Substantia nigra** + **crus cerebri** (frontopontine, corticospinal/corticobulbar, temporopontine) | **Substantia nigra** + **crus cerebri** (same 1/5 – 3/5 – 1/5 arrangement) |
+
+### Midbrain Clinical Syndromes (Snell pp. 217–218)
+
+| Midbrain Lesion / Syndrome | Anatomical Structures Damaged | Hallmark Clinical Presentation |
+| :--- | :--- | :--- |
+| ==**Weber Syndrome**== *(Medial / Ventral Midbrain — PCA paramedian branch)* | **Crus cerebri** (corticospinal & corticobulbar fibers) + exiting **CN III rootlets** | - **Ipsilateral CN III palsy** ("down-and-out" eye, **ptosis**, **dilated fixed pupil**)<br/>- **Contralateral spastic hemiparesis** (lower face, tongue, arm & leg) |
+| ==**Benedikt Syndrome**== *(Midbrain Tegmentum — PCA paramedian branch)* | **Red nucleus** (cerebellothalamic fibers) + **medial lemniscus** + **CN III rootlets** *(crus cerebri spared)* | - **Ipsilateral CN III palsy**<br/>- **Contralateral ataxia, intention tremor, & choreoathetosis** (red nucleus/SCP)<br/>- **Contralateral loss of proprioception/vibration/fine touch** (medial lemniscus) |
+| ==**Cerebral Aqueduct Blockage & Parinaud Syndrome**== *(Dorsal Midbrain / Tectum)* | **Cerebral aqueduct** (narrowest ventricular channel — congenital stenosis or pineal/tectal tumor) + **superior colliculi & pretectal area** | - **Non-communicating (obstructive) hydrocephalus** (dilated lateral & 3rd ventricles; 4th ventricle normal)<br/>- **Parinaud (Dorsal Midbrain) Syndrome:** **Vertical upward gaze palsy**, **light-near dissociation** (pseudo-Argyll Robertson pupil), convergence-retraction nystagmus, & **lid retraction** (Collier's sign) |
+
 ---
 
 ## 3. Pons & Facial Colliculus
@@ -85,6 +105,28 @@ Transversely, a coronal line through the **cerebral aqueduct (of Sylvius)** divi
 ![[CNS - Pons Cross Section.webp|360]]
 *Cross-section of the pons showing the 4th ventricle, MLF, superior & middle cerebellar peduncles, CN V, medial lemniscus, and corticospinal bundles (First Aid 2025).*
 
+> [!note] Study Guide Typo Clarification (`CNS  ANS Module - AY2025.pdf`)
+> The AY2025 module PDF accidentally lists *"internal structure of pons at the level of inferior and superior colliculi"* under Pons. **Inferior and superior colliculi are Midbrain levels** (covered in §2 above); per *Snell's Clinical Neuroanatomy* (Ch. 5, pp. 206–209), the **Pons** is classically sectioned at the **Lower Pons (Facial Colliculus level)** and **Upper Pons (Trigeminal Nuclei level)** below.
+
+### Internal Cross-Sectional Levels of the Pons (Snell Ch. 5)
+
+| Feature | **1. Lower (Caudal) Pons — Facial Colliculus Level** | **2. Upper (Rostral) Pons — Trigeminal Nuclei Level** |
+| :--- | :--- | :--- |
+| **Cranial Nerve Nuclei** | **Abducens nucleus (CN VI)**, **facial motor nucleus (CN VII)** (+ internal genu looping over CN VI → **facial colliculus**), **vestibular & cochlear nuclei**, **spinal nucleus & tract of CN V** | **Motor nucleus of CN V** (medial) & **Principal (chief) sensory nucleus of CN V** (lateral) + mesencephalic V tract |
+| **Cerebellar Peduncles** | **Middle cerebellar peduncle (MCP)** & **inferior cerebellar peduncle (ICP)** | **Superior cerebellar peduncle (SCP)** (joined by anterior spinocerebellar tract) & **MCP** |
+| **Tegmental Tracts & Nuclei** | **Trapezoid body** & **superior olivary nucleus** (auditory relay), **MLF**, **medial lemniscus** (rotates horizontally), **spinal lemniscus** | **Lateral lemniscus** (well-formed laterally), **medial & spinal lemnisci**, **MLF**, **locus coeruleus** |
+| **Basis Pontis (Ventral)** | Pontine nuclei, transverse **pontocerebellar fibers**, & scattered **corticospinal / corticobulbar** bundles | Same massive **basis pontis** with basilar groove anteriorly |
+
+### Pontine Clinical Syndromes (Snell p. 216)
+
+| Pontine Syndrome | Vascular / Anatomical Site | Clinical Presentation |
+| :--- | :--- | :--- |
+| **Millard–Gubler Syndrome** *(Ventral Lower Pons)* | Paramedian / short circumferential basilar branches → **basis pontis (CST) + exiting CN VI & CN VII fibers** | **Ipsilateral CN VI palsy** (medial strabismus) + **ipsilateral LMN CN VII palsy** + **contralateral hemiparesis** |
+| **Foville Syndrome** *(Inferior Medial/Dorsal Pons)* | Lower pontine tegmentum + ventral pons → **PPRF (horizontal gaze center) + CN VI/VII + CST** | **Ipsilateral conjugate horizontal gaze palsy** (cannot look toward lesion) + **ipsilateral LMN CN VII palsy** + **contralateral hemiparesis** |
+| ==**Lateral Pontine Syndrome (AICA)**== | **Anterior Inferior Cerebellar Artery (AICA)** → lateral lower pontine tegmentum & MCP | **Ipsilateral LMN CN VII palsy**, **ipsilateral vertigo/nystagmus & sensorineural deafness** (CN VIII / labyrinthine artery), **ipsilateral facial pain/temp loss** (spinal V), **ipsilateral Horner's**, **ipsilateral ataxia** (MCP), & **contralateral body pain/temp loss** (STT) |
+| ==**Locked-In Syndrome**== | **Basilar artery thrombosis** destroying bilateral **ventral basis pontis** (CST + corticobulbar) while **sparing dorsal tegmentum / RAS & midbrain** | Complete **quadriplegia & anarthria/mutism** with ==**fully preserved consciousness, blinking, and vertical eye movements**== (CN III & midbrain tectum intact!) |
+| **Pontine Hemorrhage** | Hypertensive rupture of **paramedian basilar perforators** | Sudden deep **coma**, bilateral ==**pinpoint (1 mm) reactive pupils**== (descending sympathetics cut → unopposed parasympathetics), **quadriplegia / decerebrate posturing**, and **hyperpyrexia / poikilothermia** (hypothalamic disconnection) |
+
 ---
 
 ## 4. Medulla Oblongata: External & Internal Contents
@@ -95,16 +137,31 @@ Transversely, a coronal line through the **cerebral aqueduct (of Sylvius)** divi
   - **Lower (Closed) Medulla:** Posterior median sulcus flanked by **fasciculus & tubercle gracilis** (medial) and **fasciculus & tubercle cuneatus** (lateral); **obex** marks inferior angle of 4th ventricle.
   - **Upper (Open) Medulla:** Opens posteriorly to form the **lower triangular half of the rhomboid fossa (floor of 4th ventricle)**, bounded laterally by the **inferior cerebellar peduncles (restiform bodies)**.
 
-### Internal Contents at Three Classic Cross-Sectional Levels
+### Internal Contents at Four Classic Cross-Sectional Levels (Snell Ch. 5)
 
 | Level of Medulla | Defining Hallmark | Major Internal Contents |
 | :--- | :--- | :--- |
 | **1. Level of Pyramidal Decussation** *(Lowest closed medulla)* | **Motor decussation** (85–90% of corticospinal fibers cross → lateral corticospinal tract) | Fasciculus & nucleus gracilis/cuneatus, **spinal nucleus & tract of CN V**, central canal, lateral spinothalamic tract |
 | **2. Level of Sensory Decussation** *(Mid closed medulla)* | **Internal arcuate fibers** cross anteriorly to form **medial lemniscus** | Nucleus gracilis & cuneatus, **pyramids** anteriorly, **CN XII nucleus**, **nucleus tractus solitarius**, **spinal nucleus & tract of CN V** |
-| **3. Level of Olives (Open Medulla)** *(Upper medulla)* | Crumpled bag-like **inferior olivary nucleus**; cavity opens as **4th ventricle** | **CN XII nucleus** (medial), **dorsal motor nucleus of CN X**, **nucleus tractus solitarius (NTS)**, **vestibular & cochlear nuclei**, **nucleus ambiguus** (CN IX, X, XI), **inferior cerebellar peduncle**, **medial lemniscus**, **MLF**, **pyramids** |
+| **3. Level of Olives (Open Medulla)** *(Mid-upper medulla)* | Crumpled bag-like **inferior olivary nucleus**; cavity opens as **4th ventricle** | **CN XII nucleus** (medial), **dorsal motor nucleus of CN X**, **nucleus tractus solitarius (NTS)**, **medial & inferior vestibular nuclei**, **nucleus ambiguus** (CN IX, X, XI), **inferior cerebellar peduncle**, **medial lemniscus**, **MLF**, **pyramids**, **arcuate nuclei** |
+| **4. Level Just Inferior to the Pons** *(Most rostral medulla)* | **Lateral vestibular nucleus** replaces inferior vestibular nucleus; **cochlear nuclei** clearly visible | **Anterior & posterior cochlear nuclei** straddling the **inferior cerebellar peduncle (ICP)**, superior pole of **inferior olivary nucleus**, pyramids, medial lemniscus, spinal V, & 4th ventricle |
 
 ![[CNS - Medulla Cross Section.webp|360]]
 *Cross-section of the open medulla at the olivary level showing 4th ventricle, inferior olivary nucleus, CN IX/X/XII nuclei, spinal V nucleus, medial lemniscus, and pyramids (First Aid 2025).*
+
+### Medullary Vascular Syndromes & Raised Posterior Fossa Pressure (Snell pp. 215–216)
+
+| Syndrome | Occluded Artery | Damaged Structures | Hallmark Clinical Features |
+| :--- | :--- | :--- | :--- |
+| ==**Medial Medullary (Dejerine) Syndrome**== | **Anterior spinal artery (ASA)** / paramedian **vertebral** branch | 1. **Pyramid** (corticospinal tract)<br/>2. **Medial lemniscus**<br/>3. **CN XII rootlets / nucleus** | 1. **Contralateral spastic hemiparesis** (arm & leg; face spared)<br/>2. **Contralateral loss of vibration & proprioception**<br/>3. **Ipsilateral LMN tongue paralysis** (tongue deviates **toward** lesion on protrusion) |
+| ==**Lateral Medullary (Wallenberg) Syndrome**== | **PICA** *(or vertebral artery)* | 1. **Nucleus ambiguus** (CN IX/X)<br/>2. **Spinal nucleus & tract of CN V**<br/>3. **Lateral spinothalamic tract**<br/>4. **Vestibular nuclei**<br/>5. **Inferior cerebellar peduncle (ICP)**<br/>6. **Descending sympathetic fibers** | 1. **Dysphagia, hoarseness, dysarthria, & absent ipsilateral gag reflex** *(distinguishes from AICA!)*<br/>2. **Ipsilateral facial** pain & temperature loss<br/>3. **Contralateral body** pain & temperature loss<br/>4. **Vertigo, nausea, vomiting, & nystagmus**<br/>5. **Ipsilateral limb/gait ataxia**<br/>6. **Ipsilateral Horner's syndrome** |
+
+![[CNS - Medullary Syndromes (Wallenberg and Medial).webp|420]]
+*Cross-sections of the open medulla at the inferior olivary level comparing the vascular infarct territories of **Lateral Medullary Syndrome of Wallenberg** (PICA, Fig. 5-31) and **Medial Medullary Syndrome** (vertebral/ASA, Fig. 5-32) (Snell's Clinical Neuroanatomy).*
+
+> [!danger] Raised Pressure in the Posterior Cranial Fossa — Tonsillar Herniation ("Coning")
+> Because the medulla lies directly above the rigid **foramen magnum** beneath the **tentorium cerebelli**, a posterior fossa space-occupying lesion (tumor, hemorrhage, abscess) forces the **cerebellar tonsils and medulla downward through the foramen magnum ("coning")**, causing headache, neck stiffness, traction paralysis of **CN IX–XII**, and compression/ischemia of medullary **respiratory and vasomotor centers** → **sudden cardiorespiratory arrest**!
+> - **Critical Clinical Rule:** **Lumbar puncture is strictly CONTRAINDICATED in raised intracranial pressure** because sudden CSF withdrawal creates a pressure gradient that precipitates fatal tonsillar herniation!
 
 ---
 
@@ -189,3 +246,8 @@ Embryologically, the **sulcus limitans** organizes brainstem nuclei from **media
 > 7. **Name the four nuclei associated with the facial nerve (CN VII) and glossopharyngeal nerve (CN IX).**
 >    - **CN VII:** Facial motor nucleus (pons), superior salivatory/lacrimal nucleus (pons), nucleus tractus solitarius (taste), spinal nucleus of CN V (ear skin).
 >    - **CN IX:** Nucleus ambiguus (stylopharyngeus), inferior salivatory nucleus (parotid), nucleus tractus solitarius (posterior 1/3 tongue taste/sensation & carotid body/sinus), spinal nucleus of CN V (ear skin).
+> 8. **Contrast Weber vs. Benedikt syndrome, and Medial vs. Lateral Medullary (Wallenberg) syndrome.**
+>    - **Weber** (crus cerebri + CN III) → ipsi CN III palsy + contra hemiparesis; **Benedikt** (red nucleus + medial lemniscus + CN III) → ipsi CN III palsy + contra ataxia/tremor + contra proprioception loss.
+>    - **Medial Medullary** (ASA/vertebral) → contra hemiparesis + contra DCML loss + ipsi CN XII palsy; **Lateral Medullary / Wallenberg** (PICA) → dysphagia/hoarseness (nucleus ambiguus) + ipsi facial & contra body pain/temp loss + vertigo + ipsi ataxia + ipsi Horner's.
+> 9. **Why is lumbar puncture contraindicated in a patient with a posterior cranial fossa tumor?**
+>    Sudden CSF withdrawal below the foramen magnum precipitates downward **cerebellar tonsillar herniation ("coning")**, compressing the medullary cardiorespiratory centers and causing sudden death.

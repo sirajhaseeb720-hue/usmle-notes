@@ -13,6 +13,7 @@ tags:
   - embryology/cns
   - viva
 sources:
+  - CNS  ANS Module - AY2025.pdf (Block B — Development of Spinal Cord I & II)
   - Important Viva Questions (2nd Year MBBS — Anatomy: Embryology)
   - Snell's Clinical Neuroanatomy (Ch. 18, pp. 516–534)
   - Langman Medical Embryology (14th Ed, Ch. 18, pp. 332–352, 368)
@@ -21,14 +22,15 @@ connections:
   - "related | Basal Ganglia and Diencephalon | Diencephalon forms thalamus, hypothalamus, epithalamus, and posterior pituitary"
   - "related | Ventricles, CSF Circulation and Hydrocephalus | Tethered cord in meningomyelocele causes Chiari II and hydrocephalus"
   - "related | Neuron, Ganglia and Autonomic Nervous System | Neural crest forms dorsal root and autonomic ganglia"
+  - "related | Neurons, Neuroglia, Myelination and Nerve Injury | Schwann vs oligodendrocyte myelination and neuroglial structure"
   - "disease | Spina Bifida | Failure of caudal neural tube or vertebral arch closure prevented by folic acid"
   - "disease | Anencephaly | Failure of anterior neuropore closure on day 25 causing absent forebrain"
 publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers **spinal cord embryological development (neurulation, histological layers, alar/basal plates, positional ascent)**, **spinal cord & neural tube defects (spina bifida spectrum, rachischisis, anencephaly) with prenatal diagnosis, prevention, and treatment**, and **diencephalon derivatives** (including the dual embryological origin of the pituitary gland).
-> The **spinal cord** differentiates into **dorsal sensory alar plates** and **ventral motor basal plates** separated by the **sulcus limitans**; **50–70% of neural tube defects** are preventable with **400 µg/day folic acid**; and the **diencephalon** (roof + alar plates only) gives rise to the **thalamus, hypothalamus, epithalamus/pineal gland, retina/optic nerve, and posterior pituitary (neurohypophysis)**.
+> Covers **CNS & ANS Module (Block B: Embryology of Spinal Cord I & II)** and **Viva Questions**: **spinal cord embryological development** (neurulation, histological layers, alar/basal plates, **differentiation of spinal nerves & glial cells**, **intrauterine/postnatal myelination timeline**, and positional ascent), **spinal cord & neural tube defects (spina bifida spectrum, rachischisis, anencephaly)** with prenatal diagnosis, prevention, and treatment, and **diencephalon derivatives** (including the dual embryological origin of the pituitary gland).
+> The **spinal cord** differentiates into **dorsal sensory alar plates** and **ventral motor basal plates** separated by the **sulcus limitans**; myelination begins in the **4th fetal month** (motor roots before sensory roots; corticospinal tract finishes postnatally at ~1–2 years); **50–70% of NTDs** are preventable with **400 µg/day folic acid**; and the **diencephalon** gives rise to the **thalamus, hypothalamus, epithalamus/pineal, retina/CN II, and posterior pituitary**.
 
 ---
 
@@ -72,6 +74,36 @@ flowchart TD
 - **3rd Fetal Month:** Spinal cord extends the **entire length** of the vertebral canal; spinal nerves exit horizontally.
 - **5th Fetal Month → Birth:** The **vertebral column and dura mater grow much faster than the neural tube** → lower end of spinal cord shifts relatively upward to **L3 at birth** and ==**L1–L2 (lower border of L1) in adults**==!
 - Lower lumbosacral roots elongate obliquely downward inside the dural sac (which remains anchored at **S2**) to form the **cauda equina**, anchored inferiorly by the pial **filum terminale**.
+
+### D. Differentiation of Spinal Nerves & Glial Cells (Langman pp. 337–339)
+
+#### 1. Neuroblast Maturation & Spinal Nerve Formation (Starts Week 4)
+- **Neuroblast Stages:** Neuroepithelial stem cells differentiate into **apolar neuroblasts** → **bipolar neuroblasts** → **multipolar neuroblasts** (mature neurons; once formed, neuroblasts **lose the ability to divide**).
+- **Ventral Motor Root:** Beginning in the **4th week**, axons of **basal plate** neuroblasts (ventral horn) break through the marginal zone and emerge ventrally as the **ventral motor root** supplying skeletal muscles.
+- **Dorsal Sensory Root & DRG:** **Neural crest cells** migrate laterally to form the **dorsal root ganglia (DRG)**. Their neuroblasts develop two processes:
+  - **Central processes** penetrate the dorsal neural tube (terminating in the **dorsal horn / alar plate** or ascending in the marginal layer) → **dorsal sensory root**.
+  - **Peripheral processes** join the outgrowing ventral motor root → form the **mixed spinal nerve trunk**, which almost immediately splits into:
+    - **Dorsal primary ramus** → epaxial back muscles, vertebral joints, and dorsal skin.
+    - **Ventral primary ramus** → limbs and ventrolateral body wall (forms nerve plexuses).
+
+#### 2. Embryological Origins of Glial (Supporting) Cells
+
+| Glial Cell Type | Embryological Origin | Location & Developmental Role |
+| :--- | :--- | :--- |
+| **Radial Glia, Protoplasmic & Fibrous (Fibrillar) Astrocytes** | **Neuroectoderm** *(neuroepithelial **glioblasts**, formed after neuroblast production ceases)* | Migrate into mantle (protoplasmic) & marginal (fibrous) layers; structural/metabolic support & blood-brain barrier |
+| **Oligodendrocytes** | **Neuroectoderm** *(neuroepithelial **glioblasts**)* | Migrate primarily into **marginal layer (white matter)**; form CNS myelin sheaths (1 cell myelinates up to **50 axons**) |
+| **Ependymal Cells** | **Neuroectoderm** *(final differentiation of neuroepithelial layer)* | Line the **central canal** of the spinal cord & ventricular cavities |
+| ==**Microglia**== *(Classic Exam Trap!)* | ==**MESODERM**== *(vascular mesenchyme / bone marrow monocytes)* | Invade CNS **alongside ingrowing blood vessels during the second half of gestation**; resident CNS phagocytes |
+| **Schwann Cells & Satellite Cells** | **Neural Crest** *(ectoderm)* | PNS glial cells — Schwann cells myelinate peripheral axons (1 cell = 1 axon segment); satellite cells surround DRG/autonomic somata |
+
+### E. Intrauterine & Postnatal Myelination Timeline (Langman p. 339)
+- **Fundamental Principle:** Nerve fibers myelinate **in the approximate sequence in which they begin to function**.
+- **Peripheral Nerves (PNS — Schwann Cells):**
+  - Myelination begins during the ==**4th month of intrauterine life**==.
+  - ==**Motor roots myelinate BEFORE sensory roots!**== (Each Schwann cell wraps a single peripheral axon to form both the myelin sheath and outer neurilemma.)
+- **Spinal Cord & CNS Tracts (Oligodendrocytes):**
+  - Myelination begins in the ==**4th fetal month**== (starting in cervical segments and progressing caudally) and **continues postnatally**.
+  - **High-Yield Clinical Correlation:** Descending motor fibers of the **corticospinal (pyramidal) tract** do **NOT** finish myelinating until ==**1–2 years of postnatal life**== *(Langman: first year of postnatal life, full maturation by ~2 years)* — explaining why healthy infants exhibit a **physiological extensor plantar response (Babinski sign)** until corticospinal myelination completes!
 
 ---
 
@@ -150,3 +182,7 @@ The **diencephalon** arises from the posterior subdivision of the **prosencephal
 >    **Thalamus**, **hypothalamus** (including mammillary bodies), **epithalamus (pineal gland & habenula)**, **subthalamus**, **choroid plexus of 3rd ventricle**, **retina & optic nerve (CN II)**, **posterior pituitary (neurohypophysis)**, and **3rd ventricle** (cavity).
 > 6. **Contrast the embryological origin of the anterior vs. posterior pituitary gland.**
 >    **Anterior pituitary (adenohypophysis):** **Rathke's pouch** (oral **surface ectoderm**). **Posterior pituitary (neurohypophysis):** **Infundibulum** (downward outgrowth of **diencephalon / neuroectoderm**).
+> 7. **Which single CNS glial cell is NOT derived from neuroectoderm, and when does it enter the CNS?**
+>    **Microglia** — derived from **vascular mesenchyme (mesoderm / bone marrow monocytes)** entering the CNS with blood vessels during the **second half of gestation**.
+> 8. **When does myelination begin, which spinal roots myelinate first, and why do infants have a physiological Babinski sign?**
+>    Myelination begins in the **4th fetal month** (Schwann cells in PNS; oligodendrocytes in CNS), with **motor roots myelinating before sensory roots**. The **corticospinal tract** does not complete myelination until **~1–2 years postnatally**, explaining the physiological Babinski sign in infants.

@@ -14,27 +14,55 @@ tags:
   - anatomy/neurovasculature
   - viva
 sources:
+  - CNS  ANS Module - AY2025.pdf (Block C — Blood Supply of Brainstem and Spinal Cord)
   - Important Viva Questions (2nd Year MBBS — Anatomy: Neuroanatomy)
-  - Snell's Clinical Neuroanatomy (Ch. 17, pp. 492–515)
+  - Snell's Clinical Neuroanatomy (Ch. 17, pp. 464–480 [PDF 492–515])
   - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1561–1567, 1640–1642)
   - First Aid 2025 (Neurology, pp. 535, 547–551)
 connections:
   - "prerequisite | Foramen Magnum and Jugular Foramen | Vertebral arteries enter posterior fossa via foramen magnum"
+  - "prerequisite | External and Internal Carotid Arteries | Cervical course and four segments of internal carotid artery"
   - "related | Cerebrum, White Matter and Limbic System | Cortical homunculus and language areas explain ACA/MCA/PCA strokes"
   - "related | Brainstem and Cranial Nerve Nuclei | Basilar branches supply pons; vertebral/PICA supply medulla"
+  - "related | Spinal Cord, Cauda Equina and Tracts | Anterior spinal artery supplies anterior two-thirds of cord"
   - "related | Cerebellum | Supplied by SCA, AICA, and PICA from vertebrobasilar system"
-  - "related | Meninges and Dural Venous Sinuses | Circle of Willis lies in subarachnoid interpeduncular cistern"
+  - "related | Meninges and Dural Venous Sinuses | Circle of Willis lies in cistern; cerebral veins drain to sinuses"
   - "disease | Lateral Medullary Syndrome | PICA occlusion causing dysphagia, Horner syndrome, and crossed pain loss"
 publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers the **Circle of Willis (formation, anastomosis, and aneurysms)**, **blood supply of the cerebral cortex (superolateral, medial, and inferior surfaces — emphasizing the medial surface)**, **anterior and middle cerebral artery lesions**, **blood supply of the pons**, and **blood supply of the cerebellum**.
-> The brain receives blood from **two internal carotid arteries** (anterior circulation) and **two vertebral arteries → basilar artery** (posterior circulation) anastomosing in the **Circle of Willis**; the **medial surface of the cerebrum** is supplied anteriorly (2/3) by the **ACA** and posteriorly (1/3) by the **PCA**, the **pons** exclusively by the **basilar artery**, and the **cerebellum** by **SCA, AICA, and PICA**.
+> Covers **CNS & ANS Module (Block C: Blood Supply of Brainstem and Spinal Cord)** and **Viva Questions**: **course & branches of the internal carotid, vertebral, and basilar arteries**; **Circle of Willis**; **blood supply of the cerebral cortex (including medial surface) & ACA/MCA/PCA lesions**; **blood supply of the pons & cerebellum**; **venous drainage of the brain, brainstem, and spinal cord (including Batson's plexus)**; and **arterial supply of the spinal cord (ASA, PSAs, Artery of Adamkiewicz) & Anterior Spinal Artery Syndrome**.
+> The brain receives blood from **two internal carotid arteries** (anterior circulation) and **two vertebral arteries → basilar artery** (posterior circulation) anastomosing in the **Circle of Willis**; the **anterior 2/3 of the spinal cord** is supplied by the single **anterior spinal artery** reinforced by the **Great Anterior Radicular Artery of Adamkiewicz (left T9–T12)**, whereas the **posterior 1/3 (dorsal columns)** is supplied by **two posterior spinal arteries**.
 
 ---
 
-## 1. Circle of Willis (Circulus Arteriosus)
+## 1. Major Arterial Inflow: ICA, Vertebral & Basilar Arteries
+
+### A. Internal Carotid Artery (ICA) — Anterior Circulation
+*(See [[External and Internal Carotid Arteries]] for detailed cervical relations.)*
+- **Origin:** Bifurcation of the common carotid artery at the upper border of the thyroid cartilage (C3–C4), displaying the dilated baroreceptor **carotid sinus** at its origin.
+- **Four Anatomical Parts:**
+  1. **Cervical part:** Ascends in the carotid sheath (**gives NO branches in the neck**).
+  2. **Petrous part:** Enters the skull via the **carotid canal** of the petrous temporal bone (caroticotympanic & pterygoid branches).
+  3. **Cavernous part:** Traverses the **cavernous sinus** forming an S-shaped curve (**carotid siphon**), closely related to **CN VI** (hypophyseal, meningeal, trigeminal branches).
+  4. **Cerebral (Supraclinoid) part:** Pierces roof of cavernous sinus medial to anterior clinoid process → enters subarachnoid space and gives its **5 major intracranial branches**:
+     - **Ophthalmic artery** (orbit & retina — ICA emboli cause ipsilateral transient monocular blindness / *amaurosis fugax*)
+     - **Posterior communicating artery (PCom)**
+     - **Anterior choroidal artery** (choroid plexus of lateral ventricle, optic tract, internal capsule)
+     - **Anterior cerebral artery (ACA)** *(terminal)*
+     - **Middle cerebral artery (MCA)** *(larger terminal branch)*
+
+### B. Vertebral Artery & Basilar Artery — Posterior Circulation
+
+| Artery | Course / Parts | Major Intracranial Branches |
+| :--- | :--- | :--- |
+| **Vertebral Artery** *(arises from 1st part of subclavian artery)* | **4 Parts:**<br/>1. **Prevertebral (V1):** Subclavian → C6 transverse foramen<br/>2. **Foraminal / Cervical (V2):** Ascends through **foramina transversaria of C6–C1**<br/>3. **Suboccipital / Atlantic (V3):** Winds behind lateral mass & grooves posterior arch of **atlas (C1)** in suboccipital triangle<br/>4. **Intracranial (V4):** Pierces posterior atlanto-occipital membrane & dura → enters **foramen magnum** → ascends anterolaterally on medulla to unite at **lower border of pons** | 1. **Meningeal branches** (posterior fossa dura)<br/>2. **Posterior spinal artery** *(or from PICA)*<br/>3. **Anterior spinal artery** *(two branches unite in midline)*<br/>4. ==**Posterior inferior cerebellar artery (PICA)**== *(largest branch — lateral medulla & inferior cerebellum)*<br/>5. **Medullary (paramedian) branches** |
+| **Basilar Artery** *(union of right & left vertebral arteries)* | Ascends in the midline **basilar groove** on the anterior surface of the pons; terminates at the **upper border of the pons** by dividing into the two **posterior cerebral arteries (PCAs)** | 1. **Pontine branches** (paramedian & short circumferential)<br/>2. **Labyrinthine (internal auditory) artery** *(often from AICA → internal acoustic meatus to inner ear)*<br/>3. **Anterior inferior cerebellar artery (AICA)**<br/>4. **Superior cerebellar artery (SCA)**<br/>5. **Posterior cerebral arteries (PCAs)** *(terminal bifurcation)* |
+
+---
+
+## 2. Circle of Willis (Circulus Arteriosus)
 
 - **Location:** Hexagonal arterial ring lying in the **interpeduncular cistern** (subarachnoid space) at the base of the brain, encircling the **optic chiasm, infundibulum (pituitary stalk), and sella turcica**.
 - **Anastomosis:** Links the **right and left internal carotid arteries** (anterior circulation) with each other AND with the **vertebrobasilar system** (posterior circulation).
@@ -80,7 +108,7 @@ flowchart TD
 
 ---
 
-## 2. Blood Supply of the Cerebral Cortex (Including Medial Surface!)
+## 3. Blood Supply of the Cerebral Cortex (Including Medial Surface!)
 
 ### Regional Cortical Territories
 
@@ -97,7 +125,7 @@ flowchart TD
 
 ---
 
-## 3. Anterior & Middle Cerebral Artery Lesions (Plus PCA)
+## 4. Anterior & Middle Cerebral Artery Lesions (Plus PCA)
 
 | Occluded Artery | Cortical / Deep Territory Lost | Classic Clinical Deficit |
 | :--- | :--- | :--- |
@@ -107,7 +135,7 @@ flowchart TD
 
 ---
 
-## 4. Blood Supply of the Pons
+## 5. Blood Supply of the Pons
 
 The **pons** is supplied **exclusively by branches of the BASILAR ARTERY** (which ascends in the midline basilar sulcus on the ventral surface of the pons):
 
@@ -119,7 +147,7 @@ The **pons** is supplied **exclusively by branches of the BASILAR ARTERY** (whic
 
 ---
 
-## 5. Blood Supply of the Cerebellum
+## 6. Blood Supply of the Cerebellum
 
 The **cerebellum** is supplied by **THREE paired arteries** originating from the **vertebrobasilar system**:
 
@@ -135,7 +163,55 @@ The **cerebellum** is supplied by **THREE paired arteries** originating from the
 
 ---
 
-## 6. High-Yield Viva Questions
+## 7. Venous Drainage of the Brain, Brainstem & Spinal Cord (Snell pp. 469–472)
+
+Cerebral and spinal veins have **very thin, non-muscular walls and NO valves**; intracranial veins lie in the subarachnoid space and pierce the arachnoid and meningeal dura to empty into the **dural venous sinuses** *(see [[Meninges and Dural Venous Sinuses]])*.
+
+### A. Cerebral & Brainstem Venous Drainage
+
+| Region / Group | Key Veins | Drainage Destination |
+| :--- | :--- | :--- |
+| **Superficial (External) Cerebral Veins** | - **Superior cerebral veins** (superolateral/medial cortex; bridge subarachnoid/subdural space — rupture → **subdural hematoma**)<br/>- **Superficial middle cerebral vein** (lateral sulcus; linked to SSS by **superior anastomotic vein of Trolard** & to transverse sinus by **inferior anastomotic vein of Labbé**) | **Superior sagittal sinus** (superior cerebral)<br/>**Cavernous sinus** (superficial middle cerebral) |
+| **Deep Cerebral Veins** | - **Two Internal Cerebral Veins** (formed by union of **thalamostriate + choroid veins** at interventricular foramen; run in tela choroidea of 3rd ventricle)<br/>- **Basal Vein (of Rosenthal)** (deep middle cerebral + anterior cerebral + striate veins) | Both unite beneath splenium of corpus callosum → ==**Great Cerebral Vein (of Galen)**== → ==**Straight Sinus**== |
+| **Midbrain Veins** | Mesencephalic veins | **Basal vein (of Rosenthal)** or **Great cerebral vein (of Galen)** |
+| **Pontine Veins** | Anterior/lateral pontine veins | **Basal vein**, cerebellar veins, or **superior/inferior petrosal sinuses** |
+| **Medullary Veins** | Anterior/posterior medullary veins | **Spinal veins** & adjacent **occipital / inferior petrosal / sigmoid sinuses** |
+| **Cerebellar Veins** | Superior & inferior cerebellar veins | **Great cerebral vein (of Galen)** or adjacent transverse/petrosal/straight sinuses |
+
+### B. Spinal Cord Veins & Internal Vertebral Venous Plexus (of Batson)
+- **Six Tortuous Longitudinal Venous Channels** lie on the pial surface of the spinal cord (anterior median, posterior median, and paired anterolateral & posterolateral veins), communicating freely superiorly with intracranial veins and dural sinuses.
+- They drain segmentally via **radicular veins** into the ==**Internal Vertebral Venous Plexus (Batson's Plexus)**== located in the **epidural space** (which in turn communicates with external vertebral plexuses and segmental thoracic/abdominal/pelvic veins).
+- **High-Yield Clinical Significance (Batson's Plexus):** Because Batson's plexus is **VALVELESS**, surges in intra-abdominal or intrathoracic pressure (coughing, straining) reverse venous flow, creating a direct route for **metastatic spread of pelvic/thoracic malignancies (especially prostate, breast, lung, and thyroid carcinomas)** and pelvic infections directly into the **vertebral bodies and cranial cavity**!
+
+---
+
+## 8. Arterial Supply of the Spinal Cord & Spinal Cord Ischemia (Snell pp. 471–472, 479)
+
+The spinal cord has a surprisingly tenuous longitudinal blood supply reinforced by segmental radicular arteries:
+
+| Longitudinal Spinal Artery | Origin & Course | Spinal Cord Territory Supplied |
+| :--- | :--- | :--- |
+| ==**1 Anterior Spinal Artery (ASA)**== | Formed by union of **two branches from the vertebral arteries**; descends singly in the **anterior median fissure** along the entire cord | ==**Anterior 2/3 of spinal cord**== (anterior gray horns, central gray, anterior white columns, and anterior/lateral funiculi — **corticospinal & spinothalamic tracts**) |
+| ==**2 Posterior Spinal Arteries (PSAs)**== | Arise from **vertebral arteries** (or **PICA**); descend as paired plexiform vessels along the **posterolateral sulci** (near dorsal root entry) | ==**Posterior 1/3 of spinal cord**== (**posterior white columns [fasciculus gracilis & cuneatus]** and tips of dorsal horns) |
+
+- **Segmental Reinforcing Feeders & Artery of Adamkiewicz:**
+  - At intervertebral foramina, **segmental spinal arteries** (from deep cervical, **posterior intercostal**, and **lumbar** branches of the aorta) give off anterior and posterior **radicular arteries** accompanying nerve roots.
+  - Most critical feeder: ==**Great Anterior Radicular (Medullary) Artery of Adamkiewicz**== — a single large unilateral artery arising from the lower thoracic or upper lumbar aorta (typically ==**left side, T9–T12**==) that serves as the **major blood supply to the lower 2/3 of the spinal cord**!
+  - **Watershed Ischemic Zones (Snell p. 479):** Segments ==**T4**== and ==**L1**== have the narrowest ASA diameter and poorest collateral supply — making them acutely vulnerable during **thoracic aortic dissection**, **abdominal aortic aneurysm (AAA) repair/clamping**, or severe hypotension!
+
+![[CNS - Spinal Cord Arterial Supply.webp|420]]
+*Arterial blood supply of the spinal cord showing the single anterior spinal artery (anterior 2/3), paired posterior spinal arteries (posterior 1/3), and reinforcing segmental/radicular arteries (Snell's Clinical Neuroanatomy Fig. 17-7).*
+
+> [!warning] Anterior Spinal Artery (ASA) Syndrome (High-Yield Exam & Clinical Classic!)
+> Occlusion of the **ASA** or damage to the **Artery of Adamkiewicz** (e.g., aortic aneurysm surgery, aortic dissection, severe hypotension) infarcts the **anterior 2/3 of the spinal cord**, producing:
+> 1. **Bilateral spastic paralysis (paraplegia)** below the lesion (bilateral **corticospinal tracts**) + **bilateral LMN flaccid paralysis** at the exact lesion level (anterior gray horns).
+> 2. **Bilateral loss of pain & temperature** below the lesion (bilateral **spinothalamic tracts**).
+> 3. **Loss of bladder & bowel control** (descending autonomic tracts).
+> 4. ==**PRESERVED vibration, proprioception, & discriminative touch**== *(posterior white columns are spared because they are supplied by the intact **posterior spinal arteries**!)*.
+
+---
+
+## 9. High-Yield Viva Questions
 
 > [!question] Rapid-Fire Table Viva Q&A
 > 1. **Which arteries form the Circle of Willis, and is the MCA part of the ring?**
@@ -151,3 +227,11 @@ The **cerebellum** is supplied by **THREE paired arteries** originating from the
 >    **SCA** (from upper basilar artery), **AICA** (from lower basilar artery), and **PICA** (from the **vertebral artery** — *not* the basilar!).
 > 6. **Why does a PCA stroke spare central (macular) vision?**
 >    Because the **occipital pole (macular visual cortex)** receives **dual arterial blood supply** from both the **PCA** and collateral branches of the **MCA**.
+> 7. **What are the four parts of the vertebral artery, and which cervical foramina does it traverse?**
+>    **Prevertebral (V1)**, **Foraminal (V2 — transverse foramina of C6–C1, NOT C7!)**, **Suboccipital/Atlantic (V3)**, and **Intracranial (V4 — enters foramen magnum)**.
+> 8. **What is the Great Cerebral Vein of Galen formed by, and where does it drain?**
+>    Formed beneath the splenium by union of the **two internal cerebral veins** (and joined by the **basal veins of Rosenthal**); it drains into the **straight sinus**.
+> 9. **Why does prostate carcinoma frequently metastasize to the lumbar spine and skull?**
+>    Pelvic veins communicate directly with the **valveless internal vertebral venous plexus (of Batson)**, allowing retrograde hematogenous tumor spread during rises in intra-abdominal pressure.
+> 10. **Which sensory modalities are SPARED in Anterior Spinal Artery Syndrome, and which feeder artery supplies the lower 2/3 of the spinal cord?**
+>     **Vibration, conscious proprioception, and fine touch are SPARED** (dorsal columns supplied by the two posterior spinal arteries). The **Great Anterior Radicular Artery of Adamkiewicz** (typically left T9–T12) is the key feeder to the lower 2/3 of the cord.
