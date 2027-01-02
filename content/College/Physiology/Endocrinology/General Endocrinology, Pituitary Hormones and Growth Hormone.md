@@ -100,15 +100,15 @@ Hormones initiate cellular responses through two broad receptor mechanisms:
 
 ```mermaid
 flowchart LR
-    H["Hormone"] --> W["Water-Soluble<br>(Peptides, Catecholamines)"]
-    H --> L["Lipid-Soluble<br>(Steroids, Thyroid, Vit D)"]
+    H["Hormone"] --> W["Water-Soluble (Peptides, Catecholamines)"]
+    H --> L["Lipid-Soluble (Steroids, Thyroid, Vit D)"]
 
-    W --> M1["GPCR: Gs / Gi<br>(Adenylyl Cyclase -> cAMP -> PKA)"]
-    W --> M2["GPCR: Gq<br>(PLC -> IP3/Ca2+ & DAG -> PKC)"]
-    W --> M3["Enzyme-Linked Receptors<br>(RTK: Insulin; JAK2-STAT: GH/PRL)"]
+    W --> M1["GPCR Gs / Gi: Adenylyl Cyclase -> cAMP -> PKA"]
+    W --> M2["GPCR Gq: PLC -> IP3 / Ca2+ and DAG -> PKC"]
+    W --> M3["Enzyme-Linked: RTK (Insulin) and JAK2-STAT (GH, PRL)"]
 
-    L --> C["Cytoplasmic Receptor<br>(Steroid Hormones: Cortisol, Aldosterone, Sex Steroids)"]
-    L --> N["Nuclear Receptor<br>(Thyroid Hormones T3/T4 on DNA-bound TR-RXR)"]
+    L --> C["Cytoplasmic Receptor (Steroids: Cortisol, Aldosterone, Sex Steroids)"]
+    L --> N["Nuclear Receptor (Thyroid T3/T4 on DNA-bound TR-RXR)"]
 
     C --> HRE["Translocate to Nucleus -> Bind HRE on DNA"]
     N --> HRE
