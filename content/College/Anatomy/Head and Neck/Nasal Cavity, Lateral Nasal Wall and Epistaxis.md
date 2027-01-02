@@ -13,11 +13,13 @@ tags:
   - anatomy/nasal-cavity
   - viva
 sources:
+  - Head  Neck Module - AY2025.pdf (Block E — Gross Anatomy of Nose & Epistaxis, p. 19)
   - Important Viva Questions (2nd Year MBBS — Anatomy: Head & Neck)
-  - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1764–1775)
+  - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1763–1775)
 connections:
   - "prerequisite | Skull, Cranial Cavity and Cranial Fossae | Ethmoid cribriform plate forms roof of nasal cavity"
   - "prerequisite | Pterygopalatine and Infratemporal Fossae | Sphenopalatine artery and CN V2 enter via sphenopalatine foramen"
+  - "related | Paranasal Sinuses and Sinusitis | Sinuses drain directly into nasal meati and sphenoethmoidal recess"
   - "related | Trigeminal Nerve (CN V) | V1 anterior ethmoidal and V2 branches supply general sensation"
   - "related | External and Internal Carotid Arteries | Dual ICA-ECA anastomosis creates Kiesselbach's plexus on septum"
   - "related | Nasopharynx, Oropharynx and Palatine Tonsil | Choanae connect posterior nasal cavity directly into nasopharynx"
@@ -27,12 +29,24 @@ publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers the **walls of the nasal cavity**, **lateral nasal wall** (bones, 3 conchae, sphenoethmoidal recess, 3 meati, and **exact drainage openings of all paranasal sinuses & nasolacrimal duct**), **complete nerve supply** (olfactory, general sensory, autonomic), and **arterial supply with epistaxis** (**Little's area / Kiesselbach's plexus** vs. posterior **Woodruff's plexus**).
+> Covers the **gross features of the external nose (osteocartilaginous framework, vessels & nerves)**, **walls of the nasal cavity**, **lateral nasal wall** (bones, 3 conchae, sphenoethmoidal recess, 3 meati, and **exact drainage openings of all paranasal sinuses & nasolacrimal duct**), **complete nerve supply** (olfactory, general sensory, autonomic), and **arterial supply with epistaxis** (**Little's area / Kiesselbach's plexus** vs. posterior **Woodruff's plexus**) (Head & Neck Module Block E, p. 19; Snell Ch. 12, pp. 1763–1775).
 > High-yield viva rule: **Sphenoid → sphenoethmoidal recess**; **posterior ethmoidal → superior meatus**; **frontal, maxillary, anterior & middle ethmoidal → middle meatus**; **nasolacrimal duct → inferior meatus**.
 
 ---
 
-## 1. Boundaries & Walls of the Nasal Cavity
+## 1. External Nose & Boundaries of the Nasal Cavity
+
+### A. Gross Features of the External Nose
+The external nose is a pyramidal osteocartilaginous projection presenting a **root (nasion)** at the forehead, **dorsum (bridge)**, **apex (tip)**, rounded mobile **alae (ala nasi)** laterally, and a midline **columella** separating the two elliptical **anterior nares (nostrils)**. Its overlying facial muscles (**nasalis**, dilator naris, levator labii superioris alaeque nasi) are innervated by **CN VII**.
+
+| Component | Exact Anatomical Structures | High-Yield Viva & Clinical Notes |
+| :--- | :--- | :--- |
+| **Bony Framework** *(Upper ⅓)* | - Paired **nasal bones**<br/>- **Frontal processes of maxillae**<br/>- **Nasal part (spine) of frontal bone** | Rigid upper bridge — most commonly fractured facial bone in blunt trauma |
+| **Cartilaginous Framework** *(Lower ⅔ — Hyaline)* | - Midline **septal (quadrangular) cartilage**<br/>- Paired **lateral nasal cartilages**<br/>- Paired **major alar cartilages** *(medial crus in columella + lateral crus shaping nostrils)*<br/>- **Minor alar cartilages** & **fibrofatty alar tissue** | Flexible lower nose; pinching the soft cartilaginous alae compresses Little's area during anterior epistaxis |
+| **Arterial Supply** | - **Dorsal nasal artery** *(ophthalmic ← **ICA**)*<br/>- **Lateral nasal & septal branches** *(facial ← **ECA**)*<br/>- Nasal branches of **infraorbital artery** *(maxillary ← **ECA**)* | Rich **ICA–ECA** cutaneous anastomosis over nasal bridge and dorsum |
+| **Sensory Innervation** | - ==**Infratrochlear** & **external nasal** nerves== *(from nasociliary → **CN V₁**)* → root, bridge, dorsum & tip<br/>- ==**Infraorbital nerve (CN V₂)**== → lateral sides & **alae** | **Hutchinson's sign** (vesicles on nasal tip via external nasal branch of CN V₁) warns of ocular herpes zoster! |
+
+### B. Boundaries & Walls of the Nasal Cavity
 
 The nasal cavity extends from the **nostrils (anterior nares)** anteriorly to the **posterior nasal apertures (choanae)** posteriorly, where it communicates with the nasopharynx. Just inside the nostril lies the skin-lined **vestibule** (with coarse hairs/vibrissae), and immediately above it sits the **atrium of the middle meatus**.
 
@@ -79,7 +93,7 @@ flowchart LR
 ```
 
 > [!tip] Viva Pearl — Why Does Maxillary Sinusitis Drain Poorly?
-> The **maxillary sinus ostium** opens high up near the roof of the sinus into the **hiatus semilunaris** of the middle meatus, so mucus cannot drain by gravity when upright and depends entirely on **mucociliary clearance**. Furthermore, its floor directly overlies the **roots of the upper premolar and molar teeth** (dental abscess/extraction can cause odontogenic maxillary sinusitis or oroantral fistula).
+> The **maxillary sinus ostium** opens high up near the roof of the sinus into the **hiatus semilunaris** of the middle meatus, so mucus cannot drain by gravity when upright and depends entirely on **mucociliary clearance**. Furthermore, its floor directly overlies the **roots of the upper premolar and molar teeth** (dental abscess/extraction can cause odontogenic maxillary sinusitis or oroantral fistula). *(For complete sinus anatomy, relations, innervation, and sinusitis presentations, see [[Paranasal Sinuses and Sinusitis]].)*
 
 ---
 

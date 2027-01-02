@@ -13,6 +13,7 @@ tags:
   - anatomy/special-senses
   - viva
 sources:
+  - Head  Neck Module - AY2025.pdf (Block D — Gross Anatomy Middle Ear, pp. 16–17)
   - Important Viva Questions (2nd Year MBBS — Anatomy: Head & Neck)
   - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1698–1713)
 connections:
@@ -26,7 +27,7 @@ publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers the **divisions, all six walls (especially the high-yield ==anterior carotid wall== and ==medial labyrinthine wall==), tympanic membrane, auditory ossicles, middle ear muscles, and nerves (chorda tympani & tympanic plexus)** of the middle ear (Snell Ch. 12, pp. 1698–1713).
+> Covers the **divisions, all six walls (especially the high-yield ==anterior carotid wall== and ==medial labyrinthine wall==), tympanic membrane, auditory (Eustachian) tube & ==otic barotrauma==, auditory ossicles, middle ear muscles, and nerves (chorda tympani & tympanic plexus)** of the middle ear (Head & Neck Module Block D, pp. 16–17; Snell Ch. 12, pp. 1698–1713).
 > The middle ear is a narrow, air-filled, **six-sided box** inside the **petrous temporal bone** linking the **nasopharynx** (anteriorly via the auditory tube) to the **mastoid antrum** (posteriorly via the aditus).
 
 ---
@@ -82,6 +83,11 @@ The **middle ear (tympanic cavity)** is a narrow, oblique, air-filled mucosal-li
 - Connects **anterior wall** of tympanic cavity to **nasopharynx** (passes over superior border of superior pharyngeal constrictor).
 - **Structure:** Lateral ⅓ **bony** (petrous temporal) + medial ⅔ **cartilaginous** (C-shaped cartilage; normally collapsed at rest).
 - **Function:** Equalizes middle ear pressure with atmospheric pressure & drains mucosal secretions. Actively opened during **swallowing and yawning** by **tensor veli palatini** (CN V₃) and **levator veli palatini** (CN X).
+
+> [!warning] Clinical Correlation: ==Otic Barotrauma (Aerotitis Media)==
+> - **Mechanism:** Acute middle-ear pressure injury occurring classically during **rapid descent** (airplane landing or scuba diving) when rising ambient atmospheric pressure exceeds intratympanic pressure and a congested or edematous **Eustachian (pharyngotympanic) tube** (e.g., during an URTI or allergic rhinitis) fails to open. The collapsed cartilaginous tube acts as a **one-way flutter valve** (expanding middle-ear air escapes easily during ascent, whereas high external pressure forces the mucosal walls shut during descent).
+> - **Pathology & Signs:** Negative relative middle-ear pressure causes painful **inward retraction of the tympanic membrane**, severe **ear pain (otalgia)**, **conductive hearing loss** & aural fullness, mucosal edema/hemorrhage, **serous or hemorrhagic middle-ear effusion (hemotympanum)**, or even ==**tympanic membrane rupture**==.
+> - **Prevention & Relief:** Equalize pressure actively by **swallowing, yawning, or chewing** (**tensor veli palatini** opens the cartilaginous tube) or performing a gentle **Valsalva maneuver** (avoiding flying/diving with severe nasal congestion or using topical nasal decongestants beforehand).
 
 ---
 

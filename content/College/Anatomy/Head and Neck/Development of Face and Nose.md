@@ -13,8 +13,9 @@ tags:
   - embryology
   - viva
 sources:
+  - Head  Neck Module - AY2025.pdf (Block B — Development of Face & Development of Palate, pp. 7–8; Block E — Development of Nose, p. 20)
   - Important Viva Questions (2nd Year MBBS — Anatomy: Head & Neck)
-  - Langman's Medical Embryology (14th Ed, Ch. 17, pp. 300–312)
+  - Langman's Medical Embryology (14th Ed, Ch. 9, pp. 151–156; Ch. 17, pp. 300–312, 327)
 connections:
   - "prerequisite | Pharyngeal Arches, Pouches, Clefts and Parathyroid Development | First pharyngeal arch provides maxillary and mandibular prominences"
   - "related | Nasal Cavity, Lateral Nasal Wall and Epistaxis | Nasal pits, choanae, septum, and paranasal sinuses form nasal cavity"
@@ -25,7 +26,7 @@ publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers the **five facial prominences**, the **master embryonic origin table of every face and nose structure**, the **intermaxillary segment & primary vs. secondary palate**, **development of the nasal cavities, primitive/definitive choanae, and paranasal sinuses**, and **congenital facial & palatal clefts** (cleft lip, cleft palate, oblique facial cleft, median cleft lip, and holoprosencephaly).
+> Covers the **five facial prominences**, the **master embryonic origin table of every face and nose structure**, the **intermaxillary segment & primary vs. secondary palate**, **development of the nasal cavities, primitive/definitive choanae, and paranasal sinuses**, **congenital facial & palatal clefts** (cleft lip, cleft palate, oblique facial cleft, median cleft lip, holoprosencephaly, plus cross-links to Treacher Collins & Pierre Robin), and **teratogenic drugs & maternal risk factors for cleft palate/lip** (Head & Neck Module Blocks B & E, pp. 7–8, 20; Langman Ch. 9, pp. 151–156 & Ch. 17, pp. 300–312, 327).
 > At the end of the **4th week**, five neural crest–derived mesenchymal swellings surround the **stomodeum** (primitive mouth); their synchronized growth, elevation, and midline fusion during **weeks 5–10** sculpt the face, nose, upper lip, and palate.
 
 ---
@@ -129,6 +130,28 @@ The **incisive foramen** divides oral clefts into **anterior**, **posterior**, a
 | **Combined Cleft Lip & Palate** | Failure of both maxillary–medial nasal fusion AND palatal shelf fusion | Cleft runs continuously anterior and posterior to the incisive foramen |
 | **Oblique Facial Cleft** | **Failure of the maxillary prominence to merge with the lateral nasal prominence** along the **nasolacrimal groove** | Deep cleft from upper lip to medial canthus of eye; the **nasolacrimal duct remains exposed to the surface** |
 | **Median (Midline) Cleft Lip** *(Rare)* | **Incomplete merging of the two medial nasal prominences** in the midline | - Often associated with severe **midline brain defects** including **holoprosencephaly** *(fused lateral ventricles, narrow head, possible **synophthalmia** & proboscis)*<br/>- Induced early at **days 19–21** *(loss of midline tissue — **SHH** mutations, cholesterol biosynthesis defects, maternal alcohol/diabetes)* |
+
+### Teratogenic Drugs & Maternal Factors Increasing Cleft Palate / Cleft Lip Risk (Master Exam List)
+
+Exposure during the critical window of facial and palatal morphogenesis (**weeks 5–10**) disrupts neural crest migration, palatal shelf elevation, or midline fusion (Langman Ch. 9, pp. 151–156; Ch. 17, p. 327):
+
+| Category / Agent | Specific Drugs or Factors | Teratogenic Mechanism & Associated Craniofacial Phenotype |
+| :--- | :--- | :--- |
+| **Anticonvulsants** *(#1 Drug Class!)* | ==**Phenytoin**== *(diphenylhydantoin)*, ==**Valproic acid**==, ==**Topiramate**== *(Topamax)* *(+ trimethadione)* | **Fetal hydantoin syndrome** (cleft lip/palate, microcephaly, nail hypoplasia); **valproate** (cleft palate, NTDs, ASDs); **topiramate** (cleft lip ± palate) |
+| **Corticosteroids** | ==**Cortisone / Prednisone**== *(1st-trimester maternal exposure)* | Impairs palatal shelf elevation/fusion; classic experimental cleft palate teratogen with modestly elevated human orofacial cleft risk |
+| **Retinoids / Excess Vitamin A** | ==**Isotretinoin**== *(Accutane)* & high-dose **Vitamin A** | **Isotretinoin embryopathy** — severe neural crest cell disruption causing craniofacial/palatal clefts, microtia, thymic & conotruncal cardiac defects |
+| **Immunomodulators** | ==**Thalidomide**== | Classic limb defects (amelia/meromelia) plus **orofacial clefts**, ear anomalies, and cardiac malformations |
+| **Folate Antagonists** | ==**Methotrexate**== *(and aminopterin)* | Blocks dihydrofolate reductase & DNA synthesis → cranial ossification defects, micrognathia, and **cleft palate** |
+| **Maternal Alcohol** | **Ethanol** *(even early binge drinking)* | **Fetal Alcohol Syndrome (FAS)** — downregulates **SHH** signaling & causes neural crest apoptosis → smooth philtrum, thin upper lip, short palpebral fissures, holoprosencephaly, and **orofacial clefts** |
+| **Maternal Smoking** | **Cigarette smoking** *(nicotine / CO)* | Uteroplacental vasoconstriction & **fetal hypoxia** — major modifiable environmental risk factor significantly increasing **cleft lip and cleft palate** |
+
+> [!tip] Protective Factor — Role of ==Folic Acid==
+> Periconceptional **folic acid supplementation (400 µg/day)** begun prior to conception and continued through the 1st trimester supports rapid neural crest & palatal mesenchyme proliferation and **reduces the risk of both neural tube defects and orofacial clefts** (counteracting folate deficiency and folate-antagonist risk).
+
+> [!note] First Pharyngeal Arch Syndromes Affecting the Face & Palate
+> For full embryological mechanisms and clinical features of **1st pharyngeal arch neural crest disorders** presenting with facial dysmorphism and palatal clefting, see [[Pharyngeal Arches, Pouches, Clefts and Parathyroid Development]]:
+> - ==**Treacher Collins Syndrome (Mandibulofacial Dysostosis):**== AD *TCOF1* mutation → defective 1st-arch neural crest migration → **malar/zygomatic hypoplasia**, **micrognathia**, down-slanting palpebral fissures, lower eyelid colobomas, and external/middle ear defects (conductive deafness).
+> - ==**Pierre Robin Sequence:**== Primary **micrognathia** (small 1st-arch mandible) → posterior tongue displacement (**glossoptosis**) → mechanical block to palatal shelf fusion → classic **U-shaped cleft palate** and neonatal airway obstruction!
 
 ---
 

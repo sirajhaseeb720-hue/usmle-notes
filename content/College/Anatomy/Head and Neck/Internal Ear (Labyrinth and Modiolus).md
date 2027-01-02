@@ -13,19 +13,22 @@ tags:
   - anatomy/special-senses
   - viva
 sources:
+  - Head  Neck Module - AY2025.pdf (Block D — Gross Anatomy Inner Ear-I & Inner Ear-II, p. 17)
   - Important Viva Questions (2nd Year MBBS — Anatomy: Head & Neck)
-  - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1708–1709, 1713–1716)
+  - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1496, 1708–1709, 1713–1716)
+  - Guyton & Hall Textbook of Medical Physiology (Ch. 53, pp. 639–644; Ch. 67, p. 804)
 connections:
   - "prerequisite | Temporal Bone | Bony labyrinth carved within dense petrous temporal bone"
   - "related | Middle Ear (Tympanic Cavity) | Oval and round windows link stapes to cochlear perilymph"
   - "disease | Ear Clinicals - Otitis Media, Vertigo and Hyperacusis | Labyrinthine disorders cause BPPV, Meniere disease, and vertigo"
+  - "related | Vestibular Apparatus and Equilibrium Physiology | Membranous labyrinth transduction and neural basis of motion sickness"
   - "related | Histology of the Inner Ear | Organ of Corti, maculae, and cristae ampullares"
   - "related | Development of the Ear | Otic vesicle forms membranous labyrinth and CN VIII ganglia"
 publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers **inner ear model identification, the bony labyrinth (vestibule, 3 semicircular canals, cochlea, ==modiolus==, spiral lamina, ==helicotrema==), membranous labyrinth (utricle, saccule, semicircular ducts, cochlear duct), perilymph vs. endolymph, and CN VIII / labyrinthine artery** (Snell Ch. 12, pp. 1708–1709, 1713–1716).
+> Covers **inner ear model identification, the bony labyrinth (vestibule, 3 semicircular canals, cochlea, ==modiolus==, spiral lamina, ==helicotrema==), membranous labyrinth (utricle, saccule, semicircular ducts, cochlear duct), perilymph vs. endolymph, ==organ of Corti basal turn & high-tone deafness==, ==motion sickness==, and the ==internal acoustic meatus (IAM) fundus quadrants== & CN VIII / labyrinthine artery** (Head & Neck Module Block D, p. 17; Snell Ch. 12, pp. 1496, 1708–1709, 1713–1716).
 > Embedded within the dense **petrous temporal bone**, the internal ear converts mechanical sound waves into hearing (cochlea) and fluid inertia into balance (vestibule & semicircular canals).
 
 ---
@@ -80,6 +83,9 @@ The cochlea resembles a **snail shell** opening into the anterior vestibule, mak
 ![[Ear - Cochlear Sound Transmission and Helicotrema.webp|400]]
 *A. Ossicular lever movement. B & C. Perilymph pressure wave transmitted from stapes footplate at fenestra vestibuli → scala vestibuli → helicotrema → scala tympani → outward bulge of secondary tympanic membrane at fenestra cochleae, vibrating the basilar membrane (Snell Fig. 12.72).*
 
+> [!warning] Clinical Correlation: ==Organ of Corti Basal Turn & High-Tone Deafness==
+> Because the **basal turn of the cochlea** possesses a **narrow, stiff basilar membrane**, it selectively transduces **high-frequency sounds** and absorbs the initial mechanical stress of all incoming perilymph pressure waves. Consequently, hair cells of the **organ of Corti in the basal turn** are the **first to degenerate** in **presbycusis (age-related hearing loss)**, **loud noise trauma** (classic **4 kHz acoustic dip**), and **ototoxic drug injury** (**aminoglycosides**, **cisplatin**) — producing characteristic ==**high-tone sensorineural hearing loss**==!
+
 ---
 
 ## 3. Membranous Labyrinth — Sensory Receptors & Equilibrium
@@ -94,10 +100,26 @@ All parts of the membranous labyrinth communicate freely and are filled with **K
 | **Cochlear Duct (Scala Media)** | Connected to saccule by **ductus reuniens** | **Spiral organ of Corti** *(resting on basilar membrane, overlaid by tectorial membrane)* | **Audition (hearing)**; lateral wall **stria vascularis** secretes endolymph |
 | **Endolymphatic Duct & Sac** | Passes through vestibular aqueduct to **saccus endolymphaticus** beneath posterior fossa dura | None (absorptive epithelium) | **Resorbs endolymph** *(impaired resorption → Ménière's disease / endolymphatic hydrops)* |
 
+> [!warning] Clinical Correlation: ==Motion Sickness (Anatomical & Labyrinthine Basis)==
+> Excessive or repetitive **conflicting linear and angular stimulation** of the **membranous labyrinth** (**utricle/saccule maculae** and **semicircular canal cristae**) that is **discordant with visual and proprioceptive cues** (e.g., reading inside a moving car or pitching ship) triggers intense vestibular signaling. Vestibular nuclei project to the ==**cerebellar flocculonodular lobe (nodulus and uvula)**== and medullary ==**chemoreceptor trigger zone (CTZ) / vomiting center**==, producing the autonomic symptom complex of **nausea, cold sweating, pallor, and vomiting** *(see [[Vestibular Apparatus and Equilibrium Physiology]])*.
+
 ---
 
-## 4. Neurovascular Supply (Internal Acoustic Meatus)
+## 4. Neurovascular Supply & Internal Acoustic Meatus (IAM)
 
+### A. Internal Acoustic Meatus (IAM) — Gross Features & Fundus Quadrants (Core Viva!)
+- **Gross Anatomy:** A short (**~1 cm**) bony canal piercing the **posterior surface of the petrous temporal bone** (posterior cranial fossa) and running laterally toward the internal ear.
+- **Contents Transmitted:** ==**Facial nerve (CN VII)**==, **nervus intermedius**, ==**vestibulocochlear nerve (CN VIII)**==, and the **labyrinthine (internal auditory) artery** (plus labyrinthine vein).
+- **Fundus (Lateral Blind End) — Four Quadrants:** Divided horizontally by the ==**transverse (falciform) crest**== into superior and inferior halves, while the superior compartment is subdivided vertically by the ==**vertical crest (Bill's bar)**== into **4 quadrants** — classic viva mnemonic ==**"7-Up, Coke Down"**== (**CN VII** above the transverse crest, **Cochlear** nerve below):
+
+| Fundus Quadrant of IAM | Exact Nerve / Structure Passing Through | Anatomical Destination |
+| :--- | :--- | :--- |
+| **Anterosuperior** *(anterior to Bill's bar, above transverse crest)* | ==**Facial nerve (CN VII)** & **nervus intermedius**== | Enters bony **facial canal** → geniculate ganglion |
+| **Posterosuperior** *(posterior to Bill's bar, above transverse crest)* | **Superior vestibular nerve** | Supplies **utricle** and **superior & lateral semicircular ducts** |
+| **Anteroinferior** *(below transverse crest)* | ==**Cochlear nerve**== | Pierces foramina at the **base of the modiolus** (tractus spiralis foraminosus) → spiral ganglion |
+| **Posteroinferior** *(below transverse crest)* | **Inferior vestibular nerve** *(+ **foramen singulare**)* | Supplies **saccule**; singular branch passes via **foramen singulare** to **posterior semicircular duct** |
+
+### B. CN VIII Distribution & Arterial Supply
 - **Vestibulocochlear Nerve (CN VIII):** Enters the **internal acoustic meatus** (together with CN VII and labyrinthine artery) and splits at the fundus into:
   1. **Vestibular nerve:** Expands to form the **vestibular (Scarpa's) ganglion** → peripheral fibers pierce fundus to supply **utricle, saccule, and ampullae of semicircular ducts**.
   2. **Cochlear nerve:** Branches pierce the foramina at the **base of the modiolus** → **spiral ganglion** (in spiral canal of modiolus) → peripheral fibers travel through osseous spiral lamina to the **organ of Corti**.
@@ -124,3 +146,5 @@ All parts of the membranous labyrinth communicate freely and are filled with **K
 >    **Ductus reuniens** connects the saccule to the cochlear duct; **ductus utriculosaccularis** connects the utricle and saccule (and gives off the endolymphatic duct).
 > 7. **What artery supplies the internal ear, and what happens if it is occluded?**
 >    The **labyrinthine artery** (usually from **AICA**). Being an **end artery**, occlusion causes sudden ipsilateral **sensorineural hearing loss and acute vertigo**.
+> 8. **How is the fundus of the internal acoustic meatus divided, and what traverses each quadrant?**
+>    The horizontal **transverse (falciform) crest** and superior vertical **Bill's bar** divide the fundus into 4 quadrants (**"7-Up, Coke Down"**): **anterosuperior** = **CN VII & nervus intermedius**; **posterosuperior** = **superior vestibular nerve**; **anteroinferior** = **cochlear nerve**; **posteroinferior** = **inferior vestibular nerve** (+ foramen singulare).
