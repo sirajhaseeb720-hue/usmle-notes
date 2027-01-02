@@ -26,12 +26,13 @@ connections:
   - "related | Kidney and Ureter | Ureter passes beneath uterine artery at base of broad ligament"
   - "related | Histology of Female Reproductive System and Breast | Ovarian follicles, corpus luteum, and endometrial phases"
   - "prerequisite | Embryology of Reproductive System | Paramesonephric duct fusion, bicornuate uterus, and ovarian descent"
+  - "related | Pelvic Nerves and Pelvic Wall Muscles | Uterovaginal plexus supplies uterus and upper vagina; pudendal nerve supplies lower vagina"
   - "disease | Ectopic Pregnancy | Most commonly implants in ampulla of uterine tube causing hemoperitoneum"
 publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers the **female pelvis model & peritoneal pouches, gross anatomy, normal positions (anteverted/anteflexed), relations, neurovascular/lymphatic supply, primary vs. secondary supports & prolapse degrees of the uterus, broad ligament parts & contents, structures vulnerable in hysterectomy, uterine tube parts & ectopic pregnancy, ovary model labeling & fossa, and vagina**.
+> Covers the **female pelvis model & peritoneal pouches, gross anatomy, normal positions (anteverted/anteflexed), relations, neurovascular/lymphatic supply, primary vs. secondary supports & prolapse degrees of the uterus, broad ligament parts & contents, structures vulnerable in hysterectomy, uterine tube parts, neurovascular/lymphatic drainage & ectopic pregnancy, ovary model labeling & fossa, and complete relations, neurovascular & lymphatic supply of the vagina**.
 > Essential viva anchors: the normal uterus is **anteverted (~90°)** and **anteflexed (~120°–170°)**, supported primarily by the **levator ani / perineal body** and **three cervical fascial ligaments** (cardinal, uterosacral, pubocervical), while the **ureter runs under the uterine artery ("water under the bridge")** 1.5–2 cm lateral to the cervix.
 
 ---
@@ -145,7 +146,10 @@ Lies in the upper free border of the broad ligament; provides a direct conduit b
 | **3. Isthmus** | **Narrowest**, thick-walled straight segment just lateral to uterine wall *(site of **tubal ligation**; ectopic rupture occurs earliest here)* |
 | **4. Intramural (Interstitial / Uterine)** | ~1 cm segment piercing the uterine wall to open via uterine ostium *(interstitial ectopic ruptures late with catastrophic hemorrhage)* |
 
-- **Blood Supply:** Dual supply from **uterine artery** (medial 2/3) and **ovarian artery** (lateral 1/3).
+- **Arterial Supply:** Dual supply from **uterine artery** (medial 2/3, from internal iliac) and **ovarian artery** (lateral 1/3, from abdominal aorta).
+- **Venous Drainage:** Corresponds to the arteries — drains into the **uterine venous plexus** (→ internal iliac vein) and the **pampiniform / ovarian venous plexus** *(right → IVC; left → left renal vein)*.
+- **Lymphatic Drainage:** Follows the ovarian vessels to **para-aortic (lumbar) lymph nodes** and the uterine vessels to **internal iliac lymph nodes**.
+- **Nerve Supply:** Autonomic fibers from the **ovarian** and **inferior hypogastric (uterovaginal) plexuses** — sympathetic (**T10–L2**) and parasympathetic (**S2–S4**).
 
 ### Ectopic Pregnancy (Core Viva Clinical Correlation)
 - **Definition:** Implantation of a fertilized ovum **outside the uterine cavity** (>95% in the **uterine tube**, most commonly the **ampulla**).
@@ -162,10 +166,22 @@ Lies in the upper free border of the broad ligament; provides a direct conduit b
 - **Blood & Lymphatics:** **Ovarian artery** from **abdominal aorta (L1–L2)**; **right ovarian vein → IVC**, **left ovarian vein → left renal vein**; lymphatics → **para-aortic (lumbar) nodes at L1**; nerves from aortic plexus (T10).
 - **PCOS Correlation (GU-I Module):** Arrested follicular maturation (elevated LH:FSH ratio & hyperandrogenism) leaves multiple subcapsular fluid-filled cystic follicles (*"string of pearls"* on ultrasound), enlarged smooth ovaries, oligo/anovulation, and hirsutism.
 
-### Vagina (Concise Gross Summary)
-- Fibromuscular canal (~8 cm long: anterior wall ~7.5 cm, posterior wall ~9 cm) running upward and backward from vestibule (hymen) to cervix; upper half lies in true pelvis, lower half in perineum.
-- **Four Fornices** surrounding vaginal cervix: anterior, right/left lateral (ureter nearby), and **posterior fornix (deepest — directly abuts rectouterine pouch of Douglas)**.
-- **Blood & Lymphatics:** **Vaginal artery** (internal iliac) + vaginal branch of uterine artery; lymphatics — upper 1/3 → external/internal iliac, middle 1/3 → internal iliac, **lower 1/3 → superficial inguinal nodes**.
+### Vagina — Gross Features, Complete Relations, Vascular & Dual Nerve Supply
+- **Gross Orientation:** Fibromuscular canal (~8 cm long: anterior wall ~7.5 cm, posterior wall ~9 cm) running upward and backward from the vestibule (hymen) to the cervix; **upper half lies in the true pelvic cavity** (above levator ani) and **lower half lies in the perineum**.
+- **Four Fornices** surrounding the vaginal cervix: anterior, right/left lateral *(ureter nearby)*, and ==**posterior fornix (deepest — directly abuts the rectouterine pouch of Douglas, portal for culdocentesis)**==.
+- **Complete Anatomical Relations of the Vagina (Core Viva & PV Exam Table!):**
+
+| Aspect | Anatomical Relations (Superior → Inferior) | Clinical / PV Exam Significance |
+| :--- | :--- | :--- |
+| **Anteriorly** | - **Base of urinary bladder** *(above)*<br/>- **Urethra** *(below, embedded in anterior vaginal wall)* | Anterior wall weakening → **cystocele** (bladder bulging into vagina) & urethrocele |
+| **Posteriorly** *(Classic 3-Thirds Rule!)* | - **Upper ⅓:** ==**Rectouterine pouch (pouch of Douglas)**== *(containing coils of ileum & sigmoid colon)*<br/>- **Middle ⅓:** **Ampulla of rectum**<br/>- **Lower ⅓:** **Perineal body** *(separates vagina from **anal canal**)* | **Culdocentesis** pierces posterior fornix into pouch of Douglas; posterior wall weakening → **rectocele** |
+| **Laterally** | - **Upper part:** **Ureters** *(passing close to lateral fornices)*, pelvic fascia, and uterine vessels<br/>- **Middle part:** Anterior fibers of **levator ani** (*pubovaginalis / puborectalis* — compress vaginal walls) and **pelvic fascia**<br/>- **Lower part:** **Urogenital diaphragm (perineal membrane)**, **bulbs of vestibule**, and **greater vestibular (Bartholin's) glands** | Palpable lateral pelvic walls & ischial spines on PV exam; levator ani tone provides active sphincteric support |
+
+- **Blood Supply & Venous Drainage:** **Vaginal artery** (internal iliac) + vaginal branch of uterine artery; **vaginal venous plexus** → **internal iliac vein**.
+- **Lymphatic Drainage (Classic 3-Zone Split):** Upper ⅓ → **external & internal iliac nodes**; middle ⅓ → **internal iliac nodes**; **lower ⅓ → superficial inguinal lymph nodes**.
+- **Nerve Supply (Classic Dual Innervation Viva Trap!):**
+  - ==**Upper ¾ (Visceral / Autonomic):**== Supplied by the **inferior hypogastric (uterovaginal) plexus** (sympathetic T12–L2, parasympathetic S2–S4) → sensitive mainly to stretch, **relatively pain-insensitive to touch or cutting**.
+  - ==**Lower ¼ (Somatic):**== Supplied by branches of the **pudendal nerve (S2–S4)** (perineal / posterior labial branches) → **exquisitely sensitive to pain, touch, and temperature**!
 
 ---
 

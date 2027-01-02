@@ -24,7 +24,7 @@ connections:
   - "related | Female Reproductive System | True pelvis forms bony birth canal around uterus and vagina"
   - "related | Male Reproductive System and Spermatic Cord | Narrower male pelvis houses bladder and prostate"
   - "related | Urinary Bladder | Lies immediately posterior to pubic symphysis within true pelvis"
-  - "related | Sacral Plexus | Lies on piriformis and exits via greater sciatic foramen"
+  - "related | Pelvic Nerves and Pelvic Wall Muscles | Sacral plexus, pudendal nerve, hypogastric plexuses, piriformis, and obturator internus"
   - "diagnosis | Obstetric Pelvimetry | Diagonal conjugate and interspinous diameter assess birth canal"
 publish: true
 ---
@@ -133,12 +133,10 @@ flowchart LR
 
 ---
 
-## 5. Pelvic Nerves Overview (GU-I Module Summary)
+## 5. Pelvic Nerves & Pelvic Wall Muscles
 
-- **Lumbosacral Plexus:** **Lumbosacral trunk** (L4 + L5) descends over the SI joint to join anterior rami of **S1–S4** on the anterior surface of **piriformis**, forming the **sacral plexus** (branches: sciatic, superior/inferior gluteal, pudendal S2–S4, posterior femoral cutaneous, nerves to obturator internus/quadratus femoris/piriformis). **Obturator nerve** (L2–L4) runs along lateral pelvic wall to obturator canal.
-- **Pelvic Autonomics:**
-  - **Sympathetic:** **Superior hypogastric plexus** (in front of L5/sacral promontory) splits into right/left **hypogastric nerves** → join pelvic splanchnics to form **inferior hypogastric (pelvic) plexuses** (vasoconstriction, ejaculation, internal sphincter tone).
-  - **Parasympathetic:** **Pelvic splanchnic nerves (S2–S4)** (*nervi erigentes*) → inferior hypogastric plexuses → detrusor contraction (micturition), hindgut motility, penile/clitoral erection.
+> [!info] Dedicated Full Note
+> For complete **GU-I Block A** coverage of the **lumbosacral plexus** (obturator nerve, lumbosacral trunk, sacral plexus branches, pudendal nerve & block), **superior and inferior hypogastric plexuses**, **pelvic splanchnic nerves (*nervi erigentes*, S2–S4)**, and **pelvic wall muscles** (**piriformis** & **obturator internus**), see [[Pelvic Nerves and Pelvic Wall Muscles]].
 
 ---
 
