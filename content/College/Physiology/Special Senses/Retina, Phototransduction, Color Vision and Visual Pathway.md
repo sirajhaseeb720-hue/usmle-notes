@@ -16,10 +16,12 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Physiology: Special Senses)
+  - Head & Neck Module Study Guide — AY2025 (Block C: Eye & Vision — Structural Elements of the Retina, Rhodopsin–Retinal Visual Cycle, Color Vision, Perimetry)
   - Guyton and Hall Textbook of Medical Physiology (Ch. 51, pp. 647–659 [PDF pp. 612–624]; Ch. 52, pp. 661–666 [PDF pp. 626–631])
 connections:
   - "prerequisite | Histology of the Eye | Microscopic histology of the ten retinal layers and photoreceptors"
   - "prerequisite | Optics of Vision, Refractive Errors, Accommodation and Aqueous Humor | Cornea and lens focus incoming light onto the retinal fovea"
+  - "related | Retinal Neural Circuitry and Visual Cortex Physiology | Horizontal/amacrine lateral inhibition, W/X/Y ganglion cells, and V1-V5 cortical streams"
   - "related | Vitamin Classification and Fat-Soluble Vitamins (A, E, K) | Vitamin A forms 11-cis-retinal needed for rhodopsin and night vision"
   - "related | Thalamus, Cerebellum and Basal Ganglia Physiology | Lateral geniculate nucleus gates and relays visual signals to cortex"
   - "related | Cerebrum, White Matter and Limbic System | Calcarine sulcus houses primary visual cortex and optic radiations"
@@ -28,7 +30,7 @@ publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers **the 10 layers of the retina (plus fovea, macula & optic disc), rods vs. cones, phototransduction cascade, types of cones (S/M/L), dark vs. light adaptation & night blindness (Vitamin A), color vision (definition, trichromatic & opponent-process mechanisms, P-cell/LGN/V1 blob pathway, color blindness & Ishihara charts), visual pathway, visual field & perimetry, and visual field lesions (optic nerve, optic chiasm → bitemporal hemianopia, optic tract → homonymous hemianopia, optic radiations & visual cortex)** (Guyton Ch. 51 & Ch. 52).
+> Covers **the 10 layers of the retina (plus fovea, macula & optic disc), rods vs. cones, phototransduction cascade, types of cones (S/M/L), dark vs. light adaptation & night blindness (Vitamin A), effects of light intensity & spectrum on human health (circadian ipRGCs/melanopsin & UV phototoxicity), color vision (definition, trichromatic & opponent-process mechanisms, P-cell/LGN/V1 blob pathway, color blindness & Ishihara charts), visual pathway, visual field & perimetry, and visual field lesions (optic nerve, optic chiasm → bitemporal hemianopia, optic tract → homonymous hemianopia, optic radiations & visual cortex)** (Guyton Ch. 51 & Ch. 52). *(For intraretinal neural circuitry, W/X/Y ganglion cells, V1 cortical columns, and dorsal vs. ventral visual streams, see [[Retinal Neural Circuitry and Visual Cortex Physiology]].)*
 >
 > **Core Viva Takeaway:** Unlike virtually all other sensory receptors, **photoreceptors ==hyperpolarize== in light** (cGMP breakdown closes $\text{Na}^+$ channels); **dark adaptation** shows a classic **biphasic curve** (fast cone phase → slow 25,000–500,000× rod recovery); and **nasal retinal fibers decussate at the optic chiasm**, so a chiasmal lesion causes ==**bitemporal hemianopia**== while a post-chiasmal (optic tract) lesion causes ==**contralateral homonymous hemianopia**==.
 
@@ -143,7 +145,7 @@ flowchart LR
 
 ### Central Pathway for Color Vision
 $$\text{Cones (S/M/L)} \longrightarrow \text{Midget Bipolar Cells} \longrightarrow \text{Parvocellular (P) Ganglion Cells} \longrightarrow \text{LGN Parvocellular Layers III–VI} \longrightarrow \text{Primary Visual Cortex (V1) Layers IVa \& IVc}\beta \longrightarrow \text{V1 ==Color Blobs==} \longrightarrow \text{Ventral Stream (V2/V4 — Inferior Temporal/Occipital Cortex)}$$
-*(By contrast, **Magnocellular (M) ganglion cells → LGN Layers I–II → V1 Layer IVc$\alpha$ → Dorsal parietal stream** are color-blind and carry fast black-and-white motion and 3D spatial signals.)*
+*(By contrast, **Magnocellular (M) ganglion cells → LGN Layers I–II → V1 Layer IVc$\alpha$ → Dorsal parietal stream** are color-blind and carry fast black-and-white motion and 3D spatial signals — detailed in [[Retinal Neural Circuitry and Visual Cortex Physiology]].)*
 
 ### Color Blindness & Ishihara Testing
 - **Red-Green Color Blindness:** ==**X-linked recessive**== (genes for red & green photopsins lie on the X chromosome; affects ~8% of males, passed from carrier mother to son):
@@ -203,6 +205,28 @@ $$\text{Cones (S/M/L)} \longrightarrow \text{Midget Bipolar Cells} \longrightarr
 
 ---
 
+## 7. Effects of Light Intensity & Spectrum on Human Health
+
+Beyond conscious image formation, light wavelength (spectrum) and intensity regulate vital **non-visual neuroendocrine rhythms** and can cause **ocular phototoxicity**:
+
+### Circadian Rhythm & Sleep–Wake Regulation (Blue Light & Melanopsin)
+- **Non-Visual Photoreceptor Pathway:** A specialized subset of **intrinsically photosensitive retinal ganglion cells (ipRGCs)** express their own photopigment, ==**melanopsin**== (peak sensitivity ==**~480 nm blue light**== — Guyton Ch. 51).
+- **Neural Circuit:**
+  $$\text{Blue Light (~480 nm)} \longrightarrow \text{ipRGCs (Melanopsin)} \longrightarrow \text{Retinohypothalamic Tract} \longrightarrow \text{Suprachiasmatic Nucleus (SCN)} \longrightarrow \text{Inhibits Pineal ==Melatonin== Secretion}$$
+- **Clinical & Health Correlates:**
+  - **Evening Blue-Light Screen Exposure (Phones/LEDs):** Activates melanopsin at night → suppresses endogenous pineal **melatonin** → causes **delayed sleep phase, insomnia, and circadian misalignment**.
+  - **Seasonal Affective Disorder (SAD):** Reduced winter daylight intensity alters SCN/melatonin/serotonin regulation → treated effectively with morning **high-intensity bright-light therapy** (~10,000 lux).
+
+### UV & High-Intensity Light Toxicity vs. Vitamin D Synthesis
+| Light Spectrum / Exposure | Target Tissue | Physiological or Pathological Effect |
+| :--- | :--- | :--- |
+| **UV-B (280–315 nm) — Acute Intense** | **Corneal epithelium** | **Photokeratitis** (*"snow blindness"* / *"welder's flash"*): painful corneal epithelial desquamation & photophobia |
+| **UV-A / UV-B (Chronic Cumulative)** | **Crystalline lens** | Photo-oxidation & cross-linking of lens crystallins → accelerated **cataract** formation |
+| **High-Intensity Visible / Blue & UV Light** | **Retina / Macula** | Photochemical free-radical injury to RPE & cones → **solar retinopathy** (eclipse gazing) & increased risk of **age-related macular degeneration (AMD)** |
+| **UV-B (290–315 nm) — Moderate Cutaneous** | **Epidermal keratinocytes** | **Beneficial systemic effect:** Photoconverts **7-dehydrocholesterol → cholecalciferol (Vitamin $\text{D}_3$)** essential for $\text{Ca}^{2+}$ homeostasis and bone health |
+
+---
+
 ## High-Yield Viva Questions
 
 > [!question] Rapid-Fire Table Viva Q&A
@@ -226,3 +250,7 @@ $$\text{Cones (S/M/L)} \longrightarrow \text{Midget Bipolar Cells} \longrightarr
 >    **A:** **Bitemporal hemianopia** — the upward-growing pituitary tumor compresses the central **optic chiasm**, interrupting **crossing fibers from both nasal hemiretinae** (which view the bilateral temporal visual fields).
 > 10. **Q: How do you differentiate a right optic tract lesion from a right occipital cortex (PCA) lesion?**
 >     **A:** Both cause **left homonymous hemianopia**, but an **optic tract** lesion impairs the pupillary light reflex (pre-pretectal/pre-LGN) and has no macular sparing, whereas an **occipital V1** lesion spares the pupillary light reflex and classically shows **macular sparing** (dual MCA/PCA supply to occipital pole).
+> 11. **Q: How does evening blue-light exposure disrupt sleep, and which retinal photopigment mediates this?**
+>     **A:** **Intrinsically photosensitive retinal ganglion cells (ipRGCs)** containing ==**melanopsin**== (peak sensitivity **~480 nm blue light**) signal via the **retinohypothalamic tract** to the **suprachiasmatic nucleus (SCN)**, suppressing pineal **melatonin** secretion and delaying sleep onset.
+> 12. **Q: Contrast the ocular hazards of UV/high-intensity light with the systemic benefit of UV-B exposure.**
+>     **A:** Acute intense UV causes corneal **photokeratitis ("snow blindness")**, chronic UV accelerates **cataracts**, and intense blue/solar light damages the macula (**solar retinopathy / AMD**); conversely, moderate cutaneous **UV-B** drives **Vitamin $\text{D}_3$ synthesis** from 7-dehydrocholesterol.
