@@ -103,6 +103,9 @@ From **deep (inner) to superficial (outer)**:
   - ==**Left renal vein** is **3× longer**== than the right, crosses **anterior to the abdominal aorta** and **posterior to the superior mesenteric artery (SMA)** *(compression here = **Nutcracker syndrome** → hematuria/flank pain)*, and receives the **left suprarenal vein**, **left gonadal (testicular/ovarian) vein**, and **left inferior phrenic vein**.
   - *Clinical viva link:* A **left renal cell carcinoma** invading the left renal vein can obstruct the left testicular vein and present as a sudden **left-sided varicocele** that does not empty when supine.
 
+![[GU Kidney - Renal Artery Branching.webp|520]]
+*Intrarenal arterial division and venous return: Renal artery → segmental → (lobar) → interlobar → arcuate → interlobular arteries → afferent arteriole → glomerulus → efferent arteriole → peritubular capillaries / vasa recta → interlobular → arcuate → interlobar → renal vein (Junqueira Fig. 19–3).*
+
 ### Lymphatic Drainage & Nerve Supply (Referred Pain)
 - **Lymphatics:** Drain to **lateral aortic (para-aortic / lumbar) lymph nodes** around the origin of the renal artery.
 - **Nerve supply:** **Renal sympathetic plexus** (around the renal artery). Visceral pain afferents ascend via the **least (lowest) splanchnic nerve** and sympathetic trunk to spinal cord segments **T10–T12 (especially T12)**.
