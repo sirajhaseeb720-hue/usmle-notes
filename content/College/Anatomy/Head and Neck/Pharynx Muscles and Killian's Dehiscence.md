@@ -94,8 +94,8 @@ Because the constrictors have curved free upper and lower margins anteriorly, **
 
 ### A. Exact Anatomical Location
 **Killian's dehiscence** (Killian's triangle) is a **posterior midline triangular area of muscular weakness** in the lower wall of the inferior constrictor, bounded by:
-- **Above (Superolaterally):** Lower **oblique propulsive fibers of thyropharyngeus**.
-- **Below (Inferiorly):** Upper **transverse/horizontal sphincteric fibers of cricopharyngeus**.
+- **Above (Superolaterally):** Lower **oblique propulsive fibers of thyropharyngeus** *(the upper portion of the inferior pharyngeal constrictor)*.
+- **Below (Inferiorly):** Upper **transverse/horizontal sphincteric fibers of cricopharyngeus** *(the lower portion of the inferior pharyngeal constrictor)*.
 
 ### B. Pathophysiology & Clinical Presentation (Zenker's Diverticulum)
 
