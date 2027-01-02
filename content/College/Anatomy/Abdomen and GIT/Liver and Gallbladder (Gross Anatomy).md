@@ -22,7 +22,8 @@ connections:
   - "related | Peritoneum, Omenta and Epiploic Foramen | Caudate process roofs epiploic foramen; ligaments suspend liver"
   - "related | Duodenum and Ligament of Treitz | Common bile duct opens into second part at major papilla"
   - "related | Pancreas and Spleen (Gross Anatomy) | Common bile duct traverses pancreatic head to join main pancreatic duct"
-  - "related | Histology of Liver, Gallbladder and Pancreas | Hepatic lobules, portal triads, Space of Disse, and gallbladder epithelium"
+  - "related | Histology of Liver | Hepatic lobules, portal triads, and Space of Disse"
+  - "related | Histology of Gallbladder | Tall columnar epithelium lacking muscularis mucosae and submucosa"
   - "related | GIT Embryology — Liver, Pancreas and Hindgut (Anal Canal) | Hepatic diverticulum grows into septum transversum leaving bare area"
   - "related | Anterior Abdominal Wall and Rectus Sheath | Occupies right hypochondrium and epigastrium beneath costal margin"
 publish: true

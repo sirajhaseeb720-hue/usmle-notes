@@ -22,7 +22,7 @@ connections:
   - "related | Pancreas and Spleen (Gross Anatomy) | Forms directly behind pancreatic neck from SMV and splenic vein"
   - "related | Rectum and Anal Canal | Superior and inferior rectal veins form anorectal portosystemic shunt"
   - "related | Anterior Abdominal Wall and Rectus Sheath | Paraumbilical shunt dilates periumbilical superficial veins as caput medusae"
-  - "related | Histology of Liver, Gallbladder and Pancreas | Terminal portal venules empty into hepatic sinusoids in portal triads"
+  - "related | Histology of Liver | Terminal portal venules empty into hepatic sinusoids in portal triads"
   - "disease | Portal Hypertension | Elevated portal pressure opens portosystemic collaterals causing varices and ascites"
 publish: true
 ---

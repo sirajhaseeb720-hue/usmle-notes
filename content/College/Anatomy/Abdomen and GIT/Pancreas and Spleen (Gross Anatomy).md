@@ -22,7 +22,7 @@ connections:
   - "related | Stomach (Gross Anatomy) | Pancreas, splenic artery, and spleen form major parts of stomach bed"
   - "related | Portal Venous System and Portal Hypertension | Portal vein forms behind pancreatic neck from splenic vein and SMV"
   - "related | GIT Arterial Supply and Innervation | Splenic artery is the largest tortuous branch of celiac trunk"
-  - "related | Histology of Liver, Gallbladder and Pancreas | Exocrine serous acini with centroacinar cells and endocrine islets"
+  - "related | Histology of Pancreas | Exocrine serous acini with centroacinar cells and endocrine islets"
   - "related | GIT Embryology — Liver, Pancreas and Hindgut (Anal Canal) | Dorsal and ventral pancreatic buds fuse; annular pancreas causes obstruction"
 publish: true
 ---

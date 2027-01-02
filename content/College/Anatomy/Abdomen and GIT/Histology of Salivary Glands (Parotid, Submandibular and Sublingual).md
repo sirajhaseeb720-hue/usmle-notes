@@ -20,7 +20,7 @@ sources:
 connections:
   - "prerequisite | Parotid Gland | Pure serous acini explain watery amylase secretion and facial nerve tumor risk"
   - "prerequisite | Submandibular Gland | Serous-predominant mixed units generate two-thirds of daily saliva volume"
-  - "compare | Histology of Liver, Gallbladder and Pancreas | Exocrine pancreas mimics parotid but has centroacinar cells and islets"
+  - "compare | Histology of Pancreas | Exocrine pancreas mimics parotid but has centroacinar cells and islets"
   - "related | Development and Histology of the Tongue | Minor lingual glands of Von Ebner, Blandin-Nuhn, and Weber lubricate mucosa"
   - "related | Histology of Upper GIT (General Plan, Esophagus and Stomach) | Salivary amylase and mucins initiate oral digestion and bolus lubrication"
   - "disease | Sjogren Syndrome | Autoimmune lymphocytic destruction of salivary acini causes severe xerostomia"
@@ -94,7 +94,7 @@ Primary saliva secreted by the acini is **isotonic** with plasma. As it flows th
 
 ## 4. Classic Viva Slide Differential: Parotid Gland vs. Exocrine Pancreas
 
-Both the **parotid gland** and the **exocrine pancreas** (see [[Histology of Liver, Gallbladder and Pancreas]]) are **purely serous**, lobulated compound acinar glands that look remarkably similar at low power. Examiners routinely ask how to distinguish them on an unknown H&E slide:
+Both the **parotid gland** and the **exocrine pancreas** (see [[Histology of Pancreas]]) are **purely serous**, lobulated compound acinar glands that look remarkably similar at low power. Examiners routinely ask how to distinguish them on an unknown H&E slide:
 
 | Distinguishing Feature | Parotid Gland | Exocrine Pancreas |
 | :--- | :--- | :--- |

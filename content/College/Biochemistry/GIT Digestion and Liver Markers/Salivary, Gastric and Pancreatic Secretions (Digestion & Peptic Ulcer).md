@@ -25,7 +25,7 @@ connections:
   - "related | Intestinal Digestion, Absorption, Malabsorption and ALT | Completes luminal digestion via brush-border enzymes and enterocyte absorption"
   - "mechanism | Beta-Oxidation, Cholesterol Synthesis, LDL and Bile Acids | Bile salts emulsify fats and enable colipase-pancreatic lipase hydrolysis"
   - "prerequisite | Histology of Upper GIT (General Plan, Esophagus and Stomach) | Parietal, chief, mucous, and G-cells synthesize gastric juice components"
-  - "prerequisite | Histology of Liver, Gallbladder and Pancreas | Exocrine acini secrete zymogens while ductal cells secrete alkaline bicarbonate"
+  - "prerequisite | Histology of Pancreas | Exocrine acini secrete zymogens while ductal cells secrete alkaline bicarbonate"
   - "related | Acid-Base Disorders, ABG Interpretation and Potassium Imbalance | Gastric HCl loss from vomiting causes hypochloremic metabolic alkalosis"
   - "disease | Peptic Ulcer Disease | Imbalance between acid-pepsin aggression and mucus-bicarbonate defense erodes mucosa"
 publish: true

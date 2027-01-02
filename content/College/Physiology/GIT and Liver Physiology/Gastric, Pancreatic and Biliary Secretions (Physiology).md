@@ -17,7 +17,9 @@ sources:
 connections:
   - "prerequisite | GIT Smooth Muscle, Electrical Activity and GI Hormones | Gastrin, CCK, and secretin regulate gastric, pancreatic, and biliary secretion"
   - "prerequisite | Histology of Upper GIT (General Plan, Esophagus and Stomach) | Oxyntic parietal, chief, ECL, and antral G-cell microscopic architecture"
-  - "prerequisite | Histology of Liver, Gallbladder and Pancreas | Pancreatic acini, intercalated ducts, bile canaliculi, and gallbladder mucosa"
+  - "prerequisite | Histology of Liver | Bile canaliculi and portal triads transport hepatocyte-derived bile"
+  - "prerequisite | Histology of Gallbladder | Microvillous columnar mucosa concentrates bile and contracts via CCK"
+  - "prerequisite | Histology of Pancreas | Pancreatic acini and intercalated ducts secrete enzymes and bicarbonate"
   - "related | Enteric Nervous System, Mastication, Swallowing and Gastric Physiology | Gastric mucosal barrier, vagovagal reflexes, and enterogastric braking"
   - "related | Salivary, Gastric and Pancreatic Secretions (Digestion & Peptic Ulcer) | Biochemical enzyme mechanisms, HCl pump details, and peptic ulcer therapy"
   - "related | Beta-Oxidation, Cholesterol Synthesis, LDL and Bile Acids | Hepatic cholesterol conversion into primary and conjugated bile acids"

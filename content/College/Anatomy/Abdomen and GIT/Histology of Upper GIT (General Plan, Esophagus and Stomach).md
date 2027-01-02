@@ -19,7 +19,8 @@ sources:
 connections:
   - "prerequisite | Stomach (Gross Anatomy) | Gross divisions correspond to cardiac, fundic, and pyloric gland zones"
   - "related | Histology of Small and Large Intestine | Continues the four-layer wall plan with absorptive villi and goblet cells"
-  - "related | Histology of Liver, Gallbladder and Pancreas | Accessory glands empty digestive secretions into foregut lumen"
+  - "related | Histology of Liver | Hepatocytes produce bile draining into foregut duodenum"
+  - "related | Histology of Pancreas | Exocrine acini empty digestive enzymes into foregut lumen"
   - "related | GIT Embryology — General Origin, Mesenteries and Foregut | Endoderm forms mucosal epithelium; splanchnic mesoderm forms wall layers"
   - "disease | Barrett Esophagus | Chronic acid reflux causes intestinal metaplasia with goblet cells"
   - "disease | Pernicious Anemia | Autoimmune destruction of parietal cells eliminates intrinsic factor and vitamin B12 absorption"
