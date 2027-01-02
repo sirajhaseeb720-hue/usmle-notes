@@ -51,6 +51,9 @@ publish: true
 | **2. Portal Lobule** | **Triangle:** **Portal triad** at center; **3 central veins** at corners | Exocrine **bile secretion** unit — all hepatocytes draining bile into one central bile ductule |
 | **3. Hepatic Acinus (of Rappaport)** | **Diamond / Oval:** Short axis = portal tract vessels between two triads; apices = two central veins | **Metabolic & pathological zonation:**<br/>- **Zone 1 (Periportal):** Highest O₂/nutrients; oxidative metabolism, first to regenerate, first hit by viral hepatitis/periportal toxins<br/>- **Zone 2 (Intermediate)**<br/>- **Zone 3 (Pericentral / Centrilobular):** **Lowest O₂** (closest to central vein) → **FIRST to undergo ischemic necrosis, fatty change, alcoholic injury, and acetaminophen toxicity!** |
 
+![[Histology Hepatobiliary - Hepatic Lobule Portal Lobule and Acinus.webp|560]]
+*Comparison of the three models of hepatic organization: **classic hepatic lobule** (hexagonal, centered on central vein), **portal lobule** (triangular, centered on portal triad), and **hepatic acinus** (diamond-shaped with Zones I, II, and III).*
+
 ### Structures of the Portal Triad (Portal Canal)
 Located in the loose connective tissue at the corners of classic lobules:
 1. **Branch of Hepatic Portal Vein (Portal Venule):** **Largest lumen**, thin wall, endothelial lining (carries ~75% of blood).
