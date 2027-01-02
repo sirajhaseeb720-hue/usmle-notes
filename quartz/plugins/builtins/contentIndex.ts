@@ -40,6 +40,7 @@ export const contentIndexDefaults: Required<Omit<ContentIndexConfig, "enabled" |
   rssFullHtml: false,
   rssSlug: "index",
   includeEmptyFiles: true,
+  includeContent: true,
 }
 
 export type ContentIndexMap = Map<FullSlug, ContentDetails>
@@ -303,16 +304,17 @@ export function generateRSSFeed(
  * one the page's frontmatter sets for the date type (absent otherwise). `description` is
  * RSS-only.
  */
-export function serializeContentIndex(idx: ContentIndexMap): string {
+export function serializeContentIndex(idx: ContentIndexMap, includeContent = true): string {
   const simplified = Object.fromEntries(
-    Array.from(idx).map(([slug, { date, description: _description, ...rest }]) => {
+    Array.from(idx).map(([slug, { date, description: _description, content, ...rest }]) => {
+      const base = includeContent ? { ...rest, content } : rest
       const hasDate = date instanceof Date && !isNaN(date.getTime()) && !buildTimeDates.has(date)
-      if (!hasDate) return [slug, rest]
+      if (!hasDate) return [slug, base]
       return [
         slug,
         frontmatterDates.has(date)
-          ? { ...rest, date: date.toISOString(), dateFromFrontmatter: true }
-          : { ...rest, date: date.toISOString() },
+          ? { ...base, date: date.toISOString(), dateFromFrontmatter: true }
+          : { ...base, date: date.toISOString() },
       ]
     }),
   )
@@ -340,7 +342,7 @@ export const ContentIndex: QuartzEmitterPlugin<ContentIndexConfig> = (userOpts) 
         ),
       )
     }
-    const serialized = serializeContentIndex(index)
+    const serialized = serializeContentIndex(index, opts.includeContent ?? true)
     outputs.push(await write(ctx, joinSegments("static", "contentIndex"), ".json", serialized))
     if (isOffline(ctx.argv)) {
       // offline builds load it with a <script> (util/offline.ts)

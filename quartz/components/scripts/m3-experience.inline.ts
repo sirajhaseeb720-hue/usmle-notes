@@ -2037,14 +2037,15 @@ async function syncOfflineLibrary(opts: { manual: boolean; forceVerify: boolean 
       return
     }
 
-    // Polite bounded concurrency (4 requests at a time)
+    // Polite bounded concurrency (gentler in background auto-sync to keep mobile scrolling smooth)
     let cursor = 0
     let failedCount = 0
-    const CONCURRENCY = 4
+    let quotaExceeded = false
+    const CONCURRENCY = opts.manual ? 4 : 2
 
     const worker = async () => {
       while (cursor < toFetch.length) {
-        if (controller.signal.aborted) return
+        if (controller.signal.aborted || quotaExceeded) return
         const idx = cursor++
         const item = toFetch[idx]
         if (!item) continue
@@ -2067,15 +2068,22 @@ async function syncOfflineLibrary(opts: { manual: boolean; forceVerify: boolean 
           } else {
             failedCount++
           }
-        } catch {
+        } catch (err) {
           if (controller.signal.aborted) return
+          const errName = err instanceof Error ? err.name : ""
+          const errMsg = err instanceof Error ? err.message : ""
+          if (errName === "QuotaExceededError" || /quota/i.test(errMsg)) {
+            quotaExceeded = true
+            controller.abort()
+            return
+          }
           failedCount++
         } finally {
           pwaSyncProgress.done++
           pwaSyncProgress.bytesDone += item.size
-          if (pwaSyncProgress.done % 4 === 0 || pwaSyncProgress.done === pwaSyncProgress.total) {
+          if (pwaSyncProgress.done % 12 === 0 || pwaSyncProgress.done === pwaSyncProgress.total) {
             writeOfflineHashes(savedHashes)
-            syncPwaSheetState()
+            if (appearanceOpen) syncPwaSheetState()
           }
         }
       }
@@ -2083,6 +2091,12 @@ async function syncOfflineLibrary(opts: { manual: boolean; forceVerify: boolean 
 
     await Promise.all(Array.from({ length: Math.min(CONCURRENCY, toFetch.length) }, () => worker()))
     writeOfflineHashes(savedHashes)
+
+    if (quotaExceeded) {
+      const savedSoFar = Math.max(0, pwaSyncProgress.done - failedCount)
+      showSnackbar(`Browser storage full · saved ${savedSoFar} items offline`)
+      return
+    }
 
     if (controller.signal.aborted) {
       showSnackbar("Offline download paused")
@@ -2244,13 +2258,21 @@ function initPwaOnce() {
     }
   })
 
-  // Quietly run incremental background sync if Offline Library is already enabled on this device
+  // Quietly run incremental background sync when idle if Offline Library is already enabled
   if (isOfflineLibraryEnabled() && navigator.onLine) {
-    window.setTimeout(() => {
-      if (isOfflineLibraryEnabled() && navigator.onLine && !pwaSyncInProgress) {
-        void syncOfflineLibrary({ manual: false, forceVerify: false })
+    const scheduleIdleSync = () => {
+      const run = () => {
+        if (isOfflineLibraryEnabled() && navigator.onLine && !pwaSyncInProgress) {
+          void syncOfflineLibrary({ manual: false, forceVerify: false })
+        }
       }
-    }, 3500)
+      if ("requestIdleCallback" in window) {
+        window.requestIdleCallback(run, { timeout: 6000 })
+      } else {
+        run()
+      }
+    }
+    window.setTimeout(scheduleIdleSync, 5000)
   }
 }
 

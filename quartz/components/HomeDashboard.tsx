@@ -21,50 +21,89 @@ interface DisciplineMeta {
   order: number
 }
 
+interface SubBranch {
+  slugSegment: string
+  displayName: string
+  folderSlug: FullSlug
+  count: number
+}
+
 interface FolderGroup {
+  groupKey: string
   slugSegment: string
   displayName: string
   folderSlug: FullSlug
   notes: QuartzPluginData[]
+  subBranches: Map<string, SubBranch>
   meta: DisciplineMeta
 }
 
 const KNOWN_DISCIPLINES: Record<string, DisciplineMeta> = {
+  anatomy: {
+    theme: "neuro",
+    shape: "arch",
+    subtitle: "Gross anatomy, neuroanatomy, histology & embryology",
+    order: 1,
+  },
+  biochemistry: {
+    theme: "pharm",
+    shape: "squircle",
+    subtitle: "Metabolism, enzymes, genetics & endocrine signaling",
+    order: 2,
+  },
+  physiology: {
+    theme: "dch",
+    shape: "circle",
+    subtitle: "Organ systems, homeostasis & physiological pathways",
+    order: 3,
+  },
+  pathology: {
+    theme: "plum",
+    shape: "scallop",
+    subtitle: "Disease mechanisms, histopathology & lab correlations",
+    order: 4,
+  },
   pharmacology: {
     theme: "pharm",
     shape: "squircle",
     subtitle: "Drug classes, mechanisms & toxicities",
-    order: 1,
+    order: 5,
   },
   microbiology: {
     theme: "micro",
     shape: "clover",
     subtitle: "Pathogens, virulence & antimicrobials",
-    order: 2,
+    order: 6,
   },
   neurology: {
     theme: "neuro",
     shape: "arch",
     subtitle: "Neuroanatomy, tracts & cranial nerves",
-    order: 3,
+    order: 7,
+  },
+  "neurology-and-special-senses": {
+    theme: "neuro",
+    shape: "arch",
+    subtitle: "Neuroanatomy, tracts & special senses",
+    order: 7,
   },
   "forensic-medicine": {
     theme: "forensic",
     shape: "scallop",
     subtitle: "Toxicology, poisoning & clinical forensics",
-    order: 4,
+    order: 8,
   },
   dch: {
     theme: "dch",
     shape: "circle",
     subtitle: "Community medicine, pediatrics & OSPEs",
-    order: 5,
+    order: 9,
   },
   "clinical-skills": {
     theme: "clinical",
     shape: "pill",
     subtitle: "Bedside procedures & ward protocols",
-    order: 6,
+    order: 10,
   },
 }
 
@@ -79,10 +118,11 @@ function hashString(input: string): number {
   return Math.abs(h)
 }
 
-function formatFolderName(slugSegment: string, relativePath?: string): string {
-  if (relativePath && relativePath.includes("/")) {
-    const raw = relativePath.split("/")[0]?.trim()
-    if (raw) return raw
+function formatSegmentName(slugSegment: string, relativePath?: string, segIndex = 0): string {
+  if (relativePath) {
+    const rawParts = relativePath.split("/")
+    const raw = rawParts[segIndex]?.trim()
+    if (raw && !raw.toLowerCase().endsWith(".md")) return raw
   }
   return slugSegment
     .split("-")
@@ -105,6 +145,33 @@ function getDisciplineMeta(slugSegment: string): DisciplineMeta {
 function DisciplineIcon({ slugSegment }: { slugSegment: string }) {
   const key = slugSegment.toLowerCase()
   switch (key) {
+    case "anatomy":
+      // Spine / Structural anatomy
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v18" />
+          <path d="M7 6.5c1.6 1 3.3 1.5 5 1.5s3.4-.5 5-1.5" />
+          <path d="M6.5 11c1.8 1 3.6 1.5 5.5 1.5s3.7-.5 5.5-1.5" />
+          <path d="M7.5 15.5c1.5.9 3 1.3 4.5 1.3s3-.4 4.5-1.3" />
+          <circle cx="12" cy="4.2" r="1.2" fill="currentColor" stroke="none" />
+        </svg>
+      )
+    case "biochemistry":
+      // Molecular hexagon / metabolism
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polygon points="12 3 18.5 6.8 18.5 14.2 12 18 5.5 14.2 5.5 6.8" />
+          <circle cx="12" cy="10.5" r="2.3" />
+          <path d="M12 18v3M5.5 14.2 3 15.7M18.5 14.2 21 15.7" />
+        </svg>
+      )
+    case "physiology":
+      // Activity / physiological waveform
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 12h4l2.5-6.5L12.5 18l3-9 2 3H22" />
+        </svg>
+      )
     case "pharmacology":
       // Capsule / Pill
       return (
@@ -114,6 +181,7 @@ function DisciplineIcon({ slugSegment }: { slugSegment: string }) {
         </svg>
       )
     case "microbiology":
+    case "pathology":
       // Microscope / Bio-cell
       return (
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -124,6 +192,7 @@ function DisciplineIcon({ slugSegment }: { slugSegment: string }) {
         </svg>
       )
     case "neurology":
+    case "neurology-and-special-senses":
       // Brain / Neural network
       return (
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -176,8 +245,8 @@ function DisciplineIcon({ slugSegment }: { slugSegment: string }) {
 const HomeDashboard: QuartzComponent = ({ fileData, allFiles, cfg }: QuartzComponentProps) => {
   if (fileData.slug !== "index") return null
 
-  const folderMap = new Map<string, FolderGroup>()
-  let totalNotes = 0
+  const validNotes: QuartzPluginData[] = []
+  const topStats = new Map<string, { directNotes: number; subFolders: Set<string> }>()
 
   for (const page of allFiles) {
     const slug = page.slug
@@ -185,26 +254,82 @@ const HomeDashboard: QuartzComponent = ({ fileData, allFiles, cfg }: QuartzCompo
     if (slug.startsWith("tags/") || slug === "tags") continue
     if (slug.endsWith("/index")) continue
 
-    totalNotes += 1
-
+    validNotes.push(page)
     const parts = slug.split("/")
-    const folderSeg = parts.length > 1 ? parts[0] : "general"
-    const existing = folderMap.get(folderSeg)
-    if (existing) {
-      existing.notes.push(page)
-    } else {
-      folderMap.set(folderSeg, {
-        slugSegment: folderSeg,
-        displayName: formatFolderName(folderSeg, page.relativePath),
-        folderSlug: `${folderSeg}/index` as FullSlug,
-        notes: [page],
-        meta: getDisciplineMeta(folderSeg),
-      })
+    const top = parts.length > 1 ? parts[0] : "general"
+    let stat = topStats.get(top)
+    if (!stat) {
+      stat = { directNotes: 0, subFolders: new Set() }
+      topStats.set(top, stat)
+    }
+    if (parts.length === 2) {
+      stat.directNotes += 1
+    } else if (parts.length >= 3) {
+      stat.subFolders.add(parts[1])
+    }
+  }
+
+  // Unwrap top-level container folders (e.g., College -> Anatomy, Biochemistry, Physiology;
+  // General Principles -> Microbiology; Organ Systems -> Neurology) when they hold no direct notes
+  // so the dashboard surfaces real study disciplines instead of collapsing into one giant card.
+  const unwrappedTops = new Set<string>()
+  for (const [top, stat] of topStats.entries()) {
+    if (stat.directNotes === 0 && stat.subFolders.size > 0) {
+      unwrappedTops.add(top)
+    }
+  }
+
+  const folderMap = new Map<string, FolderGroup>()
+  const totalNotes = validNotes.length
+
+  for (const page of validNotes) {
+    const slug = page.slug!
+    const parts = slug.split("/")
+    const top = parts.length > 1 ? parts[0] : "general"
+    const isUnwrapped = unwrappedTops.has(top) && parts.length >= 3
+
+    const discSegIdx = isUnwrapped ? 1 : 0
+    const discSegment = parts.length > discSegIdx + 1 ? parts[discSegIdx] : "general"
+    const groupKey = isUnwrapped ? `${parts[0]}/${parts[1]}` : discSegment
+    const folderSlug = `${groupKey}/index` as FullSlug
+
+    let group = folderMap.get(groupKey)
+    if (!group) {
+      group = {
+        groupKey,
+        slugSegment: discSegment,
+        displayName: formatSegmentName(discSegment, page.relativePath, discSegIdx),
+        folderSlug,
+        notes: [],
+        subBranches: new Map(),
+        meta: getDisciplineMeta(discSegment),
+      }
+      folderMap.set(groupKey, group)
+    }
+    group.notes.push(page)
+
+    // Track direct sub-branches (e.g., Head and Neck, CNS, Carbohydrates and Diabetes)
+    const subIdx = discSegIdx + 1
+    if (parts.length > subIdx + 1) {
+      const subSeg = parts[subIdx]
+      const subPath = parts.slice(0, subIdx + 1).join("/")
+      const existingSub = group.subBranches.get(subPath)
+      if (existingSub) {
+        existingSub.count += 1
+      } else {
+        group.subBranches.set(subPath, {
+          slugSegment: subSeg,
+          displayName: formatSegmentName(subSeg, page.relativePath, subIdx),
+          folderSlug: `${subPath}/index` as FullSlug,
+          count: 1,
+        })
+      }
     }
   }
 
   const folders = Array.from(folderMap.values()).sort((a, b) => {
     if (a.meta.order !== b.meta.order) return a.meta.order - b.meta.order
+    if (b.notes.length !== a.notes.length) return b.notes.length - a.notes.length
     return a.displayName.localeCompare(b.displayName)
   })
 
@@ -230,9 +355,13 @@ const HomeDashboard: QuartzComponent = ({ fileData, allFiles, cfg }: QuartzCompo
           <span class="m3-hero-dot" aria-hidden="true" />
           <span>Medical Study Hub</span>
           <span class="m3-hero-sep" aria-hidden="true">·</span>
-          <span>{totalNotes} {totalNotes === 1 ? "Note" : "Notes"}</span>
+          <span>
+            {totalNotes} {totalNotes === 1 ? "Note" : "Notes"}
+          </span>
           <span class="m3-hero-sep" aria-hidden="true">·</span>
-          <span>{folders.length} {folders.length === 1 ? "Discipline" : "Disciplines"}</span>
+          <span>
+            {folders.length} {folders.length === 1 ? "Discipline" : "Disciplines"}
+          </span>
         </div>
 
         <h1 class="m3-hero-title">{heroTitle}</h1>
@@ -257,19 +386,28 @@ const HomeDashboard: QuartzComponent = ({ fileData, allFiles, cfg }: QuartzCompo
 
       <div class="m3-section-heading-row">
         <h2 class="m3-section-heading">Browse by Discipline</h2>
-        <span class="m3-section-count">{folders.length} subjects</span>
+        <span class="m3-section-count">
+          {folders.length} {folders.length === 1 ? "subject" : "subjects"}
+        </span>
       </div>
 
       <div class="m3-subject-grid">
         {folders.map((folder) => {
           const folderHref = resolveRelative(fileData.slug!, folder.folderSlug)
-          const previewNotes = folder.notes.slice(0, 4)
-          const remainingCount = folder.notes.length - previewNotes.length
           const noteWord = folder.notes.length === 1 ? "note" : "notes"
+          const subBranchList = Array.from(folder.subBranches.values()).sort((a, b) => {
+            if (b.count !== a.count) return b.count - a.count
+            return a.displayName.localeCompare(b.displayName)
+          })
+          const hasSubBranches = subBranchList.length > 0
+          const visibleSubs = subBranchList.slice(0, 6)
+          const remainingSubs = subBranchList.length - visibleSubs.length
+          const previewNotes = folder.notes.slice(0, 4)
+          const remainingNotes = folder.notes.length - previewNotes.length
 
           return (
             <div
-              key={folder.slugSegment}
+              key={folder.groupKey}
               class="m3-subject-card"
               data-discipline={folder.meta.theme}
             >
@@ -283,7 +421,9 @@ const HomeDashboard: QuartzComponent = ({ fileData, allFiles, cfg }: QuartzCompo
                   <DisciplineIcon slugSegment={folder.slugSegment} />
                 </a>
                 <a href={folderHref} class="m3-subject-count-pill">
-                  <span>{folder.notes.length} {noteWord}</span>
+                  <span>
+                    {folder.notes.length} {noteWord}
+                  </span>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12h14" />
                     <path d="m12 5 7 7-7 7" />
@@ -300,24 +440,52 @@ const HomeDashboard: QuartzComponent = ({ fileData, allFiles, cfg }: QuartzCompo
                 <p class="m3-subject-desc">{folder.meta.subtitle}</p>
               </div>
 
-              <ul class="m3-subject-topics" aria-label={`${folder.displayName} notes`}>
-                {previewNotes.map((note) => {
-                  const noteHref = resolveRelative(fileData.slug!, note.slug!)
-                  const noteTitle = note.frontmatter?.title ?? note.slug
-                  return (
-                    <li key={note.slug}>
-                      <a href={noteHref} class="m3-topic-pill internal" data-slug={note.slug}>
-                        {noteTitle}
-                      </a>
-                    </li>
-                  )
-                })}
-                {remainingCount > 0 && (
-                  <li>
-                    <a href={folderHref} class="m3-topic-pill m3-topic-more">
-                      +{remainingCount} more
-                    </a>
-                  </li>
+              <ul
+                class="m3-subject-topics"
+                aria-label={hasSubBranches ? `${folder.displayName} units` : `${folder.displayName} notes`}
+              >
+                {hasSubBranches ? (
+                  <>
+                    {visibleSubs.map((sub) => {
+                      const subHref = resolveRelative(fileData.slug!, sub.folderSlug)
+                      return (
+                        <li key={sub.folderSlug}>
+                          <a href={subHref} class="m3-topic-pill internal">
+                            <span>{sub.displayName}</span>
+                            <span class="m3-topic-count">{sub.count}</span>
+                          </a>
+                        </li>
+                      )
+                    })}
+                    {remainingSubs > 0 && (
+                      <li>
+                        <a href={folderHref} class="m3-topic-pill m3-topic-more">
+                          +{remainingSubs} more {remainingSubs === 1 ? "unit" : "units"}
+                        </a>
+                      </li>
+                    )}
+                  </>
+                ) : (
+                  <>
+                    {previewNotes.map((note) => {
+                      const noteHref = resolveRelative(fileData.slug!, note.slug!)
+                      const noteTitle = note.frontmatter?.title ?? note.slug
+                      return (
+                        <li key={note.slug}>
+                          <a href={noteHref} class="m3-topic-pill internal" data-slug={note.slug}>
+                            {noteTitle}
+                          </a>
+                        </li>
+                      )
+                    })}
+                    {remainingNotes > 0 && (
+                      <li>
+                        <a href={folderHref} class="m3-topic-pill m3-topic-more">
+                          +{remainingNotes} more
+                        </a>
+                      </li>
+                    )}
+                  </>
                 )}
               </ul>
             </div>

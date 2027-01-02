@@ -478,10 +478,10 @@ function buildExcerpt(
   text: string,
 ): string {
   const candidate = cleanText(snapshot) || cleanText(description) || text
-  if (candidate.length <= 240) return candidate
-  const sliced = candidate.slice(0, 240)
+  if (candidate.length <= 180) return candidate
+  const sliced = candidate.slice(0, 180)
   const lastSpace = sliced.lastIndexOf(" ")
-  return (lastSpace > 140 ? sliced.slice(0, lastSpace) : sliced).trim() + "…"
+  return (lastSpace > 100 ? sliced.slice(0, lastSpace) : sliced).trim() + "…"
 }
 
 const CONNECTION_ROLE_MAP: Record<string, ConnectionRole> = {
@@ -1045,7 +1045,7 @@ export function buildKnowledgeArtifacts(content: ProcessedContent[]): {
 
     const rankedTerms = Array.from(vec.entries())
       .sort((a, b) => b[1] - a[1])
-      .slice(0, 18)
+      .slice(0, 12)
       .map(([term]) => term)
     topTermsMap.set(slug, rankedTerms)
   }
@@ -1248,7 +1248,7 @@ export function buildKnowledgeArtifacts(content: ProcessedContent[]): {
       filePath: src.filePath,
       aliases: src.aliases,
       tags: src.tags,
-      headings: src.headings,
+      headings: src.headings.filter((h) => h.depth <= 1).slice(0, 10),
       excerpt: src.excerpt,
       folderPath: src.folderPath,
       folderSlugs: src.folderSlugs,
@@ -1258,7 +1258,7 @@ export function buildKnowledgeArtifacts(content: ProcessedContent[]): {
       backlinks: (backlinksMap.get(src.slug) ?? []).sort(),
       unresolvedLinks: (unresolvedMap.get(src.slug) ?? []).sort(),
       topTerms: topTermsMap.get(src.slug) ?? [],
-      related: relatedCandidates.slice(0, 10),
+      related: relatedCandidates.slice(0, 6),
     }
   }
 

@@ -196,6 +196,8 @@ export interface ContentIndexConfig extends BuiltinToggle {
   rssSlug?: string
   /** Include pages without text content. Default `true`. */
   includeEmptyFiles?: boolean
+  /** Include full plain-text `content` in `static/contentIndex.json`. Set `false` when using a separate lazy search index. Default `true`. */
+  includeContent?: boolean
 }
 
 export interface QuartzConfig {

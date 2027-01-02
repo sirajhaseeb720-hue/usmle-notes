@@ -521,6 +521,7 @@ body[data-slug="index"] > #quartz-root > #quartz-body > main.center {
 .m3-topic-pill {
   display: inline-flex;
   align-items: center;
+  gap: 0.36rem;
   max-width: 100%;
   padding: 0.26rem 0.68rem !important;
   border-radius: var(--md-sys-shape-full) !important;
@@ -547,6 +548,21 @@ body[data-slug="index"] > #quartz-root > #quartz-body > main.center {
     background-color: var(--card-pill) !important;
     border-color: transparent;
   }
+}
+
+.m3-topic-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.2rem;
+  padding: 0 0.3rem;
+  border-radius: var(--md-sys-shape-full);
+  background-color: color-mix(in srgb, var(--card-ink) 12%, transparent);
+  color: var(--card-ink);
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.45;
+  flex-shrink: 0;
 }
 
 // Desktop Keyboard Shortcut Hint Strip on Home

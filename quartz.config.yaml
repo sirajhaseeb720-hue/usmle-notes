@@ -4,7 +4,7 @@ configuration:
   pageTitleSuffix: " | Note Vault"
   enableSPA: true
   enablePopovers: true
-  prefetch: viewport
+  prefetch: hover
   locale: en-US
   # Update baseUrl once you pick your Cloudflare Pages subdomain or custom domain
   baseUrl: usmle-notes.pages.dev
@@ -58,6 +58,7 @@ configuration:
   contentIndex:
     enableSiteMap: true
     enableRSS: true
+    includeContent: false
 plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
@@ -143,7 +144,7 @@ plugins:
   - source: "@quartz-community/explorer"
     enabled: true
     options:
-      folderDefaultState: open
+      folderDefaultState: collapsed
     layout:
       position: left
       priority: 50

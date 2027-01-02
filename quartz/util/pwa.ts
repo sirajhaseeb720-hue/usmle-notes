@@ -86,7 +86,6 @@ function isAppShellFile(rel: string): boolean {
   if (/^component-[a-f0-9]+\.css$/i.test(rel)) return true
   if (/^static\/icons-[a-f0-9]+\.svg$/i.test(rel)) return true
   if (rel === "static/contentIndex.json") return true
-  if (rel === "static/knowledgeGraph.json") return true
   if (rel === "static/encryptedContentIndex.json") return true
   if (rel === "static/icon.svg" || rel === "static/icon.png") return true
   if (rel === "static/pwa-192.png" || rel === "static/pwa-512.png") return true
@@ -588,9 +587,11 @@ self.addEventListener("fetch", (event) => {
 
   if (url.origin !== self.location.origin) return;
 
-  // Always fresh when online for search/explorer index, cached fallback offline
+  // Always fresh when online for search/explorer/graph indexes, cached fallback offline
   if (
     url.pathname === "/static/contentIndex.json" ||
+    url.pathname === "/static/knowledgeGraph.json" ||
+    url.pathname === "/static/knowledgeSearch.json" ||
     url.pathname === "/static/encryptedContentIndex.json"
   ) {
     event.respondWith(handleNetworkFirstJson(request, url));
@@ -655,6 +656,12 @@ function buildCloudflareHeaders(): string {
 /static/contentIndex.json
   Cache-Control: public, max-age=0, must-revalidate
 
+/static/knowledgeGraph.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+/static/knowledgeSearch.json
+  Cache-Control: public, max-age=0, must-revalidate
+
 /attachments/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
 `
@@ -691,24 +698,29 @@ export async function emitPwaAssets(outputDir: string, cfg: GlobalConfiguration)
     }
 
     if (rel.endsWith(".html")) {
+      // Skip lightweight alias/permalink meta-refresh redirect stubs from offline manifest
+      const isRedirectStub = size < 4096 && buf.toString("utf-8").includes('http-equiv="refresh"')
+      if (isRedirectStub) continue
+
       const url = toCleanPageUrl(rel)
       entries.push({ url, hash, size, kind: "page" })
       totalBytes += size
       pageCount++
-      // Count real study notes (exclude home, folder index, tag pages, and meta-refresh redirects)
+      // Count real study notes (exclude home, folder index, and tag pages)
       if (rel !== "index.html" && !rel.endsWith("/index.html") && !rel.startsWith("tags/")) {
-        const headSample = buf.subarray(0, 600).toString("utf-8")
-        if (!headSample.includes('http-equiv="refresh"')) {
-          noteCount++
-        }
+        noteCount++
       }
     } else if (rel.startsWith("attachments/")) {
       const url = encodeUrlPath(rel)
       entries.push({ url, hash, size, kind: "attachment" })
       totalBytes += size
       attachmentCount++
-    } else if (rel.startsWith("static/plugins/")) {
-      // Include lazy Mermaid/plugin runtime chunks so diagrams render offline too
+    } else if (
+      rel.startsWith("static/plugins/") ||
+      rel === "static/knowledgeGraph.json" ||
+      rel === "static/knowledgeSearch.json"
+    ) {
+      // Include lazy plugin chunks and knowledge search/graph indexes so offline study stays complete
       const url = encodeUrlPath(rel)
       entries.push({ url, hash, size, kind: "asset" })
       totalBytes += size

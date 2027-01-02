@@ -2188,11 +2188,9 @@
     height: 270px;
     width: 100%;
 
-    // Keep .graph-container laid out (non-zero dimensions) so PixiJS never crashes on 0x0 canvas
+    // Hide native WebGL/PixiJS container in Tree mode so IntersectionObserver never mounts it until Network mode
     .graph-container {
-      visibility: hidden;
-      opacity: 0;
-      pointer-events: none;
+      display: none;
     }
 
     .kg-sidebar-tree-host {
@@ -2229,12 +2227,10 @@ body > .global-graph-outer {
 
   // Consistent modal frame in BOTH Tree & Network modes (no jarring resize!)
   &[data-kg-mode="tree"] {
-    // Keep .global-graph-container laid out behind shell so PixiJS never hits 0x0 geometry crashes
-    & > .global-graph-container {
-      position: absolute !important;
-      visibility: hidden !important;
-      opacity: 0 !important;
-      pointer-events: none !important;
+    // Keep native WebGL/PixiJS container unmounted & hidden in Tree mode (saves mobile RAM/GPU)
+    & > .global-graph-container,
+    & > .global-graph-container-deferred {
+      display: none !important;
     }
 
     & > .global-graph-hint {

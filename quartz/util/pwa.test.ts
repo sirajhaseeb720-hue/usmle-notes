@@ -28,6 +28,10 @@ describe("emitPwaAssets", () => {
         path.join(tmpDir, "neurology", "cranial-nerves.html"),
         "<html><body>Cranial Nerves</body></html>",
       )
+      await fs.writeFile(
+        path.join(tmpDir, "cn-alias.html"),
+        '<!DOCTYPE html><html><head><meta http-equiv="refresh" content="0; url=/neurology/cranial-nerves"></head></html>',
+      )
       await fs.writeFile(path.join(tmpDir, "index-abc12345.css"), "body{}")
       await fs.writeFile(path.join(tmpDir, "index-og-image.webp"), "og-binary")
       await fs.writeFile(path.join(tmpDir, "static", "contentIndex.json"), "{}")
@@ -61,6 +65,7 @@ describe("emitPwaAssets", () => {
       assert.ok(urls.includes("/attachments/diagram.png"))
       assert.ok(urls.includes("/static/plugins/obsidian-flavored-markdown/pele/lazy.js"))
       assert.ok(!urls.includes("/404"))
+      assert.ok(!urls.includes("/cn-alias"))
       assert.ok(!urls.some((u) => u.includes("og-image")))
       assert.ok(offline.appShell.includes("/offline"))
       assert.ok(offline.appShell.includes("/index-abc12345.css"))

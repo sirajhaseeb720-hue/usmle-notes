@@ -189,19 +189,20 @@ let debounceTimer = null
 if (fs.existsSync(VAULT_ROOT)) {
   fs.watch(VAULT_ROOT, { recursive: true }, (_eventType, filename) => {
     if (!filename) return
-    const normalized = filename.replace(/\\/g, "/")
+    const normalized = filename.replace(/\\/g, "/").replace(/^\/+|\/+$/g, "")
+    const segments = normalized.split("/")
+    // Ignore hidden files/dirs (.obsidian, .trash, .git, .OBSIDIANTEST, .DS_Store) and temp files
     if (
-      normalized.startsWith(".obsidian/") ||
-      normalized.startsWith(".trash/") ||
-      normalized.startsWith(".git/") ||
-      normalized.endsWith(".DS_Store")
+      segments.some((seg) => seg.startsWith(".")) ||
+      normalized.endsWith(".tmp") ||
+      normalized.endsWith("~")
     ) {
       return
     }
     clearTimeout(debounceTimer)
     debounceTimer = setTimeout(() => {
       syncAndRebuild(normalized)
-    }, 400)
+    }, 1000)
   })
 } else {
   console.error(`[watch] Vault folder not found: ${VAULT_ROOT}`)

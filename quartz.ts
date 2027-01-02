@@ -9,8 +9,10 @@ import M3Experience from "./quartz/components/M3Experience"
 import SmartSearch from "./quartz/components/SmartSearch"
 import TreeGraphEnhancer from "./quartz/components/TreeGraphEnhancer"
 import { KnowledgeGraph } from "./quartz/plugins/emitters/knowledgeGraph"
+import { LazyImages } from "./quartz/plugins/transformers/lazyImages"
 
 const config = await loadQuartzConfig()
+config.plugins.transformers.push(LazyImages())
 config.plugins.emitters.push(KnowledgeGraph())
 
 // Replace default @quartz-community/search with SmartSearch (related recommendations + branching tree)

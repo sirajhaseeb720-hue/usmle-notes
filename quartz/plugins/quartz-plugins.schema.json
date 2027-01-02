@@ -413,6 +413,10 @@
                 "includeEmptyFiles": {
                   "type": "boolean",
                   "description": "Include pages without text. Default true."
+                },
+                "includeContent": {
+                  "type": "boolean",
+                  "description": "Include full page text in static/contentIndex.json. Default true."
                 }
               }
             }
@@ -1183,6 +1187,10 @@
                 "includeEmptyFiles": {
                   "type": ["boolean", "null"],
                   "description": "Include pages without text. Default true."
+                },
+                "includeContent": {
+                  "type": ["boolean", "null"],
+                  "description": "Include full page text in static/contentIndex.json. Default true."
                 }
               }
             },

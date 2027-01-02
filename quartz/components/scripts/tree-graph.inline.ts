@@ -261,10 +261,33 @@ function setupTreeGraphEnhancer(): () => void {
     cleanups.push(() => globalOuter.removeEventListener("click", onBackdropClick))
   }
 
+  const globalGraphContainer =
+    globalOuter?.querySelector<HTMLElement>(".global-graph-container, .global-graph-container-deferred") ??
+    null
+
+  const isSidebarTreeVisible = (): boolean => {
+    if (!sidebarTreeHost || !graphOuter) return false
+    if (window.innerWidth <= 1200) return false
+    if (document.documentElement.classList.contains("right-sidebar-collapsed")) return false
+    return graphOuter.offsetParent !== null
+  }
+
   const syncModeUI = () => {
     const effectiveMode: GraphViewMode = hasNativeGraph ? mode : "tree"
     graphEl?.setAttribute("data-kg-mode", effectiveMode)
     activeModalOuter.setAttribute("data-kg-mode", effectiveMode)
+
+    // Prevent @quartz-community/graph from booting a hidden full-vault PixiJS WebGL + D3
+    // simulation while the user is in Tree mode — only enable it when switching to Network mode.
+    if (globalGraphContainer) {
+      if (effectiveMode === "tree") {
+        globalGraphContainer.classList.remove("global-graph-container")
+        globalGraphContainer.classList.add("global-graph-container-deferred")
+      } else {
+        globalGraphContainer.classList.remove("global-graph-container-deferred")
+        globalGraphContainer.classList.add("global-graph-container")
+      }
+    }
 
     for (const btn of [...sidebarToggleBtns, ...fsModeBtns]) {
       const active = btn.dataset.graphMode === effectiveMode
@@ -279,7 +302,7 @@ function setupTreeGraphEnhancer(): () => void {
   }
 
   const ensureSidebarTree = async () => {
-    if (!sidebarTreeHost) return
+    if (!isSidebarTreeVisible() || !sidebarTreeHost) return
     if (!graphData) graphData = await loadKnowledgeGraph()
     if (!graphData) return
     const focus = resolveCurrentPageFocus(graphData)
@@ -332,7 +355,10 @@ function setupTreeGraphEnhancer(): () => void {
         void ensureFullscreenTree()
       }
     } else {
-      window.dispatchEvent(new Event("resize"))
+      requestAnimationFrame(() => {
+        document.dispatchEvent(new CustomEvent("render") as unknown as CustomEventMap["render"])
+        window.dispatchEvent(new Event("resize"))
+      })
     }
   }
 
@@ -501,6 +527,22 @@ function setupTreeGraphEnhancer(): () => void {
   syncModeUI()
   if (hasNativeGraph && mode === "tree") {
     void ensureSidebarTree()
+    // Lazily mount sidebar tree if the user later expands a collapsed right sidebar or resizes to desktop
+    const onSidebarReveal = () => {
+      if (mode === "tree" && !sidebarTree && isSidebarTreeVisible()) {
+        void ensureSidebarTree()
+      }
+    }
+    window.addEventListener("resize", onSidebarReveal, { passive: true })
+    const rootObserver = new MutationObserver(onSidebarReveal)
+    rootObserver.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["class"],
+    })
+    cleanups.push(() => {
+      window.removeEventListener("resize", onSidebarReveal)
+      rootObserver.disconnect()
+    })
   }
 
   return () => {
