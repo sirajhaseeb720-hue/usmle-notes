@@ -7,6 +7,9 @@ aliases:
   - Damping Reflex
   - Flexor Reflex
   - Crossed Extensor Reflex
+  - Postural and Locomotive Reflexes
+  - Positive Supportive Reaction
+  - Scratch Reflex
   - Spinal Shock
   - Brown-Séquard Syndrome
   - UMN vs LMN Lesions
@@ -17,6 +20,7 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Physiology: Neurophysiology & CNS)
+  - Study Guides/CNS  ANS Module - AY2025.pdf (Block B — Spinal Organization, Muscle Sensory Receptors & Motor/Postural Reflexes)
   - Guyton and Hall Textbook of Medical Physiology (Ch. 49, PDF p. 596; Ch. 55, PDF pp. 656–667; Ch. 56, PDF pp. 673–674)
 connections:
   - "prerequisite | Spinal Cord, Cauda Equina and Tracts | Gray horn anatomy and ascending-descending tract decussations"
@@ -29,8 +33,8 @@ publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers **muscle spindle structure and function** (intrafusal fibers, Ia/II afferents, dynamic/static γ-efferents, α–γ coactivation, and Golgi tendon organ comparison), **muscle stretch (myotatic) reflex** (dynamic vs. static, knee jerk, clonus), **damping (signal-averaging) reflex**, **flexor (withdrawal) and crossed extensor reflexes**, **spinal cord organization, complete transection, spinal shock, and Brown-Séquard syndrome**, and a full **UMN vs. LMN lesion** comparison.
-> **Core Viva Takeaway:** ==Muscle spindles detect muscle length and velocity (Ia/II afferents → monosynaptic stretch reflex & movement damping), Golgi tendon organs detect tension (Ib → disynaptic inhibition), acute cord transection triggers **spinal shock** (areflexia + BP drop to ~40 mm Hg) before spasticity and mass reflexes emerge, and **UMN lesions** produce spastic hyperreflexia with a positive Babinski sign whereas **LMN lesions** produce flaccid areflexia with atrophy and fasciculations.==
+> Covers **muscle spindle structure and function** (intrafusal fibers, Ia/II afferents, dynamic/static γ-efferents, α–γ coactivation, and Golgi tendon organ comparison), **muscle stretch (myotatic) reflex** (dynamic vs. static, knee jerk, clonus), **damping (signal-averaging) reflex**, **flexor (withdrawal) and crossed extensor reflexes**, **postural, locomotive & muscle spasm reflexes** (positive supportive/magnet reaction, cord righting, reciprocal stepping/mark-time/gallop/stumble reflexes, scratch reflex, fracture/peritonitis/cramp spasm), **spinal cord organization, complete transection, spinal shock, and Brown-Séquard syndrome**, and a full **UMN vs. LMN lesion** comparison.
+> **Core Viva Takeaway:** ==Muscle spindles detect muscle length and velocity (Ia/II afferents → monosynaptic stretch reflex & movement damping), Golgi tendon organs detect tension (Ib → disynaptic inhibition), intrinsic spinal reciprocal-inhibition circuits execute postural and locomotive reflexes (positive supportive, mark-time stepping, gallop, scratch), acute cord transection triggers **spinal shock** (areflexia + BP drop to ~40 mm Hg) before spasticity and mass reflexes emerge, and **UMN lesions** produce spastic hyperreflexia with a positive Babinski sign whereas **LMN lesions** produce flaccid areflexia with atrophy and fasciculations.==
 
 ---
 
@@ -146,7 +150,41 @@ flowchart LR
 
 ---
 
-## 5. Spinal Cord Transection, Spinal Shock & Brown-Séquard Syndrome
+## 5. Postural, Locomotive & Muscle Spasm Reflexes of the Spinal Cord (Guyton Ch. 55)
+
+Even without supraspinal input from the brain, the spinal cord contains intrinsic interneuronal circuits (**central pattern generators** and **reciprocal innervation loops**) capable of executing sophisticated postural, stepping, and protective reflexes.
+
+### A. Postural Reflexes of the Cord
+1. ==**Positive Supportive Reaction & Magnet Reaction:**==
+   - **Mechanism:** Pressure applied to the **footpad** of a decerebrate or well-healed chronic spinal animal activates a complex interneuronal circuit that **stiffens and extends the limb** powerfully against the pressure — sufficiently strong to support the animal's body weight.
+   - **Magnet Reaction:** The exact locus of pressure on the footpad dictates the direction of limb extension (pressure on one edge causes extension toward that side), automatically preventing the animal from toppling to that side.
+2. **Cord "Righting" Reflexes:**
+   - When a chronic spinal animal is laid on its side, it makes uncoordinated postural movements attempting to raise itself back to a standing position — proving complex postural integration resides within the spinal cord itself.
+
+### B. Stepping & Walking Movements (Role of Reciprocal Innervation)
+| Locomotive Reflex | Neuronal Circuit & Reciprocal Innervation Mechanism | Functional / Viva Significance |
+| :--- | :--- | :--- |
+| **Single-Limb Rhythmic Stepping** | Mutually **reciprocal inhibition** circuits within a single half of the lumbar cord oscillate rhythmically between flexor and extensor pools (~1 s cycles) — persists even after longitudinal cord hemisection and sensory denervation | Demonstrates intrinsic spinal **central pattern generators (CPGs)** for walking |
+| **Stumbling Reaction (Stumble Reflex)** | When the top (dorsum) of the foot encounters an obstruction during forward swing, sensory feedback pauses forward thrust, **lifts the foot higher**, and places it over the obstacle | Shows the spinal cord acts as an adaptive, sensory-guided walking controller |
+| **Reciprocal Stepping of Opposite Limbs** | Commissural **reciprocal innervation** across the intact cord midline drives one limb forward while moving the opposite limb backward | Coordinates alternating bipedal / hindlimb stride |
+| ==**Diagonal Stepping ("Mark-Time" Reflex)**== | Holding a chronic high-spinal animal suspended so all four legs dangle stretches the limbs, triggering **diagonal stepping** (opposite forelimb + hindlimb move together) via long **propriospinal reciprocal innervation** | Classic spinal demonstration of whole-cord four-limb walking circuitry |
+| ==**Gallop Reflex**== | Equal bilateral stretch/pressure stimuli applied to both sides simultaneously cause **both forelimbs to move backward in unison** while **both hindlimbs move forward in unison** *(unequal stimulation triggers diagonal walking)* | Explains how symmetrical ground contact sustains galloping vs. asymmetrical contact sustaining walking |
+
+### C. Scratch Reflex
+- **Stimulus:** Cutaneous **itch or tickle** sensation (e.g., a crawling flea).
+- **Two Integrated Spinal Functions:**
+  1. **Precise Position Sense:** Coordinates up to **19 limb muscles** simultaneously so the hind paw locates the exact point of irritation *(if the stimulus crosses the midline, the first paw stops and the opposite paw takes over)*.
+  2. **Rhythmic To-and-Fro Scratching:** Driven by oscillatory **reciprocal innervation** circuits analogous to stepping.
+
+### D. Spinal Cord Reflexes Causing Muscle Spasm
+Localized pain or irritation frequently triggers protective or pathological tonic spinal cord reflexes in humans:
+1. **Muscle Spasm Around a Broken Bone (Fracture Splinting):** Pain impulses from fractured bone edges reflexly cause surrounding muscles to contract tonically *(relieved by injecting local anesthetic at the fracture site or by deep general anesthesia)*.
+2. **Abdominal Muscle Guarding in Peritonitis:** Pain from an inflamed **parietal peritoneum** causes board-like reflex spasm of the abdominal wall muscles *(during intra-abdominal surgery, deep anesthesia is required to abolish this reflex and prevent bowel extrusion through the incision)*.
+3. **Muscle Cramps (Positive-Feedback Reflex):** Local irritating/metabolic triggers — ==**severe cold, ischemia (lack of blood flow), or overexercise**== — excite muscle sensory/pain endings → reflex spinal cord contraction → contraction further stimulates the same sensory receptors → **positive-feedback cycle** building into an intense, painful muscle cramp.
+
+---
+
+## 6. Spinal Cord Transection, Spinal Shock & Brown-Séquard Syndrome
 
 ### Complete Spinal Cord Transection & Spinal Shock
 Sudden complete transection of the spinal cord (e.g., upper cervical trauma) produces **two distinct temporal phases**:
@@ -185,7 +223,7 @@ Lateral **hemisection** (transection of one half) of the spinal cord produces a 
 
 ---
 
-## 6. Upper Motor Neuron (UMN) vs. Lower Motor Neuron (LMN) Lesions
+## 7. Upper Motor Neuron (UMN) vs. Lower Motor Neuron (LMN) Lesions
 
 - **Upper Motor Neurons (UMNs):** Descending motor neurons originating in the cerebral cortex (corticospinal/corticobulbar tracts) and brainstem nuclei that synapse on spinal interneurons or anterior horn motor neurons.
 - **Lower Motor Neurons (LMNs):** Anterior horn α-motor neurons (and brainstem cranial nerve motor nuclei) plus their peripheral axons — the **"final common pathway"** directly innervating skeletal muscle.
@@ -228,3 +266,5 @@ Lateral **hemisection** (transection of one half) of the spinal cord produces a 
 >    **A:** Below the hemisection: **ipsilateral** UMN spastic paralysis and **ipsilateral** loss of DCML modalities (vibration, proprioception, fine touch); **contralateral** loss of pain and temperature (2–6 segments below the lesion per Guyton); segmental ipsilateral LMN paralysis at the level of injury; crude touch preserved.
 > 9. **Q: Give four key features that immediately distinguish an UMN lesion from an LMN lesion.**
 >    **A:** **UMN:** spastic hypertonia, hyperreflexia/clonus, **positive Babinski sign**, no fasciculations/minimal disuse atrophy. **LMN:** flaccid hypotonia, hypo/areflexia, absent/normal plantar response, **severe denervation atrophy with fasciculations**.
+> 10. **Q: Differentiate the positive supportive (magnet) reaction, mark-time reflex, and gallop reflex, and explain the mechanism of muscle cramps.**
+>     **A:** The **positive supportive reaction** extends a limb rigidly in response to footpad pressure (extending toward the pressed edge = **magnet reaction**). The **mark-time reflex** is diagonal four-limb stepping (opposite forelimb + hindlimb via reciprocal innervation) when a spinal animal's legs dangle, whereas the **gallop reflex** moves both forelimbs together and both hindlimbs together upon equal bilateral stretch/pressure. **Muscle cramps** arise from a spinal **positive-feedback reflex** triggered by local **cold, ischemia, or overexercise**.

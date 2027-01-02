@@ -9,6 +9,8 @@ aliases:
   - Referred Pain
   - Brain Analgesia System
   - Gate Control Theory of Pain
+  - Thermal Sensations
+  - Cold and Warmth Receptors
 date: 2027-01-02
 tags:
   - college
@@ -16,7 +18,8 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Physiology: Neurophysiology & CNS)
-  - Guyton Medical Physiology (Ch. 49, pp. 588–596 [book pp. 621–629])
+  - Study Guides/CNS  ANS Module - AY2025.pdf (Block B — Pain Physiology, Analgesia & Thermal Sensations)
+  - Guyton Medical Physiology (Ch. 49, pp. 588–599 [book pp. 621–632])
 connections:
   - "prerequisite | Neurons, Synapses, Neurotransmitters and Nerve Fibers | A-delta and C fibers plus glutamate and substance P mediate pain"
   - "compare | Sensory Receptors, Ascending Tracts and Somatosensory Cortex | Anterolateral pain tracts contrast with DCML tactile pathways"
@@ -28,8 +31,8 @@ publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> **Study Guide Checklist:** Pain (definition, physiological purpose, fast vs. slow pain, superficial/deep/visceral pain, referred pain & dermatomal rule, hyperalgesia & allodynia) · Pain receptors / nociceptors (non-adapting, mechanical/thermal/chemical stimuli & mediators) · Pain fibers ($A\delta$ vs. $C$) · Dual pain pathways (**neospinothalamic** vs. **paleospinothalamic** tracts) · Pain neurotransmitters (**glutamate** & **substance P**) · Brain analgesia / descending pain suppression system (PAG, raphe magnus, enkephalins, serotonin, gate-control inhibition).
-> **Core Viva Takeaway:** ==Fast-sharp pain== travels via myelinated ==$A\delta$ fibers== (**glutamate**) through the ==neospinothalamic tract== (lamina I → VPL thalamus → S-I) for rapid protective withdrawal, while ==slow-chronic pain== travels via unmyelinated ==$C$ fibers== (**substance P**) through the ==paleospinothalamic tract== (laminae II–III → V → brainstem reticular formation & intralaminar thalamus) for emotional suffering and arousal; the brain suppresses both via the descending ==PAG (enkephalin) → raphe magnus (serotonin) → dorsal horn (enkephalin)== analgesia system and ==$A\beta$ tactile gate-control inhibition==.
+> **Study Guide Checklist:** Pain (definition, physiological purpose, fast vs. slow pain, superficial/deep/visceral pain, referred pain & dermatomal rule, hyperalgesia & allodynia) · Pain receptors / nociceptors (non-adapting, mechanical/thermal/chemical stimuli & mediators) · Pain fibers ($A\delta$ vs. $C$) · Dual pain pathways (**neospinothalamic** vs. **paleospinothalamic** tracts) · Pain neurotransmitters (**glutamate** & **substance P**) · Brain analgesia / descending pain suppression system (PAG, raphe magnus, enkephalins, serotonin, gate-control inhibition) · **Physiology of thermal sensations** (cold vs. warmth receptors, discharge curves 5–50°C, paradoxical cold, metabolic/$Q_{10}$ & TRP mechanism, adaptation, spatial summation, anterolateral transmission).
+> **Core Viva Takeaway:** ==Fast-sharp pain== travels via myelinated ==$A\delta$ fibers== (**glutamate**) through the ==neospinothalamic tract== (lamina I → VPL thalamus → S-I) for rapid protective withdrawal, while ==slow-chronic pain== travels via unmyelinated ==$C$ fibers== (**substance P**) through the ==paleospinothalamic tract== (laminae II–III → V → brainstem reticular formation & intralaminar thalamus) for emotional suffering and arousal; the brain suppresses both via the descending ==PAG (enkephalin) → raphe magnus (serotonin) → dorsal horn (enkephalin)== analgesia system and ==$A\beta$ tactile gate-control inhibition==, while **thermal sensations** travel parallel to pain via ==$A\delta$ cold receptors (3–10× denser, peak ~24–25°C)== and ==$C$ warmth receptors (peak ~43–45°C)== up the contralateral anterolateral tract.
 
 ---
 
@@ -158,6 +161,49 @@ Derived from three large precursor proteins — all bind the same opioid recepto
 
 ---
 
+## 5. Physiology of Thermal Sensations (Guyton Ch. 49)
+
+Humans discriminate thermal gradations from **freezing cold → cold → cool → indifferent → warm → hot → burning hot** using three receptor populations: **cold receptors**, **warmth receptors**, and **pain receptors** (cold-pain & heat-pain at extremes).
+
+### A. Cold vs. Warmth Receptors (Location, Density & Fibers)
+- **Location & Density:** Located **immediately beneath the skin** at discrete, separated spots. ==**Cold receptors are 3–10× more numerous**== than warmth receptors across most of the body (e.g., **15–25 cold spots/cm²** in the lips, **3–5/cm²** in the fingers, and **<1/cm²** on broad areas of the trunk).
+
+| Feature | Cold Receptors | Warmth Receptors |
+| :--- | :--- | :--- |
+| **Histology / Structure** | Definitive branched small myelinated ending protruding into bottom surfaces of basal epidermal cells *(plus some free nerve endings)* | Presumed **free nerve endings** *(not distinctly identified histologically)* |
+| **Peripheral Nerve Fiber** | Thinly myelinated ==**Type $A\delta$**== (conduction velocity up to ==**20 m/s**==; minor $C$-fiber contribution) | Unmyelinated ==**Type $C$**== (conduction velocity ==**0.4–2 m/s**==) |
+| **Active Temperature Range** | **10–40°C** (peak ==**~24–25°C**==) + **paradoxical cold >45°C** | **30–49°C** (peak ==**~43–45°C**==) |
+| **Molecular TRP Channel** | **TRPM8** *(also activated by **menthol**)* | **TRPV3 / TRPV4** (warmth); **TRPV1** (noxious heat >43–45°C / **capsaicin**) |
+
+### B. Discharge Frequency Curves (5°C–50°C)
+
+![[Physio CNS - Thermal Receptors Discharge Curve.webp|420]]
+*Discharge frequencies at different skin temperatures (5–60°C) of a cold-pain fiber, a cold fiber, a warmth fiber, and a heat-pain fiber showing overlapping coding and thermal pain thresholds (Guyton Fig. 49-10, p. 598 [book p. 631]).*
+
+1. **Freezing Cold Pain (<10–15°C):** Only **cold-pain fibers** fire *(if skin actually freezes, even these cease firing → numbness)*.
+2. **Cold Receptors (10–40°C):** Begin discharging around 10–15°C, reach **peak frequency at ~24–25°C**, and fade out just above 40°C.
+   - ==**Paradoxical Cold Discharge (>45°C):**== Above ~45°C, some cold receptors paradoxically start firing again *(likely due to thermal damage to the cold endings)* — explaining why touching scalding-hot water can momentarily feel icy!
+3. **Warmth Receptors (30–49°C):** Begin discharging above ~30°C, **peak around ~43–45°C**, and fade out by ~49°C. Between ~30–36°C, balanced firing of cold and warmth fibers produces the **"indifferent"** thermal zone.
+4. **Burning Heat Pain (>45°C):** **Heat-pain nociceptors** discharge steeply above **45°C** (the threshold of thermal tissue damage). Because extreme cold and extreme heat both primarily excite pain endings, **freezing cold and burning hot feel almost identical**.
+
+### C. Mechanism of Stimulation, Adaptation & Spatial Summation
+- **Stimulation Mechanism (Metabolic $Q_{10}$ Effect + TRP Channels):**
+  - Guyton emphasizes that thermal receptors are excited by temperature-induced shifts in **intracellular metabolic rate** — chemical reaction rates change **more than 2-fold per 10°C change** ($Q_{10}$ effect), chemically altering receptor potential.
+  - At the molecular level, thermosensitive **TRP (transient receptor potential) cation channels** (**TRPM8** for cold/menthol; **TRPV1** for burning heat/capsaicin) directly gate $Na^+/Ca^{2+}$ influx.
+- **Adaptation (Strong Phasic + Steady Static Response):**
+  - Upon an abrupt fall or rise in skin temperature, thermal receptors fire a powerful **phasic (rate-of-change)** burst that adapts rapidly over the first few seconds and more slowly over 30+ minutes, but ==**never adapts 100%**== (retains a steady **static** discharge).
+  - *Everyday Example:* Skin actively cooling feels far colder than skin held at the same steady cold temperature — explaining the sharp thermal shock upon stepping into a hot bath or walking outdoors in winter.
+- **Spatial Summation:** Because receptor density per small patch is sparse, small areas judge temperature poorly; however, when the **entire body surface** is exposed simultaneously, **spatial summation** detects rapid changes as tiny as ==**0.01°C**== *(whereas a 100× larger change may go unnoticed on a 1 cm² skin spot)*.
+
+### D. Central Transmission Pathway of Thermal Signals
+Thermal signals ascend strictly **parallel to pain pathways**:
+1. Enter the dorsal horn and ascend/descend a few segments in **Lissauer's tract**.
+2. Terminate mainly in dorsal horn **laminae I, II, and III** → synapse on 2nd-order projection neurons.
+3. Cross immediately in the **anterior white commissure** → ascend in the contralateral **anterolateral (spinothalamic) tract**.
+4. Terminate in **(1) brainstem reticular areas** and **(2) the ventrobasal complex (VPL/VPM) of the thalamus**, with a few fibers relayed to **S-I somatosensory cortex** *(removing the entire postcentral gyrus reduces, but does **not** abolish, the ability to discriminate temperature gradations)*.
+
+---
+
 ## High-Yield Viva Questions
 
 > [!question] Rapid-Fire Table Viva Q&A
@@ -181,3 +227,7 @@ Derived from three large precursor proteins — all bind the same opioid recepto
 >    Rubbing activates large myelinated **$A\beta$ tactile fibers**, which excite inhibitory dorsal horn interneurons to suppress $A\delta$/$C$ pain transmission by **local lateral inhibition**.
 > 10. **What is the difference between hyperalgesia and allodynia?**
 >     **Hyperalgesia** is an exaggerated pain response to a *painful* stimulus (primary = peripheral sensitization e.g. sunburn; secondary = central facilitation). **Allodynia** is pain triggered by a *normally non-painful* stimulus (e.g., light touch in trigeminal neuralgia).
+> 11. **Compare cold and warmth receptors in terms of relative density, nerve fiber type, and peak discharge temperatures.**
+>     **Cold receptors** are **3–10× more numerous** than warmth receptors, conduct via thinly myelinated **$A\delta$ fibers** (~20 m/s), peak at **~24–25°C** (active 10–40°C), and show **paradoxical cold discharge >45°C**. **Warmth receptors** conduct via unmyelinated **$C$ fibers** (0.4–2 m/s) and peak at **~43–45°C** (active 30–49°C); above **45°C** heat-pain fibers fire.
+> 12. **How are thermal receptors stimulated, why does hot bathwater feel hottest on first immersion, and what pathway carries thermal signals?**
+>     They respond to temperature-driven shifts in **intracellular metabolic rate** (>2-fold per 10°C — $Q_{10}$ effect) and **TRP channels** (TRPM8/TRPV1). Strong **phasic (rate-of-change)** firing followed by partial (never 100%) adaptation makes sudden temperature changes feel most intense, while **spatial summation** across the body detects **0.01°C** shifts. Signals travel via **Lissauer's tract → dorsal horn laminae I–III → contralateral anterolateral (spinothalamic) tract → brainstem reticular formation & VPL thalamus → S-I**.
