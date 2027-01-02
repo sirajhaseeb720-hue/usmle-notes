@@ -2,11 +2,13 @@
 title: "Renal Functions, GFR, Renal Blood Flow and Tubuloglomerular Feedback"
 aliases:
   - "Kidney Functions"
+  - "Cortical vs Juxtamedullary Nephrons"
   - "Urine Formation"
   - "Glomerular Filtration Rate"
   - "GFR"
   - "Renal Plasma Flow"
   - "Filtration Fraction"
+  - "Hormonal and Autacoid Control of GFR"
   - "Tubuloglomerular Feedback"
   - "Renal Autoregulation"
 date: 2027-01-02
@@ -16,6 +18,7 @@ tags:
   - viva
 sources:
   - "Important Viva Questions (2nd Year MBBS — Physiology: Renal Physiology & Body Fluids)"
+  - "Genitourinary-I AY2025.pdf (Block C: Urinary System — Structure of Nephron SGD, Urine Formation I/II & Autoregulation SGD)"
   - "Guyton & Hall Textbook of Medical Physiology, 13th Ed., Ch. 26 (Functional Anatomy and Urine Formation, pp. 323–333), Ch. 27 (Glomerular Filtration, Renal Blood Flow, and Their Control, pp. 335–346), & Ch. 28 (Clearance Methods, pp. 366–367)"
 connections:
   - "prerequisite | Kidney and Ureter | Gross retroperitoneal anatomy, renal hilum, and vascular supply"
@@ -29,14 +32,15 @@ publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> **Mandatory Viva Topics Covered (100%):**
+> **Mandatory GU-I & Viva Topics Covered (100%):**
 > 1. **Kidney functions** (8 Guyton homeostatic, excretory, endocrine, and metabolic functions)
-> 2. **Urine formation** (3 basic renal processes, excretion equation, glomerular filtration barrier & negative charge selectivity)
-> 3. **GFR (Glomerular Filtration Rate)** (definition, normal value 125 mL/min = 180 L/day, % of plasma filtered, Starling forces & net filtration pressure +10 mm Hg, all factors & arteriolar resistance effects)
-> 4. **Renal plasma flow (RPF), Renal blood flow (RBF) & Filtration fraction (FF)** (PAH clearance, 22% cardiac output, FF = 20%)
-> 5. **Tubuloglomerular feedback (TGF) & Autoregulation** (juxtaglomerular apparatus, 80–170 mm Hg plateau, dual response to low BP vs. **high BP / hypertension**, myogenic mechanism)
+> 2. **Nephron organization & renal microcirculation** (**cortical vs. juxtamedullary nephrons** & **two capillary beds in series**)
+> 3. **Urine formation** (3 basic renal processes, excretion equation, glomerular filtration barrier & negative charge selectivity)
+> 4. **GFR (Glomerular Filtration Rate)** (definition, normal value 125 mL/min = 180 L/day, % of plasma filtered, Starling forces & net filtration pressure +10 mm Hg, all factors, arteriolar resistance effects & **sympathetic/hormonal/autacoid control**)
+> 5. **Renal plasma flow (RPF), Renal blood flow (RBF) & Filtration fraction (FF)** (PAH clearance, 22% cardiac output, FF = 20%)
+> 6. **Tubuloglomerular feedback (TGF) & Autoregulation** (juxtaglomerular apparatus, 80–170 mm Hg plateau, dual response to low BP vs. **high BP / hypertension**, myogenic mechanism)
 >
-> **Core Viva Takeaway:** Receiving ==22% of cardiac output (~1100–1200 mL/min)==, the kidneys filter ==20% of renal plasma flow (625 mL/min)== to produce a normal **GFR of ==125 mL/min (180 L/day)==** driven by a ==+10 mm Hg Net Filtration Pressure==, and protect this rate across **80–170 mm Hg** arterial pressure via **macula densa tubuloglomerular feedback** and the **myogenic reflex**.
+> **Core Viva Takeaway:** Receiving ==22% of cardiac output (~1100–1200 mL/min)== across **two capillary beds in series** (high-pressure **glomerular ~60 mm Hg** for filtration → **efferent arteriole** → low-pressure **peritubular ~13 mm Hg** for reabsorption), the kidneys filter ==20% of renal plasma flow (625 mL/min)== to produce a normal **GFR of ==125 mL/min (180 L/day)==** driven by a ==+10 mm Hg Net Filtration Pressure==, and protect this rate across **80–170 mm Hg** arterial pressure via **macula densa tubuloglomerular feedback**, **myogenic autoregulation**, and balanced **hormonal/autacoid control**.
 
 ---
 
@@ -57,7 +61,33 @@ Per Guyton Ch. 26, the kidneys perform **eight essential homeostatic, endocrine,
 
 ---
 
-## 2. Urine Formation & Glomerular Filtration Barrier
+## 2. Nephron Organization & Renal Microcirculation (Guyton Ch. 26)
+
+Each human kidney contains **800,000–1,000,000 nephrons** (cannot regenerate; after age 40, functional nephrons fall ~10% per decade).
+
+### Two Capillary Beds in Series
+The renal circulation is unique in possessing **two capillary beds arranged in series**, separated by the **efferent arteriole** (which contributes ==~43% of total renal vascular resistance==, Guyton Table 27-3):
+1. **High-Pressure Glomerular Capillaries (==~60 mm Hg==; 60 → 59 mm Hg):** Drives rapid bulk **fluid filtration** (~180 L/day) into Bowman's capsule.
+2. **Efferent Arteriole (59 → 18 mm Hg):** Acts as an adjustable high-resistance valve separating the two beds.
+3. **Low-Pressure Peritubular Capillaries (==~13 mm Hg==; 18 → 8 mm Hg):** Permits rapid **tubular reabsorption** (~178.5 L/day) back into systemic venous blood.
+- **Physiological Significance:** By independently adjusting **afferent ($R_A$)** and **efferent ($R_E$)** arteriolar resistances, the kidneys simultaneously control hydrostatic pressure in both capillary beds to match glomerular filtration and tubular reabsorption to homeostatic needs.
+
+### Cortical vs. Juxtamedullary Nephrons
+
+![[Physio Renal - Cortical vs Juxtamedullary Nephrons.webp|420]]
+*Guyton Fig. 26-5: Structural and vascular differences between outer cortical nephrons (short loops of Henle, peritubular capillaries) and deep juxtamedullary nephrons (long loops of Henle reaching the inner medulla alongside U-shaped vasa recta).*
+
+| Feature | Cortical Nephrons | Juxtamedullary Nephrons |
+| :--- | :--- | :--- |
+| **Proportion of Total Nephrons** | ==**~70–80%**== | ==**~20–30%**== |
+| **Location of Glomeruli** | **Outer renal cortex** | **Deep cortex** near the corticomedullary junction |
+| **Loop of Henle Length** | **Short** — penetrates only a short distance into outer medulla | ==**Long**== — plunges deep into inner medulla (up to tips of renal papillae) |
+| **Peritubular Vasculature** | Extensive network of **peritubular capillaries** surrounding entire cortical tubule | Long efferent arterioles descend into medulla and divide into specialized hairpin ==**vasa recta**== running parallel to loops of Henle (receiving only ==1–2% of total RBF==) |
+| **Primary Physiological Role** | Bulk **glomerular filtration** and **proximal/distal reabsorption** | Generating and preserving the **corticomedullary osmotic gradient** (countercurrent multiplier & exchanger) for ==concentrated urine formation== |
+
+---
+
+## 3. Urine Formation & Glomerular Filtration Barrier
 
 ### Three Basic Renal Processes
 Every substance excreted in urine reflects the net sum of three regulated processes:
@@ -86,7 +116,7 @@ Although filtering **several hundred times** more water/solutes than ordinary ca
 
 ---
 
-## 3. Glomerular Filtration Rate (GFR)
+## 4. Glomerular Filtration Rate (GFR)
 
 ### Definition, Normal Values & Plasma Turnover
 - **Definition:** The volume of protein-free glomerular filtrate formed by all nephrons of both kidneys per unit time.
@@ -128,9 +158,25 @@ $$\text{GFR} = K_f \times \text{Net Filtration Pressure (NFP)} = K_f \times (P_G
 > - **Gold standard:** **Inulin clearance** ($C_{\text{inulin}} = \frac{U_{\text{inulin}} \times V}{P_{\text{inulin}}} = 125\text{ mL/min}$) — freely filtered, neither reabsorbed nor secreted.
 > - **Clinical routine:** **Creatinine clearance** (slightly overestimates true GFR due to minor tubular secretion, offset by slight plasma assay overestimation). Plasma creatinine is inversely proportional to GFR (50% drop in GFR → plasma creatinine doubles!).
 
+### Sympathetic, Hormonal & Autacoid Control of GFR and RBF (Guyton Ch. 27, Table 27-4)
+
+Beyond intrinsic autoregulation, systemic nerves, circulating hormones, and local renal **autacoids** fine-tune arteriolar resistance, RBF, and GFR:
+
+| Regulator | Source / Stimulus | Primary Arteriolar Action | Effect on RBF & GFR | Clinical & Viva Pearls |
+| :--- | :--- | :--- | :---: | :--- |
+| **Sympathetic Nervous System (SNS)** | Renal sympathetic nerves (innervate all renal vessels) | Mild/moderate tone: minimal hemodynamic effect (↑ tubular $\text{Na}^+$ uptake); **strong activation** constricts afferent & efferent arterioles | ==$\downarrow$ RBF, $\downarrow$ GFR== *(strong activation only)* | Activated in acute severe stress: **defense reaction, brain ischemia, severe hemorrhage** |
+| **Norepinephrine & Epinephrine** | Adrenal medulla (parallel SNS) | Constrict afferent and efferent arterioles | ==$\downarrow$ RBF, $\downarrow$ GFR== | Minimal resting effect; major vasoconstriction in extreme states (severe hemorrhage) |
+| **Endothelin** | Damaged vascular endothelial cells | Potent renal vasoconstrictor | ==$\downarrow$ RBF, $\downarrow$ GFR== | Aids hemostasis; elevated in **preeclampsia (toxemia of pregnancy), acute renal failure, and chronic uremia** |
+| **Angiotensin II** ★ | Circulating hormone & local renal autacoid (low $\text{Na}^+$, volume depletion, hypoperfusion) | ==**Preferentially constricts efferent arterioles**== *(afferent arterioles protected by NO & prostaglandins)* | $\downarrow$ RBF;<br>==**$\leftrightarrow$ GFR (prevents $\downarrow$)**== | Preserves $P_G$, GFR, and urea/creatinine excretion during hypoperfusion while lowering peritubular $P_c$ & raising FF to boost $\text{Na}^+/\text{H}_2\text{O}$ reabsorption! |
+| **Endothelial-Derived Nitric Oxide (NO)** | Vascular endothelium (basal tonic release) | Vasodilates renal arterioles ($\downarrow$ renal vascular resistance) | ==$\uparrow$ RBF, $\uparrow$ GFR== | Basal NO is essential for normal $\text{Na}^+/\text{H}_2\text{O}$ excretion; endothelial damage & ↓ NO in **hypertension / atherosclerosis** promotes renal vasoconstriction |
+| **Prostaglandins ($\text{PGE}_2$, $\text{PGI}_2$) & Bradykinin** | Local renal autacoids | Vasodilate renal vessels — especially **dampen afferent constriction** by SNS & Ang II | ==$\uparrow$ RBF, $\uparrow$ GFR== *(tends to $\uparrow$)* | Minor role in unstressed health, but **vital protective buffer** during volume depletion or high SNS/Ang II states |
+
+> [!danger] Clinical Viva Pearl — NSAIDs & Acute Kidney Injury
+> Under stressful states with high sympathetic tone or Angiotensin II (e.g., **volume depletion, dehydration, heart failure, or post-surgery**), vasodilator prostaglandins ($\text{PGE}_2, \text{PGI}_2$) keep the **afferent arteriole open** to protect GFR. Administering **NSAIDs** (aspirin, ibuprofen) inhibits prostaglandin synthesis → unopposed afferent vasoconstriction → ==sharp fall in RBF and GFR (acute renal failure)==!
+
 ---
 
-## 4. Renal Plasma Flow (RPF), Renal Blood Flow (RBF) & Filtration Fraction (FF)
+## 5. Renal Plasma Flow (RPF), Renal Blood Flow (RBF) & Filtration Fraction (FF)
 
 - **Renal Blood Flow (RBF):** ==**~1100–1200 mL/min**== in a 70-kg man = ==**~22% of cardiac output**==, even though both kidneys account for only **0.4% of total body weight** (~150 g each)!
   - *Why so high?* Not for oxygen demand (arteriovenous $\text{O}_2$ extraction is low), but to supply abundant plasma for high GFR. Renal $\text{O}_2$ consumption correlates linearly with active $\text{Na}^+$ reabsorption.
@@ -143,7 +189,7 @@ $$\text{Filtration Fraction (FF)} = \frac{\text{GFR}}{\text{RPF}} = \frac{125\te
 
 ---
 
-## 5. Tubuloglomerular Feedback (TGF) & Renal Autoregulation
+## 6. Tubuloglomerular Feedback (TGF) & Renal Autoregulation
 
 ### Autoregulation of GFR and RBF
 - **Definition:** The intrinsic ability of the kidneys to maintain **GFR and RBF relatively constant (<10% change)** despite wide fluctuations in systemic mean arterial pressure between ==**75–160 mm Hg** (widely cited **80–170 mm Hg**)==.
@@ -214,3 +260,7 @@ flowchart LR
 >    In renal hypoperfusion, GFR relies on TGF-driven **renin → Angiotensin II → efferent arteriolar constriction** to maintain $P_G$. Blocking Ang II dilates the efferent arteriole, crashing $P_G$ and GFR.
 > 9. **Why does GFR increase 20–30% after a high-protein meal or in uncontrolled diabetes?**
 >    Increased PCT $\text{Na}^+$-amino acid or $\text{Na}^+$-glucose cotransport lowers NaCl delivery to the **macula densa**, activating TGF-mediated **afferent arteriolar vasodilation** and raising GFR.
+> 10. **How do cortical and juxtamedullary nephrons differ, and why are the renal capillary beds arranged in series?**
+>     **Cortical nephrons** (70–80%) have outer-cortex glomeruli, short loops of Henle, and peritubular capillaries; **juxtamedullary nephrons** (20–30%) lie deep near the medulla with **long loops of Henle** and **vasa recta** (1–2% RBF) essential for urine concentration. Two capillary beds in series — **glomerular (~60 mm Hg)** and **peritubular (~13 mm Hg)** separated by the **efferent arteriole** — enable rapid filtration followed immediately by rapid tubular reabsorption.
+> 11. **Why do NSAIDs precipitate a fall in GFR during volume depletion?**
+>     During volume depletion, renal vasodilator **prostaglandins ($\text{PGE}_2, \text{PGI}_2$)** protect the **afferent arteriole** against SNS and Angiotensin II vasoconstriction. Blocking prostaglandins with NSAIDs leaves afferent vasoconstriction unopposed, dropping $P_G$, RBF, and GFR.

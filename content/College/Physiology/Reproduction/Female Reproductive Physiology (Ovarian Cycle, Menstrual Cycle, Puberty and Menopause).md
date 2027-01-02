@@ -12,7 +12,8 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Physiology: Reproduction)
-  - Guyton Medical Physiology (Ch. 82, pp. 982–999)
+  - Genitourinary-I AY2025.pdf (Block A/B: Ovarian Cycle I/II, Endometrial Cycle I/II, Functions of Estrogen & Progesterone SGD, Menopause SGD)
+  - Guyton & Hall Textbook of Medical Physiology, 13th Ed. (Ch. 82, pp. 982–999)
 connections:
   - "prerequisite | Female Reproductive System | Gross anatomy of ovaries, fallopian tubes, uterus, cervix, and broad ligament"
   - "prerequisite | Histology of Female Reproductive System and Breast | Ovarian follicle stages, corpus luteum histology, and endometrial structural layers"
@@ -24,7 +25,7 @@ publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers the **Ovarian (Ovulatory) Cycle** (follicular phase, two-cell two-gonadotropin estrogen synthesis, dominant follicle selection & atresia), **Ovulation** (exact definition, **LH surge** trigger/timing/roles, proteolytic & prostaglandin rupture mechanism, clinical indicators), **Corpus Luteum** (luteinization, secretions, 12-day lifespan → corpus albicans vs. hCG rescue in pregnancy), **Endometrial / Menstrual Cycle** (proliferative, secretory, and menstrual phases correlated with ovarian hormones; estrogen vs. progesterone functions), **Fertility Period** (oocyte/sperm viability & rhythm method), **Puberty** (GnRH/kisspeptin activation, Tanner sequence, menarche), and **Menopause** (follicular exhaustion, ↑↑ FSH/LH, clinical effects).
+> Covers the **Ovarian (Ovulatory) Cycle** (**follicular vs. luteal phase comparison**, two-cell two-gonadotropin estrogen synthesis, dominant follicle selection & atresia), **Ovulation** (exact definition, **LH surge** trigger/timing/roles, proteolytic & prostaglandin rupture mechanism, clinical indicators), **Corpus Luteum** (luteinization, secretions, 12-day lifespan → corpus albicans vs. hCG rescue in pregnancy), **Endometrial / Menstrual Cycle** (proliferative, secretory, and menstrual phases correlated with ovarian hormones; **estrogen & progesterone functions including fetal-to-adult primary sexual differentiation**), **Fertility Period** (oocyte/sperm viability & rhythm method), **Puberty** (GnRH/kisspeptin activation, Tanner sequence, menarche), and **Menopause** (follicular exhaustion, ↑↑ FSH/LH, clinical effects).
 > **Core Viva Takeaway:** In a 28-day cycle, sustained high late-follicular ==estradiol== flips from negative to ==positive feedback==, triggering the ==LH surge== (6–10× rise peaking ==~16 h before ovulation== on Day 14), which completes Meiosis I, ruptures the Graafian follicle via **collagenase + prostaglandins**, and forms the ==corpus luteum== (**progesterone >> estrogen** for ~12 days); abrupt progesterone/estrogen withdrawal triggers **spiral artery vasospasm → menstruation** (~40 mL non-clotting blood), while **menopause** reflects ovarian follicular exhaustion (**↓↓ estrogen → ↑↑ FSH & LH**).
 
 ---
@@ -94,6 +95,18 @@ Under the massive **LH surge**, rapid follicular **progesterone** secretion acti
   1. **No Fertilization (Involution):** Deprived of LH/FSH support, the corpus luteum is programmed to involute after ==~12 days== (~**Day 26** of a 28-day cycle, 2 days before menstruation), losing lipid/secretory function to become a white fibrous scar (==corpus albicans==). The sudden withdrawal of **progesterone, estrogen, and inhibin** simultaneously **(a)** triggers **menstruation** and **(b)** releases anterior pituitary inhibition → **FSH rises** → recruits follicles for the next cycle!
   2. **Fertilization & Pregnancy (Rescue):** Implanting syncytiotrophoblast secretes ==hCG== (LH-like) starting 8–9 days post-ovulation → rescues and doubles the size of the corpus luteum (**corpus luteum of pregnancy**), maintaining progesterone & estrogen for the **first 2–4 months** until the placenta takes over (~weeks 7–12).
 
+### Side-by-Side Comparison: Follicular Phase vs. Luteal Phase
+
+| Feature | Follicular (Preovulatory) Phase | Luteal (Postovulatory) Phase |
+| :--- | :--- | :--- |
+| **Days (28-Day Cycle)** | **Days 1–14** *(variable length across cycles)* | **Days 14–28** *(==constant 13–15 days== before next menses)* |
+| **Dominant Ovarian Structure** | Growing cohort (6–12) → single **dominant Graafian follicle** (1–1.5 cm) | **Corpus luteum** (~1.5 cm) → **corpus albicans** (if no fertilization) |
+| **Dominant Hormone** | ==**$\beta$-Estradiol ($\text{E}_2$)**== (rising to late-follicular peak) | ==**Progesterone**== (>> $\beta$-estradiol + **inhibin A**) |
+| **Pituitary Feedback** | **Negative feedback** early (FSH drops → atresia of non-dominant follicles) → flips to ==**transient positive feedback**== (sustained high $\text{E}_2$ for 2–3 days) triggering **LH surge** | Strong **negative feedback** (progesterone + $\text{E}_2$ + inhibin A) suppressing FSH & LH to nadir 3–4 days pre-menses |
+| **Endometrial Correlate** | **Menstrual** (Days 1–5) → **Proliferative phase** (Days 5–14; straight tubular glands, 3–5 mm) | **Secretory phase** (Days 15–28; tortuous corkscrew glands, coiled spiral arteries, "uterine milk", 5–6 mm) |
+| **Cervical Mucus** | Thin, watery, stretchy (**high spinnbarkeit**, ferning — sperm-permissive) | Thick, scant, tenacious plug (hostile to sperm) |
+| **Basal Body Temperature (BBT)** | Lower baseline | ==**Elevated by +0.5°F (+0.3–0.5°C)**== (progesterone thermogenic effect) |
+
 ---
 
 ## 4. Endometrial (Menstrual) Cycle & Ovarian Hormone Functions
@@ -123,6 +136,10 @@ flowchart LR
 | **Breasts** | Develops **stroma, extensive ductal system**, and **fat deposition** (mature female breast shape) | Develops **lobules and alveoli** (secretory differentiation) & breast swelling *(does NOT cause milk release — prolactin does!)* |
 | **Skeleton & Metabolism** | Inhibits osteoclasts (via ==osteoprotegerin==); **stronger epiphyseal closure** than testosterone (females stop growing earlier!); deposits subcutaneous fat in breasts, **buttocks & thighs**; soft vascular skin; slight BMR ↑ & mild $\text{Na}^+/\text{H}_2\text{O}$ retention | Raises **basal body temperature** (+0.5°F / +0.3–0.5°C); stimulates medullary respiratory center (↑ minute ventilation in pregnancy); metabolized by liver → **urinary pregnanediol** |
 | **Body Hair** | Minimal effect *(female pubic & axillary hair is driven mainly by **adrenal androgens**!)* | Minimal effect |
+
+#### Fetal-to-Adult Female Primary Sexual Differentiation
+- **Fetal Primary Sexual Differentiation (Default Female Pathway):** In a 46,XX fetus lacking the Y-chromosome ==*SRY* gene== (and thus lacking testes, **anti-Müllerian hormone [AMH]**, and fetal Leydig **testosterone/DHT**), internal and external genitalia develop along the **intrinsic default female pathway** — **paramesonephric (Müllerian) ducts** form the fallopian tubes, uterus, cervix, and upper vagina (while mesonephric/Wolffian ducts regress), the **urogenital sinus** forms the lower vagina, and the **genital tubercle, urethral folds, and labioscrotal swellings** differentiate into the clitoris, labia minora, and labia majora (independent of fetal ovarian estrogen).
+- **Pubertal Estrogen-Driven Maturation:** At puberty, the ~20-fold rise in ovarian **$\beta$-estradiol** drives adult maturation of all primary sexual organs — enlarging the **ovaries, fallopian tubes, uterus (2–3×), vagina** (converting thin cuboidal epithelium into resilient stratified squamous epithelium), and **external genitalia** (fat deposition in mons pubis and labia majora) alongside secondary female sexual characteristics.
 
 ---
 
