@@ -14,10 +14,12 @@ tags:
   - biochemistry/git-digestion
   - viva
 sources:
+  - GIT-I Module - AY2025.pdf (Block D — Biochemistry: Saliva, Gastric Juice, HCl Synthesis/Regulation & Protective/Therapeutic Mechanisms, Pancreatic Juice)
   - Important Viva Questions — Sorted (2nd Year MBBS — Biochemistry: GIT Digestion & Liver Marker)
   - Harper's Illustrated Biochemistry (Ch. 43, pp. 470–473)
   - Chatterjea Medical Biochemistry (Ch. 22, pp. 335–338; Ch. 24, pp. 409–412; Ch. 26, pp. 481–485; Ch. 38, pp. 693–697)
   - Guyton and Hall Textbook of Medical Physiology (Ch. 65, pp. 775–783)
+  - Basic and Clinical Pharmacology (Katzung 14th Ed, Ch. 62, p. 1104)
   - First Aid for the USMLE Step 1 2025 (Gastrointestinal Pathology & Pharmacology, pp. 407, 426)
 connections:
   - "related | Intestinal Digestion, Absorption, Malabsorption and ALT | Completes luminal digestion via brush-border enzymes and enterocyte absorption"
@@ -30,7 +32,7 @@ publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers **saliva** (volume, pH, hypotonic composition, functions), **amylase & lipase** functions (salivary, lingual, gastric, and pancreatic), **gastric juice** (composition, step-by-step parietal cell **HCl formation** & **alkaline tide**, **$H^+/K^+$-ATPase proton pump**, **pepsinogen/pepsin**), **peptic ulcer & Curling ulcer** (contrasted with Cushing ulcer), and **pancreatic juice** (aqueous $HCO_3^-$ vs. enzymatic fractions, **trypsinogen activation by enterokinase**, and **cholecystokinin [CCK]**).
+> Covers **saliva** (volume, pH, hypotonic composition, functions), **amylase & lipase** functions (salivary, lingual, gastric, and pancreatic), **gastric juice** (composition, step-by-step parietal cell **HCl formation** & **alkaline tide**, **$H^+/K^+$-ATPase proton pump**, **pepsinogen/pepsin**), **peptic ulcer disease**, **protective & therapeutic mechanisms decreasing gastric HCl** (**antacids**, PPIs, $H_2$ blockers, sucralfate, misoprostol, *H. pylori* eradication), **Curling vs. Cushing stress ulcers**, and **pancreatic juice** (aqueous $HCO_3^-$ vs. enzymatic fractions, **trypsinogen activation by enterokinase**, and **cholecystokinin [CCK]**).
 > **Viva Core:** Saliva initiates starch ($\alpha$-amylase) and short-chain fat (lingual lipase) digestion; parietal cells pump $H^+$ via the apical ==$H^+/K^+$-ATPase proton pump== (generating a postprandial ==alkaline tide==); and duodenal brush-border ==enterokinase (enteropeptidase)== ignites the entire pancreatic zymogen cascade by converting ==trypsinogen $\to$ trypsin==.
 
 ---
@@ -162,7 +164,19 @@ Peptic ulceration occurs when **aggressive luminal factors** overwhelm the **gas
 | **Primary Mechanism** | **$\downarrow$ Mucosal defense** (NSAIDs, *H. pylori*) — acid normal or $\downarrow$ | **$\uparrow$ Acid delivery** / $\downarrow$ duodenal $HCO_3^-$ (*H. pylori*, ZES) |
 | **Pain Relation to Meals** | **Worse immediately after eating** $\to$ weight loss | **Relieved by food/antacids**; pain returns **2–3 h post-meal / at night** $\to$ weight gain |
 | **Malignancy Risk** | **Yes** (biopsy margins to rule out gastric adenocarcinoma) | **Almost never malignant** |
-| **Pharmacological Targets** | PPIs (omeprazole), $H_2$ blockers (famotidine), **Misoprostol** ($PGE_1$ analog for NSAID ulcers), **Sucralfate** (polymeric protective barrier), **Triple/Quadruple therapy** for *H. pylori* | Same acid suppression + *H. pylori* eradication (e.g., Bismuth quadruple therapy or Clarithromycin triple therapy) |
+| **Pharmacological Targets** | **Antacids**, PPIs (omeprazole), $H_2$ blockers (famotidine), **Misoprostol** ($PGE_1$ analog for NSAID ulcers), **Sucralfate** (polymeric protective barrier), **Triple/Quadruple therapy** for *H. pylori* | Same acid neutralization/suppression + *H. pylori* eradication (e.g., Bismuth quadruple therapy or Clarithromycin triple therapy) |
+
+### Protective & Therapeutic Mechanisms Decreasing Gastric HCl (Peptic Ulcer Therapy)
+
+- **Endogenous Protective Mechanisms Limiting HCl:** Luminal acid ($\text{pH} < 3.0$) triggers antral **D-cells** to release **somatostatin** (inhibits G-cells, ECL cells, and parietal cells via $G_i \to \downarrow cAMP$); acidic/fatty chyme in the duodenum activates **secretin**, **CCK**, **GIP**, and the **enterogastric reflex** to suppress gastrin and HCl; and endogenous **$PGE_2 / PGI_2$** decrease parietal cAMP while boosting the **mucus–bicarbonate barrier** and mucosal blood flow.
+
+| Therapeutic Class | Representative Drugs | Biochemical Mechanism Reducing Gastric Acidity / Ulcer Injury | Key Clinical & Viva Pearls |
+| :--- | :--- | :--- | :--- |
+| **==Antacids==** *(Direct Acid Neutralizers)* | **$\text{Al(OH)}_3$**, **$\text{Mg(OH)}_2$**, **$\text{CaCO}_3$**, **$\text{NaHCO}_3$** | Weak bases that **directly neutralize already-secreted gastric HCl** ($\text{Base} + \text{HCl} \to \text{Salt} + \text{H}_2\text{O}$), **raising gastric pH > 4** (which also inhibits **pepsin** activity & pepsinogen activation) and promoting mucosal prostaglandin/$HCO_3^-$ defense | - **==Aluminum ($\text{Al(OH)}_3$) = Constipation==** *(+ hypophosphatemia)*<br/>- **==Magnesium ($\text{Mg(OH)}_2$) = Osmotic Diarrhea==** *(often combined with $\text{Al(OH)}_3$, e.g., Maalox/Mylanta; avoid long-term in renal failure)*<br/>- **$\text{CaCO}_3$ / $\text{NaHCO}_3$:** release $CO_2$ (belching), rebound hyperacidity, **milk-alkali syndrome** (hypercalcemia + metabolic alkalosis)<br/>- Separate by $\ge 2\text{ h}$ from tetracyclines, fluoroquinolones, & oral iron (chelation/altered pH) |
+| **==Proton Pump Inhibitors (PPIs)==** | **Omeprazole**, Esomeprazole, Pantoprazole | Acid-activated prodrugs that **irreversibly inhibit apical $H^+/K^+$-ATPase** (final common pathway) via covalent disulfide bonds | Most potent acid suppressors (>90% inhibition for 24–48 h regardless of stimulus); take 30–60 min before meals |
+| **==$H_2$-Receptor Blockers==** | **Famotidine**, Cimetidine, Nizatidine | Competitively block basolateral parietal **$H_2$ receptors** ($G_s \to \downarrow cAMP$) | Effective for basal & nocturnal acid suppression; cimetidine inhibits CYP450 and is anti-androgenic (gynecomastia) |
+| **Mucosal Cytoprotectants** | **Sucralfate** & **Misoprostol** ($PGE_1$ analog) | **Sucralfate** polymerizes at acidic pH (< 4) to coat ulcer base; **Misoprostol** binds $EP_3$ ($G_i \to \downarrow cAMP$) to $\downarrow$ HCl and $\uparrow$ mucus/$HCO_3^-$ & mucosal blood flow | Sucralfate requires acidic pH (do not take simultaneously with antacids/PPIs); misoprostol prevents **NSAID ulcers** (contraindicated in pregnancy — uterotonic!) |
+| ***H. pylori* Eradication** | **Bismuth quadruple** or **Clarithromycin triple therapy** | Eliminates urease-producing *H. pylori*, restoring antral D-cell somatostatin control and halting mucosal inflammation | Prevents duodenal & gastric ulcer recurrence and MALT lymphoma |
 
 ### Stress Ulcers: ==Curling Ulcer== vs. ==Cushing Ulcer== (Guaranteed Viva Question!)
 
@@ -243,3 +257,5 @@ flowchart TD
 >    - **A:** **Enterokinase (enteropeptidase)** on the duodenal enterocyte brush border cleaves an N-terminal hexapeptide from trypsinogen to form active **trypsin**, which then activates all other pancreatic zymogens. Keeping enterokinase restricted to the duodenum protects the pancreas from autodigestion.
 > 8. **Q: Compare the stimuli and actions of Secretin vs. CCK on the pancreas.**
 >    - **A:** **Secretin** (duodenal S-cells, stimulated by **acid pH < 4.5**) stimulates **ductal cells** to secrete watery **$HCO_3^-$-rich** juice. **CCK** (duodenal/jejunal I-cells, stimulated by **fatty acids & amino acids**) stimulates **acinar cells** to secrete **enzyme-rich** juice, contracts the **gallbladder**, relaxes the **Sphincter of Oddi**, and slows gastric emptying.
+> 9. **Q: How do antacids work in peptic ulcer disease, and what are the classic GI side effects of aluminum vs. magnesium antacids?**
+>    - **A:** **Antacids** ($\text{Al(OH)}_3$, $\text{Mg(OH)}_2$, $\text{CaCO}_3$, $\text{NaHCO}_3$) are weak bases that directly neutralize secreted gastric HCl to salt + water, raising gastric **pH > 4** (which also suppresses **pepsin** activity) and enhancing mucosal prostaglandin/$HCO_3^-$ defense. Classic side-effect pearl: **Aluminum hydroxide causes constipation**, whereas **Magnesium hydroxide causes osmotic diarrhea** (so they are often combined).
