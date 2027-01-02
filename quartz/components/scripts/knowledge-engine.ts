@@ -280,22 +280,41 @@ function escapeRegex(str: string): string {
 
 /**
  * Match a query token against normalized text.
- * Short tokens (1-2 chars like "v" or "cn" in "CN V") require word boundaries so "v"
- * doesn't falsely match every word containing the letter v (e.g. "lavage", "valve").
+ * - 1-2 char tokens (like "v" or "cn" in "CN V") require full word boundaries so "v"
+ *   doesn't falsely match every word containing the letter v (e.g. "lavage", "valve").
+ * - 3 char tokens (like "eye", "ear", "rib") require a left word boundary (and in body text,
+ *   also a right word/plural boundary) so "ear" doesn't match "early"/"near"/"heart" and
+ *   "eye" doesn't match "Reye".
  */
-function textContainsToken(haystack: string, token: string): boolean {
+function textContainsToken(haystack: string, token: string, strictShortBody = false): boolean {
   if (!haystack || !token) return false
   if (token.length <= 2) {
     const re = new RegExp(`(?:^|[^a-z0-9])${escapeRegex(token)}(?:$|[^a-z0-9])`, "i")
     return re.test(haystack)
   }
+  if (token.length === 3) {
+    const pattern = strictShortBody
+      ? `(?:^|[^a-z0-9])${escapeRegex(token)}(?:s|ball|lid|drum)?(?:$|[^a-z0-9])`
+      : `(?:^|[^a-z0-9])${escapeRegex(token)}`
+    return new RegExp(pattern, "i").test(haystack)
+  }
   return haystack.includes(token)
 }
 
-function countTokenOccurrences(haystack: string, token: string): number {
+function countTokenOccurrences(haystack: string, token: string, strictShortBody = false): number {
   if (!haystack || !token) return 0
-  if (token.length <= 2) {
-    const re = new RegExp(`(?:^|[^a-z0-9])${escapeRegex(token)}(?=$|[^a-z0-9])`, "gi")
+  if (token.length <= 2 || (token.length === 3 && strictShortBody)) {
+    const pattern =
+      token.length <= 2
+        ? `(?:^|[^a-z0-9])${escapeRegex(token)}(?=$|[^a-z0-9])`
+        : `(?:^|[^a-z0-9])${escapeRegex(token)}(?:s|ball|lid|drum)?(?=$|[^a-z0-9])`
+    const re = new RegExp(pattern, "gi")
+    let count = 0
+    while (re.exec(haystack) !== null && count < 6) count++
+    return count
+  }
+  if (token.length === 3) {
+    const re = new RegExp(`(?:^|[^a-z0-9])${escapeRegex(token)}`, "gi")
     let count = 0
     while (re.exec(haystack) !== null && count < 6) count++
     return count
@@ -448,7 +467,7 @@ export function searchKnowledge(
     } else if (titleNorm.startsWith(cleanQuery)) {
       score += 105
       considerKind("title", 105)
-    } else if (titleNorm.includes(cleanQuery)) {
+    } else if (textContainsToken(titleNorm, cleanQuery)) {
       score += 78
       considerKind("title", 78)
     }
@@ -460,7 +479,7 @@ export function searchKnowledge(
         matchedAlias = alias.raw
         considerKind("alias", 130)
         break
-      } else if (alias.norm.startsWith(cleanQuery) || alias.norm.includes(cleanQuery)) {
+      } else if (alias.norm.startsWith(cleanQuery) || textContainsToken(alias.norm, cleanQuery)) {
         if (88 > bestAliasWhole) {
           bestAliasWhole = 88
           matchedAlias = matchedAlias ?? alias.raw
@@ -471,7 +490,7 @@ export function searchKnowledge(
     score += bestAliasWhole
 
     for (const h of headingsNorm) {
-      if (h.norm.includes(cleanQuery)) {
+      if (textContainsToken(h.norm, cleanQuery)) {
         score += 54
         matchedHeading = matchedHeading ?? h.raw
         considerKind("heading", 54)
@@ -479,13 +498,13 @@ export function searchKnowledge(
       }
     }
 
-    if (folderNorm.includes(cleanQuery)) {
+    if (textContainsToken(folderNorm, cleanQuery)) {
       score += 36
       considerKind("folder", 36)
     }
 
     for (const tag of note.tags) {
-      if (tag.includes(cleanQuery)) {
+      if (textContainsToken(tag, cleanQuery)) {
         score += 42
         matchedTag = matchedTag ?? tag
         considerKind("tag", 42)
@@ -494,14 +513,14 @@ export function searchKnowledge(
     }
 
     for (const st of stubTitles) {
-      if (st.norm.includes(cleanQuery)) {
+      if (textContainsToken(st.norm, cleanQuery)) {
         score += 40
         considerKind("stub", 40)
         break
       }
     }
 
-    if (cleanQuery.length >= 3 && bodyNorm.includes(cleanQuery)) {
+    if (cleanQuery.length >= 3 && textContainsToken(bodyNorm, cleanQuery, true)) {
       score += 34
       considerKind("content", 34)
     }
@@ -554,8 +573,8 @@ export function searchKnowledge(
           break
         }
       }
-      if (textContainsToken(bodyNorm, tok)) {
-        const occurrences = countTokenOccurrences(bodyNorm, tok)
+      if (textContainsToken(bodyNorm, tok, true)) {
+        const occurrences = countTokenOccurrences(bodyNorm, tok, true)
         tokScore = Math.max(tokScore, 12 + occurrences * 2.5)
         considerKind("content", 14)
       }
@@ -594,17 +613,18 @@ export function searchKnowledge(
   directMatches.sort((a, b) => b.score - a.score)
 
   // Compute Related & Helpful to Understand recommendations (notes NOT already in top direct matches)
-  const topDirectSet = new Set(directMatches.slice(0, 6).map((m) => m.slug))
+  const topDirectSet = new Set(directMatches.slice(0, 12).map((m) => m.slug))
   const relatedMap = new Map<
     string,
     { score: number; reasons: RelationReason[]; viaSlug?: string; viaTitle?: string }
   >()
 
-  const seedMatches = directMatches.slice(0, 3)
+  const seedWeights = [1.0, 0.72, 0.55, 0.42, 0.34]
+  const seedMatches = directMatches.slice(0, seedWeights.length)
   seedMatches.forEach((match, idx) => {
     const seedNote = graph.notes[match.slug]
     if (!seedNote) return
-    const seedWeight = idx === 0 ? 1.0 : idx === 1 ? 0.65 : 0.45
+    const seedWeight = seedWeights[idx] ?? 0.3
 
     for (const rel of seedNote.related) {
       if (topDirectSet.has(rel.slug)) continue
@@ -679,23 +699,27 @@ export function searchKnowledge(
   } else if (top) {
     const topNote = graph.notes[top.slug]
     const topTitleNorm = topNote ? normalizeForMatch(topNote.title) : ""
-    const topAliasExact = topNote?.aliases.some((a) => {
+    const topAliasExact = topNote?.aliases.some((a) => normalizeForMatch(a) === cleanQuery)
+    const topAliasPrefix = topNote?.aliases.some((a) => {
       const n = normalizeForMatch(a)
       return n === cleanQuery || n.startsWith(cleanQuery)
     })
-    const isExactOrPrefix =
-      topTitleNorm === cleanQuery || topTitleNorm.startsWith(cleanQuery) || Boolean(topAliasExact)
+    const isExactMatch = topTitleNorm === cleanQuery || Boolean(topAliasExact)
+    const isPrefixMatch = topTitleNorm.startsWith(cleanQuery) || Boolean(topAliasPrefix)
+    const secondIsStrongTopic =
+      Boolean(second) && (second.matchKind === "title" || second.matchKind === "alias")
     const isStrongSingleNote =
       !isTagQuery &&
       (directMatches.length === 1 ||
-        (isExactOrPrefix && (!second || top.score >= second.score * 1.25)))
+        (isExactMatch && (!second || top.score >= second.score * 1.25)) ||
+        (isPrefixMatch && !secondIsStrongTopic && (!second || top.score >= second.score * 1.25)))
     if (isStrongSingleNote) {
       recommendedRoot = { kind: "note", slug: top.slug }
     } else {
       recommendedRoot = {
         kind: "query",
         query: rawQuery.trim(),
-        directSlugs: directMatches.slice(0, 6).map((m) => m.slug),
+        directSlugs: directMatches.slice(0, 12).map((m) => m.slug),
         relatedItems: relatedMatches,
       }
     }

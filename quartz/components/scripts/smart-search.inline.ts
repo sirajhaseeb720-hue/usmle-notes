@@ -11,7 +11,8 @@ import {
   showUnavailableNotice,
 } from "./knowledge-engine"
 import { BranchingTreeView } from "./branching-tree"
-import { KnowledgeGraphData, TreeFocus } from "./knowledge-types"
+import { KnowledgeGraphData, NoteSubject, TreeFocus } from "./knowledge-types"
+import { getNoteSubject, getSubjectMeta } from "./subject-meta"
 
 const OPEN_ICON = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>`
 const SPARKLE_ICON = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>`
@@ -314,6 +315,7 @@ function setupSmartSearch(): () => void {
     slug: string
     titleHtml: string
     branch: string
+    subject?: NoteSubject
     snippetHtml?: string
     badge?: string
     reasons?: Array<{ type: string; label: string }>
@@ -322,6 +324,7 @@ function setupSmartSearch(): () => void {
   }): HTMLElement => {
     const card = document.createElement("div")
     card.className = `ks-card${opts.isRelated ? " ks-card-related" : ""}`
+    if (opts.subject) card.dataset.subject = opts.subject
     card.setAttribute("role", "option")
     card.setAttribute("tabindex", "-1")
 
@@ -331,12 +334,16 @@ function setupSmartSearch(): () => void {
           .join("")}</div>`
       : ""
 
+    const subjectHtml = opts.subject
+      ? `<span class="kt-subj-pill" data-subject="${opts.subject}"><span class="kt-subj-dot"></span>${escapeHtml(getSubjectMeta(opts.subject).shortLabel)}</span>`
+      : ""
     const badgeHtml = opts.badge ? `<span class="ks-match-pill">${escapeHtml(opts.badge)}</span>` : ""
 
     card.innerHTML = `
       <div class="ks-card-main">
         <div class="ks-card-top">
           <div class="ks-card-title">${opts.titleHtml}</div>
+          ${subjectHtml}
           ${badgeHtml}
         </div>
         ${opts.branch ? `<div class="ks-card-branch">${escapeHtml(opts.branch)}</div>` : ""}
@@ -401,6 +408,7 @@ function setupSmartSearch(): () => void {
             slug: target.slug,
             titleHtml: escapeHtml(target.title),
             branch: target.folderPath.join(" › "),
+            subject: getNoteSubject(target),
             reasons: rel.reasons,
             isRelated: true,
           })
@@ -427,6 +435,7 @@ function setupSmartSearch(): () => void {
           slug: note.slug,
           titleHtml: escapeHtml(note.title),
           branch: note.folderPath.join(" › "),
+          subject: getNoteSubject(note),
           snippetHtml: escapeHtml(note.excerpt),
         })
         const entryIdx = flatEntries.length
@@ -526,6 +535,7 @@ function setupSmartSearch(): () => void {
           slug: note.slug,
           titleHtml: highlightTextHtml(note.title, res.tokens),
           branch: note.folderPath.join(" › "),
+          subject: getNoteSubject(note),
           snippetHtml: m.snippet,
           badge,
           hash: m.matchedHeading?.slug,
@@ -561,6 +571,7 @@ function setupSmartSearch(): () => void {
           slug: note.slug,
           titleHtml: escapeHtml(note.title),
           branch: note.folderPath.join(" › "),
+          subject: getNoteSubject(note),
           reasons: rel.reasons,
           isRelated: true,
         })

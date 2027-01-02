@@ -4,6 +4,9 @@
 // and client-side search + branching tree graph modules.
 // ============================================================================
 
+import type { NoteSubject } from "./subject-meta"
+export type { NoteSubject } from "./subject-meta"
+
 export type ConnectionRole =
   | "prerequisite"
   | "compare"
@@ -55,6 +58,8 @@ export interface KGNote {
   slug: string
   title: string
   filePath: string
+  /** Canonical medical subject/discipline (e.g., anatomy, histology, embryology, biochemistry, physiology, biophysics) */
+  subject?: NoteSubject
   aliases: string[]
   tags: string[]
   headings: KGHeading[]

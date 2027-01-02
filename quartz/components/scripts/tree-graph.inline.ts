@@ -1,13 +1,15 @@
 import {
   escapeHtml,
   loadKnowledgeGraph,
+  loadKnowledgeSearch,
   navigateToVaultSlug,
   resolveCurrentPageFocus,
   searchKnowledge,
   showUnavailableNotice,
 } from "./knowledge-engine"
 import { BranchingTreeView } from "./branching-tree"
-import { KnowledgeGraphData, TreeFilterState, TreeFocus } from "./knowledge-types"
+import { KnowledgeGraphData, NoteSubject, TreeFilterState, TreeFocus } from "./knowledge-types"
+import { getNoteSubject, getSubjectMeta } from "./subject-meta"
 
 const MODE_STORAGE_KEY = "kg-graph-mode"
 
@@ -389,7 +391,21 @@ function setupTreeGraphEnhancer(): () => void {
       return
     }
     const res = searchKnowledge(graphData, query)
-    const items: Array<{ label: string; sub: string; focus: TreeFocus; isStub?: boolean }> = []
+    const items: Array<{
+      label: string
+      sub: string
+      focus: TreeFocus
+      isStub?: boolean
+      subject?: NoteSubject
+    }> = []
+
+    if (res.recommendedRoot.kind === "query" && res.directMatches.length >= 2) {
+      items.push({
+        label: `All "${query.trim()}" notes by subject`,
+        sub: `${res.directMatches.length} matching notes grouped by discipline`,
+        focus: res.recommendedRoot,
+      })
+    }
 
     for (const f of res.matchingFolders.slice(0, 2)) {
       items.push({
@@ -405,6 +421,7 @@ function setupTreeGraphEnhancer(): () => void {
         label: n.title,
         sub: m.matchedAlias ? `aka ${m.matchedAlias}` : n.folderPath.join(" › ") || "Note",
         focus: { kind: "note", slug: n.slug },
+        subject: getNoteSubject(n),
       })
     }
     const qLow = query.trim().toLowerCase()
@@ -431,7 +448,10 @@ function setupTreeGraphEnhancer(): () => void {
       const row = document.createElement("button")
       row.type = "button"
       row.className = `kg-fs-drop-item${item.isStub ? " is-stub" : ""}`
-      row.innerHTML = `<span class="kg-fs-drop-title">${escapeHtml(item.label)}</span><span class="kg-fs-drop-sub">${escapeHtml(item.sub)}</span>`
+      const subjPill = item.subject
+        ? `<span class="kt-subj-pill" data-subject="${item.subject}"><span class="kt-subj-dot"></span>${escapeHtml(getSubjectMeta(item.subject).shortLabel)}</span>`
+        : ""
+      row.innerHTML = `<span class="kg-fs-drop-top"><span class="kg-fs-drop-title">${escapeHtml(item.label)}</span>${subjPill}</span><span class="kg-fs-drop-sub">${escapeHtml(item.sub)}</span>`
       row.addEventListener("click", (e) => {
         e.stopPropagation()
         fsDropdown.hidden = true
@@ -446,7 +466,17 @@ function setupTreeGraphEnhancer(): () => void {
     fsDropdown.hidden = false
   }
 
+  fsSearchInput.addEventListener("focus", () => {
+    if (graphData) void loadKnowledgeSearch(graphData)
+  })
   fsSearchInput.addEventListener("input", () => {
+    if (graphData) {
+      void loadKnowledgeSearch(graphData).then(() => {
+        if (document.activeElement === fsSearchInput && fsSearchInput.value.trim()) {
+          renderJumpDropdown(fsSearchInput.value)
+        }
+      })
+    }
     renderJumpDropdown(fsSearchInput.value)
   })
   fsSearchInput.addEventListener("keydown", (e) => {

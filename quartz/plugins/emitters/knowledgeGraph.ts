@@ -15,9 +15,11 @@ import {
   KGStub,
   KnowledgeGraphData,
   KnowledgeSearchIndex,
+  NoteSubject,
   RelatedNoteEntry,
   RelationReason,
 } from "../../components/scripts/knowledge-types"
+import { classifyNoteSubject } from "../../components/scripts/subject-meta"
 
 const MERMAID_BLOCK_RE =
   /^[ \t]*(?:(?:graph|flowchart)\s+(?:TD|TB|BT|RL|LR)|sequenceDiagram|stateDiagram(?:-v2)?|classDiagram|erDiagram|gantt|pie|mindmap|timeline)\b[^\n]*(?:\n(?![ \t]*\n)[^\n]*)*/gm
@@ -745,6 +747,7 @@ interface RawNoteRecord {
   slug: string
   title: string
   filePath: string
+  subject: NoteSubject
   aliases: string[]
   tags: string[]
   headings: KGHeading[]
@@ -827,6 +830,12 @@ export function buildKnowledgeArtifacts(content: ProcessedContent[]): {
 
     const fpParts = filePath.split("/").filter(Boolean)
     const folderPath = fpParts.length > 1 ? fpParts.slice(0, -1) : []
+    const subject = classifyNoteSubject({
+      frontmatterSubject: fm.subject,
+      title,
+      tags,
+      folderPath,
+    })
     const slugParts = slug.split("/").filter(Boolean)
     const folderSlugParts = slugParts.length > 1 ? slugParts.slice(0, -1) : []
     const folderSlugs = ensureFolderChain(folderPath, folderSlugParts)
@@ -861,6 +870,7 @@ export function buildKnowledgeArtifacts(content: ProcessedContent[]): {
       slug,
       title,
       filePath,
+      subject,
       aliases,
       tags,
       headings,
@@ -1246,6 +1256,7 @@ export function buildKnowledgeArtifacts(content: ProcessedContent[]): {
       slug: src.slug,
       title: src.title,
       filePath: src.filePath,
+      subject: src.subject,
       aliases: src.aliases,
       tags: src.tags,
       headings: src.headings.filter((h) => h.depth <= 1).slice(0, 10),

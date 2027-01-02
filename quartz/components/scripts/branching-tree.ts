@@ -4,10 +4,12 @@ import {
   KGNote,
   KGStub,
   KnowledgeGraphData,
+  NoteSubject,
   TreeFilterState,
   TreeFocus,
 } from "./knowledge-types"
 import { navigateToVaultSlug, showUnavailableNotice } from "./knowledge-engine"
+import { compareSubjects, getNoteSubject, getSubjectMeta } from "./subject-meta"
 
 const SVG_NS = "http://www.w3.org/2000/svg"
 
@@ -78,6 +80,8 @@ interface TreeLaneItem {
   targetSlug?: string
   stubId?: string
   edgeKind: EdgeTone
+  /** Canonical medical subject for color coding & sorting */
+  subject?: NoteSubject
   /** Optional role/status badge rendered inside the card */
   badge?: string
   /** True when link is bidirectional (A <-> B) */
@@ -90,6 +94,8 @@ interface TreeLane {
   key: string
   label: string
   tone: EdgeTone
+  /** Set when this lane groups notes of a specific medical subject */
+  subject?: NoteSubject
   items: TreeLaneItem[]
   /** Optional hub overflow summary grouped by branch (for high-degree backlink hubs) */
   branchOverflow?: Array<{ folderSlug: string; folderName: string; count: number }>
@@ -99,6 +105,7 @@ interface HoverPreviewData {
   kind: "note" | "folder" | "stub"
   title: string
   badge: string
+  subject?: NoteSubject
   excerpt: string
   headings?: string[]
   openSlug?: string
@@ -159,6 +166,8 @@ export class BranchingTreeView {
   private gridEl: HTMLDivElement
   private inspectorEl: HTMLDivElement | null = null
   private depthPillBtn: HTMLButtonElement | null = null
+  private subjectBarEl: HTMLDivElement | null = null
+  private activeSubjectFilter: NoteSubject | null = null
 
   private scale = 1
   private tx = 0
@@ -212,6 +221,13 @@ export class BranchingTreeView {
     this.rootEl.appendChild(this.viewportEl)
 
     if (this.mode !== "sidebar") {
+      this.subjectBarEl = document.createElement("div")
+      this.subjectBarEl.className = "kt-subject-bar"
+      this.subjectBarEl.setAttribute("role", "group")
+      this.subjectBarEl.setAttribute("aria-label", "Subject color legend and filter")
+      this.subjectBarEl.hidden = true
+      this.viewportEl.appendChild(this.subjectBarEl)
+
       this.depthPillBtn = document.createElement("button")
       this.depthPillBtn.type = "button"
       this.depthPillBtn.className = "kt-depth-pill"
@@ -263,6 +279,7 @@ export class BranchingTreeView {
     this.focus = next
     this.expandedLanes.clear()
     this.expandedNodeIds.clear()
+    this.activeSubjectFilter = null
     this.hoverPreview = null
     this.depth = 1
     this.manualDepthOverride = false
@@ -292,7 +309,8 @@ export class BranchingTreeView {
     if (!vpW || !vpH || !contentW || !contentH) return
 
     const padX = this.mode === "sidebar" ? 10 : vpW < 520 ? 14 : 32
-    const padTop = this.mode === "sidebar" ? 28 : 26
+    const hasSubjectBar = Boolean(this.subjectBarEl && !this.subjectBarEl.hidden)
+    const padTop = this.mode === "sidebar" ? 28 : hasSubjectBar ? 54 : 26
     const padBottom = this.mode === "sidebar" ? 10 : 48
     const availW = Math.max(60, vpW - padX * 2)
     const availH = Math.max(60, vpH - padTop - padBottom)
@@ -522,10 +540,51 @@ export class BranchingTreeView {
     })
   }
 
-  private getMaxPerLane(): number {
+  private getMaxPerLane(isSubjectLane = false): number {
     if (this.mode === "sidebar") return 3
-    if (this.mode === "search") return 4
-    return 6
+    if (this.mode === "search") return isSubjectLane ? 3 : 4
+    return isSubjectLane ? 5 : 6
+  }
+
+  private sortItemsBySubject(items: TreeLaneItem[]): TreeLaneItem[] {
+    return items
+      .map((item, idx) => ({ item, idx }))
+      .sort((a, b) => {
+        const aIsStub = a.item.kind === "stub" ? 1 : 0
+        const bIsStub = b.item.kind === "stub" ? 1 : 0
+        if (aIsStub !== bIsStub) return aIsStub - bIsStub
+        const subjCmp = compareSubjects(a.item.subject, b.item.subject)
+        if (subjCmp !== 0) return subjCmp
+        return a.idx - b.idx
+      })
+      .map((entry) => entry.item)
+  }
+
+  private groupNotesBySubject(
+    notes: KGNote[],
+    makeItem: (note: KGNote, subject: NoteSubject) => TreeLaneItem,
+    keyPrefix: string,
+  ): TreeLane[] {
+    const buckets = new Map<NoteSubject, TreeLaneItem[]>()
+    for (const note of notes) {
+      const subject = getNoteSubject(note)
+      const list = buckets.get(subject)
+      const item = makeItem(note, subject)
+      if (list) list.push(item)
+      else buckets.set(subject, [item])
+    }
+    return Array.from(buckets.entries())
+      .sort((a, b) => compareSubjects(a[0], b[0]))
+      .map(([subject, items]) => {
+        const meta = getSubjectMeta(subject)
+        return {
+          key: `${keyPrefix}:${subject}`,
+          label: items.length > 1 ? `${meta.label} · ${items.length}` : meta.label,
+          tone: "link" as const,
+          subject,
+          items,
+        }
+      })
   }
 
   private countFolderNotes(folderSlug: string): number {
@@ -601,6 +660,7 @@ export class BranchingTreeView {
             subtitle: conn.why || target.folderPath[target.folderPath.length - 1] || "Note",
             targetSlug: target.slug,
             edgeKind: conn.role,
+            subject: getNoteSubject(target),
             isMutual: backlinkSet.has(target.slug) && conn.role !== "prerequisite",
           }
         }
@@ -652,6 +712,7 @@ export class BranchingTreeView {
             subtitle: target.folderPath[target.folderPath.length - 1] ?? "Linked note",
             targetSlug: slug,
             edgeKind: "link",
+            subject: getNoteSubject(target),
             isMutual: backlinkSet.has(slug),
           })
         }
@@ -671,6 +732,7 @@ export class BranchingTreeView {
               subtitle: target.folderPath[target.folderPath.length - 1] ?? "Links here",
               targetSlug: slug,
               edgeKind: "backlink",
+              subject: getNoteSubject(target),
             })
           }
         }
@@ -688,6 +750,7 @@ export class BranchingTreeView {
               subtitle: rel.reasons[0]?.label ?? "Related",
               targetSlug: rel.slug,
               edgeKind: "related",
+              subject: getNoteSubject(target),
             })
           }
         }
@@ -696,7 +759,7 @@ export class BranchingTreeView {
             key: "sidebar-connections",
             label: "Connections",
             tone: "link",
-            items: quickItems,
+            items: this.sortItemsBySubject(quickItems),
           })
         }
       } else {
@@ -713,7 +776,7 @@ export class BranchingTreeView {
             if (item.kind === "stub") plannedPrereqs.push(item)
             else livePrereqs.push(item)
           }
-          const allPrereqs = [...livePrereqs, ...plannedPrereqs]
+          const allPrereqs = [...this.sortItemsBySubject(livePrereqs), ...plannedPrereqs]
           if (allPrereqs.length > 0) {
             upstreamLanes.push({
               key: "role-prerequisite",
@@ -724,7 +787,7 @@ export class BranchingTreeView {
           }
         }
 
-        // B. Curated Study Role Lanes -> Right Column (published sorted above planned!)
+        // B. Curated Study Role Lanes -> Right Column (published sorted by canonical subject order above planned!)
         if (this.filters.links) {
           for (const role of RIGHT_ROLE_ORDER) {
             const roleConns = connections.filter((c) => c.role === role)
@@ -737,7 +800,7 @@ export class BranchingTreeView {
               if (item.kind === "stub") plannedItems.push(item)
               else liveItems.push(item)
             }
-            const combined = [...liveItems, ...plannedItems]
+            const combined = [...this.sortItemsBySubject(liveItems), ...plannedItems]
             if (combined.length > 0) {
               downstreamLanes.push({
                 key: `role-${role}`,
@@ -749,25 +812,28 @@ export class BranchingTreeView {
           }
         }
 
-        // C. Remaining Direct Inline Links -> Right Column (deduplicated; mutual links marked ↔)
+        // C. Remaining Direct Inline Links -> Right Column (deduplicated; sorted by subject; mutual links marked ↔)
         if (this.filters.links && note.outgoingLinks.length > 0) {
-          const directItems: TreeLaneItem[] = note.outgoingLinks
-            .filter((slug) => !shownSlugs.has(slug))
-            .map((slug) => this.graph.notes[slug])
-            .filter((n): n is KGNote => Boolean(n))
-            .map((n) => {
-              shownSlugs.add(n.slug)
-              markVisited("note", n.slug)
-              return {
-                id: `out:${n.slug}`,
-                kind: "note" as const,
-                title: n.title,
-                subtitle: n.folderPath[n.folderPath.length - 1] ?? "Linked note",
-                targetSlug: n.slug,
-                edgeKind: "link" as const,
-                isMutual: backlinkSet.has(n.slug),
-              }
-            })
+          const directItems: TreeLaneItem[] = this.sortItemsBySubject(
+            note.outgoingLinks
+              .filter((slug) => !shownSlugs.has(slug))
+              .map((slug) => this.graph.notes[slug])
+              .filter((n): n is KGNote => Boolean(n))
+              .map((n) => {
+                shownSlugs.add(n.slug)
+                markVisited("note", n.slug)
+                return {
+                  id: `out:${n.slug}`,
+                  kind: "note" as const,
+                  title: n.title,
+                  subtitle: n.folderPath[n.folderPath.length - 1] ?? "Linked note",
+                  targetSlug: n.slug,
+                  edgeKind: "link" as const,
+                  subject: getNoteSubject(n),
+                  isMutual: backlinkSet.has(n.slug),
+                }
+              }),
+          )
           if (directItems.length > 0) {
             downstreamLanes.push({
               key: "links",
@@ -778,14 +844,16 @@ export class BranchingTreeView {
           }
         }
 
-        // D. Strictly One-Way Incoming References -> Left Column (Zero Duplication + Hub Scaling!)
+        // D. Strictly One-Way Incoming References -> Left Column (Zero Duplication + Subject-Sorted + Hub Scaling!)
         if (this.filters.links && note.backlinks.length > 0) {
           const oneWayIncoming = note.backlinks
             .filter((slug) => !outgoingSet.has(slug) && !shownSlugs.has(slug))
             .map((slug) => this.graph.notes[slug])
             .filter((n): n is KGNote => Boolean(n))
-            // Rank higher-signal incoming notes first (curated mentions, then higher connectivity)
+            // Order cleanly by canonical subject order, then curated mentions, then title
             .sort((a, b) => {
+              const subjCmp = compareSubjects(getNoteSubject(a), getNoteSubject(b))
+              if (subjCmp !== 0) return subjCmp
               const aCurated = (a.connections ?? []).some((c) => c.targetSlug === note.slug) ? 1 : 0
               const bCurated = (b.connections ?? []).some((c) => c.targetSlug === note.slug) ? 1 : 0
               if (aCurated !== bCurated) return bCurated - aCurated
@@ -804,6 +872,7 @@ export class BranchingTreeView {
                 subtitle: curatedFrom?.why || n.folderPath[n.folderPath.length - 1] || "References this",
                 targetSlug: n.slug,
                 edgeKind: "backlink",
+                subject: getNoteSubject(n),
               }
             })
 
@@ -835,26 +904,29 @@ export class BranchingTreeView {
           }
         }
 
-        // E. Cleaned-Up Related to Understand (only high-signal inferred notes not already shown)
+        // E. Cleaned-Up Related to Understand (only high-signal inferred notes, sorted by canonical subject order)
         if (this.filters.related) {
-          const relatedItems: TreeLaneItem[] = note.related
-            .filter((r) => !shownSlugs.has(r.slug))
-            .slice(0, 5)
-            .map((r) => {
-              const target = this.graph.notes[r.slug]
-              if (!target) return null
-              shownSlugs.add(r.slug)
-              markVisited("note", target.slug)
-              return {
-                id: `rel:${r.slug}`,
-                kind: "note" as const,
-                title: target.title,
-                subtitle: r.reasons[0]?.label ?? "Related concept",
-                targetSlug: r.slug,
-                edgeKind: "related" as const,
-              }
-            })
-            .filter((x): x is NonNullable<typeof x> => x !== null)
+          const relatedItems: TreeLaneItem[] = this.sortItemsBySubject(
+            note.related
+              .filter((r) => !shownSlugs.has(r.slug))
+              .slice(0, 6)
+              .map((r) => {
+                const target = this.graph.notes[r.slug]
+                if (!target) return null
+                shownSlugs.add(r.slug)
+                markVisited("note", target.slug)
+                return {
+                  id: `rel:${r.slug}`,
+                  kind: "note" as const,
+                  title: target.title,
+                  subtitle: r.reasons[0]?.label ?? "Related concept",
+                  targetSlug: r.slug,
+                  edgeKind: "related" as const,
+                  subject: getNoteSubject(target),
+                }
+              })
+              .filter((x): x is NonNullable<typeof x> => x !== null),
+          )
 
           if (relatedItems.length > 0) {
             downstreamLanes.push({
@@ -936,29 +1008,40 @@ export class BranchingTreeView {
       }
 
       if (folder.noteSlugs.length > 0) {
-        const noteItems: TreeLaneItem[] = folder.noteSlugs
+        const folderNotes = folder.noteSlugs
           .map((s) => this.graph.notes[s])
           .filter((n): n is KGNote => Boolean(n))
-          .map((n) => {
-            markVisited("note", n.slug)
-            const totalLinks = new Set([...n.outgoingLinks, ...n.backlinks]).size
-            return {
-              id: `fn:${n.slug}`,
-              kind: "note",
-              title: n.title,
-              subtitle: n.aliases[0]
-                ? `aka ${n.aliases[0]}`
-                : `${totalLinks} ${totalLinks === 1 ? "connection" : "connections"}`,
-              targetSlug: n.slug,
-              edgeKind: "link",
-            }
+        const distinctSubjects = new Set(folderNotes.map((n) => getNoteSubject(n)))
+
+        const makeFolderNoteItem = (n: KGNote, subject: NoteSubject): TreeLaneItem => {
+          markVisited("note", n.slug)
+          const totalLinks = new Set([...n.outgoingLinks, ...n.backlinks]).size
+          return {
+            id: `fn:${n.slug}`,
+            kind: "note",
+            title: n.title,
+            subtitle: n.aliases[0]
+              ? `aka ${n.aliases[0]}`
+              : `${totalLinks} ${totalLinks === 1 ? "connection" : "connections"}`,
+            targetSlug: n.slug,
+            edgeKind: "link",
+            subject,
+          }
+        }
+
+        if (distinctSubjects.size >= 2) {
+          downstreamLanes.push(...this.groupNotesBySubject(folderNotes, makeFolderNoteItem, "fsubj"))
+        } else {
+          const onlySubject = distinctSubjects.values().next().value as NoteSubject | undefined
+          const noteItems = folderNotes.map((n) => makeFolderNoteItem(n, onlySubject ?? getNoteSubject(n)))
+          downstreamLanes.push({
+            key: "notes",
+            label: `Notes in Branch · ${noteItems.length}`,
+            tone: "link",
+            subject: onlySubject,
+            items: noteItems,
           })
-        downstreamLanes.push({
-          key: "notes",
-          label: `Notes in Branch · ${noteItems.length}`,
-          tone: "link",
-          items: noteItems,
-        })
+        }
       }
     } else if (this.focus.kind === "stub") {
       markVisited("stub", this.focus.id)
@@ -974,21 +1057,24 @@ export class BranchingTreeView {
         }
       }
 
-      const refItems: TreeLaneItem[] = stub.referencedBy
-        .map((s) => this.graph.notes[s])
-        .filter((n): n is KGNote => Boolean(n))
-        .map((n) => {
-          markVisited("note", n.slug)
-          const curated = (n.connections ?? []).find((c) => c.stubId === stub.id)
-          return {
-            id: `ref:${n.slug}`,
-            kind: "note",
-            title: n.title,
-            subtitle: curated?.why || n.folderPath[n.folderPath.length - 1] || "References this",
-            targetSlug: n.slug,
-            edgeKind: curated ? curated.role : "backlink",
-          }
-        })
+      const refItems: TreeLaneItem[] = this.sortItemsBySubject(
+        stub.referencedBy
+          .map((s) => this.graph.notes[s])
+          .filter((n): n is KGNote => Boolean(n))
+          .map((n) => {
+            markVisited("note", n.slug)
+            const curated = (n.connections ?? []).find((c) => c.stubId === stub.id)
+            return {
+              id: `ref:${n.slug}`,
+              kind: "note" as const,
+              title: n.title,
+              subtitle: curated?.why || n.folderPath[n.folderPath.length - 1] || "References this",
+              targetSlug: n.slug,
+              edgeKind: curated ? curated.role : ("backlink" as const),
+              subject: getNoteSubject(n),
+            }
+          }),
+      )
       if (refItems.length > 0) {
         upstreamLanes.push({ key: "referenced-by", label: "Mentioned In", tone: "backlink", items: refItems })
       }
@@ -1012,6 +1098,7 @@ export class BranchingTreeView {
             subtitle: `Via ${refNote.title}`,
             targetSlug: target.slug,
             edgeKind: "related",
+            subject: getNoteSubject(target),
           })
         }
       }
@@ -1020,7 +1107,7 @@ export class BranchingTreeView {
           key: "related",
           label: "Related Published Notes",
           tone: "related",
-          items: bridgeItems.slice(0, 6),
+          items: this.sortItemsBySubject(bridgeItems.slice(0, 6)),
         })
       }
     } else if (this.focus.kind === "query") {
@@ -1057,45 +1144,49 @@ export class BranchingTreeView {
         })
       }
 
-      const directItems: TreeLaneItem[] = this.focus.directSlugs
+      const directNotes = this.focus.directSlugs
         .map((s) => this.graph.notes[s])
         .filter((n): n is KGNote => Boolean(n))
-        .map((n) => {
-          markVisited("note", n.slug)
-          return {
-            id: `qd:${n.slug}`,
-            kind: "note",
-            title: n.title,
-            subtitle: n.folderPath[n.folderPath.length - 1] ?? "Match",
-            targetSlug: n.slug,
-            edgeKind: "link",
-          }
-        })
-      if (directItems.length > 0) {
-        downstreamLanes.push({
-          key: "direct",
-          label: "Matching Notes",
-          tone: "link",
-          items: directItems,
-        })
+
+      if (directNotes.length > 0) {
+        const subjectLanes = this.groupNotesBySubject(
+          directNotes,
+          (n, subject) => {
+            markVisited("note", n.slug)
+            return {
+              id: `qd:${n.slug}`,
+              kind: "note",
+              title: n.title,
+              subtitle: n.folderPath[n.folderPath.length - 1] ?? "Match",
+              targetSlug: n.slug,
+              edgeKind: "link",
+              subject,
+            }
+          },
+          "qsubj",
+        )
+        downstreamLanes.push(...subjectLanes)
       }
 
       if (this.filters.related && this.focus.relatedItems.length > 0) {
-        const relItems: TreeLaneItem[] = this.focus.relatedItems
-          .map((item) => {
-            const target = this.graph.notes[item.slug]
-            if (!target) return null
-            markVisited("note", target.slug)
-            return {
-              id: `qr:${target.slug}`,
-              kind: "note" as const,
-              title: target.title,
-              subtitle: item.reasons[0]?.label ?? "Helpful context",
-              targetSlug: target.slug,
-              edgeKind: "related" as const,
-            }
-          })
-          .filter((x): x is NonNullable<typeof x> => x !== null)
+        const relItems: TreeLaneItem[] = this.sortItemsBySubject(
+          this.focus.relatedItems
+            .map((item) => {
+              const target = this.graph.notes[item.slug]
+              if (!target) return null
+              markVisited("note", target.slug)
+              return {
+                id: `qr:${target.slug}`,
+                kind: "note" as const,
+                title: target.title,
+                subtitle: item.reasons[0]?.label ?? "Helpful context",
+                targetSlug: target.slug,
+                edgeKind: "related" as const,
+                subject: getNoteSubject(target),
+              }
+            })
+            .filter((x): x is NonNullable<typeof x> => x !== null),
+        )
         if (relItems.length > 0) {
           downstreamLanes.push({
             key: "related",
@@ -1171,6 +1262,7 @@ export class BranchingTreeView {
               subtitle: `In ${folder.name}`,
               targetSlug: n.slug,
               edgeKind: "link",
+              subject: getNoteSubject(n),
               connectNodeId: p.id,
             })
             added++
@@ -1193,6 +1285,7 @@ export class BranchingTreeView {
                   subtitle: c.why || `${ROLE_LABELS[c.role].badge} · ${n.title}`,
                   targetSlug: tn.slug,
                   edgeKind: c.role,
+                  subject: getNoteSubject(tn),
                   connectNodeId: p.id,
                 })
                 added++
@@ -1226,6 +1319,7 @@ export class BranchingTreeView {
                 subtitle: `Linked from ${n.title}`,
                 targetSlug: tn.slug,
                 edgeKind: "link",
+                subject: getNoteSubject(tn),
                 connectNodeId: p.id,
               })
               added++
@@ -1245,6 +1339,7 @@ export class BranchingTreeView {
                 subtitle: rel.reasons[0]?.label ?? `Related to ${n.title}`,
                 targetSlug: tn.slug,
                 edgeKind: "related",
+                subject: getNoteSubject(tn),
                 connectNodeId: p.id,
               })
               added++
@@ -1286,6 +1381,7 @@ export class BranchingTreeView {
               subtitle: `Also mentions ${st.title}`,
               targetSlug: rn.slug,
               edgeKind: "related",
+              subject: getNoteSubject(rn),
               connectNodeId: p.id,
             })
             added++
@@ -1296,10 +1392,10 @@ export class BranchingTreeView {
     }
 
     if (this.mode !== "sidebar") {
-      const cap = this.getMaxPerLane()
-      const visibleL1Right: TreeLaneItem[] = downstreamLanes.flatMap((lane) =>
-        this.expandedLanes.has(lane.key) ? lane.items : lane.items.slice(0, cap),
-      )
+      const visibleL1Right: TreeLaneItem[] = downstreamLanes.flatMap((lane) => {
+        const cap = this.getMaxPerLane(Boolean(lane.subject))
+        return this.expandedLanes.has(lane.key) ? lane.items : lane.items.slice(0, cap)
+      })
 
       // 1. Individually expanded nodes (via + button) get dedicated parent-labeled lanes!
       const manuallyExpanded = visibleL1Right.filter((item) => this.expandedNodeIds.has(item.id))
@@ -1335,6 +1431,7 @@ export class BranchingTreeView {
                   subtitle: `Links to ${n.title}`,
                   targetSlug: bn.slug,
                   edgeKind: "backlink",
+                  subject: getNoteSubject(bn),
                   connectNodeId: item.id,
                 })
               }
@@ -1490,8 +1587,119 @@ export class BranchingTreeView {
       this.gridEl.appendChild(col3)
     }
 
+    this.renderSubjectBar([
+      ...farUpstreamLanes,
+      ...upstreamLanes,
+      ...downstreamLanes,
+      ...level2Downstream,
+      ...level3Downstream,
+    ])
     this.renderInspector()
     this.scheduleEdgesAndFit(shouldFit, animate)
+  }
+
+  private renderSubjectBar(lanes: TreeLane[]): void {
+    if (!this.subjectBarEl) return
+
+    const counts = new Map<NoteSubject, number>()
+    const seenSlugs = new Set<string>()
+    const addNoteSlug = (slug: string | undefined, fallbackSubject?: NoteSubject) => {
+      if (!slug || seenSlugs.has(slug)) return
+      const note = this.graph.notes[slug]
+      const subj = note ? getNoteSubject(note) : fallbackSubject
+      if (!subj) return
+      seenSlugs.add(slug)
+      counts.set(subj, (counts.get(subj) ?? 0) + 1)
+    }
+
+    if (this.focus.kind === "note") {
+      addNoteSlug(this.focus.slug)
+    }
+    for (const lane of lanes) {
+      for (const item of lane.items) {
+        if (item.kind === "note") {
+          addNoteSlug(item.targetSlug, item.subject)
+        }
+      }
+    }
+
+    const subjects = Array.from(counts.entries()).sort((a, b) => compareSubjects(a[0], b[0]))
+    const showBar =
+      subjects.length >= 2 || (this.focus.kind === "query" && subjects.length >= 1)
+
+    if (!showBar) {
+      this.activeSubjectFilter = null
+      this.subjectBarEl.hidden = true
+      this.subjectBarEl.innerHTML = ""
+      return
+    }
+
+    if (this.activeSubjectFilter && !counts.has(this.activeSubjectFilter)) {
+      this.activeSubjectFilter = null
+    }
+
+    this.subjectBarEl.hidden = false
+    this.subjectBarEl.innerHTML = ""
+
+    for (const [subj, count] of subjects) {
+      const meta = getSubjectMeta(subj)
+      const isSelected = this.activeSubjectFilter === subj
+      const chip = document.createElement("button")
+      chip.type = "button"
+      chip.className = `kt-subject-chip${isSelected ? " is-active" : ""}`
+      chip.dataset.subject = subj
+      chip.setAttribute("aria-pressed", String(isSelected))
+      chip.title = isSelected
+        ? `Showing only ${meta.label} — click to show all subjects`
+        : `Highlight ${meta.label} (${pluralNotes(count)})`
+      chip.innerHTML = `<span class="kt-subj-dot"></span><span class="kt-subject-chip-label"></span><span class="kt-subject-chip-count">${count}</span>`
+      chip.querySelector(".kt-subject-chip-label")!.textContent = meta.shortLabel
+      chip.addEventListener("click", (e) => {
+        e.stopPropagation()
+        this.activeSubjectFilter = this.activeSubjectFilter === subj ? null : subj
+        this.applySubjectHighlight()
+      })
+      this.subjectBarEl.appendChild(chip)
+    }
+
+    this.applySubjectHighlight()
+  }
+
+  private applySubjectHighlight(): void {
+    const active = this.activeSubjectFilter
+    if (this.subjectBarEl) {
+      this.subjectBarEl.querySelectorAll<HTMLButtonElement>(".kt-subject-chip").forEach((chip) => {
+        const match = Boolean(active && chip.dataset.subject === active)
+        chip.classList.toggle("is-active", match)
+        chip.classList.toggle("is-muted", Boolean(active && !match))
+        chip.setAttribute("aria-pressed", String(match))
+      })
+    }
+
+    const dimmedNodeIds = new Set<string>()
+    this.gridEl.querySelectorAll<HTMLElement>(".kt-node").forEach((nodeEl) => {
+      const nodeSubj = nodeEl.dataset.subject as NoteSubject | undefined
+      const isNote = nodeEl.classList.contains("kt-node-note")
+      const isDimmed = Boolean(active && isNote && nodeSubj !== active)
+      const isFocused = Boolean(active && isNote && nodeSubj === active)
+      nodeEl.classList.toggle("is-subject-dimmed", isDimmed)
+      nodeEl.classList.toggle("is-subject-focused", isFocused)
+      if (isDimmed && nodeEl.dataset.nodeId) {
+        dimmedNodeIds.add(nodeEl.dataset.nodeId)
+      }
+    })
+
+    this.gridEl.querySelectorAll<HTMLElement>(".kt-lane-subj").forEach((laneEl) => {
+      const laneSubj = laneEl.dataset.subject as NoteSubject | undefined
+      laneEl.classList.toggle("is-subject-dimmed", Boolean(active && laneSubj !== active))
+    })
+
+    this.svgEl.querySelectorAll<SVGPathElement>(".kt-edge").forEach((edge) => {
+      const from = edge.dataset.from ?? ""
+      const to = edge.dataset.to ?? ""
+      const dimmed = Boolean(active && (dimmedNodeIds.has(from) || dimmedNodeIds.has(to)))
+      edge.classList.toggle("is-subject-dimmed", dimmed)
+    })
   }
 
   private renderLineageBreadcrumb(lineageChain: KGFolder[]): HTMLElement {
@@ -1554,6 +1762,7 @@ export class BranchingTreeView {
         kind: "note",
         title: n.title,
         badge: n.folderPath[n.folderPath.length - 1] ?? "Note",
+        subject: getNoteSubject(n),
         excerpt: n.excerpt || item.subtitle || "Click to focus this note in the tree.",
         headings: n.headings
           .filter((h) => h.depth === 2 && !/^sources$|^quick self-test$/i.test(h.text))
@@ -1637,7 +1846,8 @@ export class BranchingTreeView {
     animate: boolean,
   ): HTMLElement {
     const laneEl = document.createElement("div")
-    laneEl.className = `kt-lane kt-lane-${lane.tone}`
+    laneEl.className = `kt-lane kt-lane-${lane.tone}${lane.subject ? " kt-lane-subj" : ""}`
+    if (lane.subject) laneEl.dataset.subject = lane.subject
 
     const header = document.createElement("div")
     header.className = "kt-lane-label"
@@ -1648,7 +1858,8 @@ export class BranchingTreeView {
     const listEl = document.createElement("div")
     listEl.className = "kt-lane-items"
 
-    const cap = side === "far-left" || side === "far-right" ? 10 : this.getMaxPerLane()
+    const cap =
+      side === "far-left" || side === "far-right" ? 10 : this.getMaxPerLane(Boolean(lane.subject))
     const isExpanded = this.expandedLanes.has(lane.key)
     const visible = isExpanded ? lane.items : lane.items.slice(0, cap)
     const hiddenCount = lane.items.length - visible.length
@@ -1671,11 +1882,19 @@ export class BranchingTreeView {
         : ""
       const isNodeExpanded = this.expandedNodeIds.has(item.id)
       const showInlineExpand = side === "right" && this.canExpandItem(item)
+      const useSubjectAccent = Boolean(
+        item.subject &&
+          (lane.subject ||
+            item.edgeKind === "link" ||
+            item.edgeKind === "related" ||
+            item.edgeKind === "backlink"),
+      )
 
       nodeEl.className = [
         "kt-node",
         `kt-node-${item.kind}`,
         `kt-tone-${item.edgeKind}`,
+        useSubjectAccent ? "kt-has-subj-accent" : "",
         edgeClass,
         animClass,
         isNodeExpanded ? "is-expanded-node" : "",
@@ -1684,6 +1903,12 @@ export class BranchingTreeView {
         .join(" ")
       nodeEl.dataset.nodeId = item.id
       nodeEl.dataset.edgeKind = item.edgeKind
+      if (item.subject) {
+        nodeEl.dataset.subject = item.subject
+        if (lane.subject || item.edgeKind === "link") {
+          nodeEl.dataset.edgeSubject = item.subject
+        }
+      }
       if (item.kind === "stub") nodeEl.dataset.isStub = "true"
       if (item.connectNodeId) nodeEl.dataset.connectNodeId = item.connectNodeId
       if (animate) nodeEl.style.setProperty("--kt-delay", getDelay())
@@ -1692,6 +1917,12 @@ export class BranchingTreeView {
         item.kind === "folder" ? ICONS.folder : item.kind === "stub" ? ICONS.planned : ICONS.note
 
       const metaPills: string[] = []
+      if (item.kind === "note" && item.subject) {
+        const sMeta = getSubjectMeta(item.subject)
+        metaPills.push(
+          `<span class="kt-subj-pill" data-subject="${item.subject}" title="Subject: ${sMeta.label}"><span class="kt-subj-dot"></span>${sMeta.shortLabel}</span>`,
+        )
+      }
       if (item.isMutual) {
         metaPills.push(`<span class="kt-mutual-pill" title="Mutual bidirectional link">↔</span>`)
       }
@@ -1830,6 +2061,8 @@ export class BranchingTreeView {
     let openSlug: string | null = null
     let openLabel = "Open"
     let isStub = false
+    let focalSubject: NoteSubject | undefined
+    let querySubjects: NoteSubject[] = []
 
     if (this.focus.kind === "note") {
       const note = this.graph.notes[this.focus.slug]
@@ -1839,6 +2072,10 @@ export class BranchingTreeView {
       sub = note?.aliases.length ? note.aliases.slice(0, 3).join(" · ") : ""
       openSlug = this.focus.slug
       openLabel = "Open"
+      if (note) {
+        focalSubject = getNoteSubject(note)
+        card.dataset.subject = focalSubject
+      }
     } else if (this.focus.kind === "folder") {
       const folder = this.graph.folders[this.focus.slug]
       icon = ICONS.folder
@@ -1858,7 +2095,18 @@ export class BranchingTreeView {
       icon = ICONS.search
       badge = "Search Topic"
       title = this.focus.query
-      sub = `${this.focus.directSlugs.length} direct · ${this.focus.relatedItems.length} related`
+      const subjSet = new Set<NoteSubject>()
+      for (const s of this.focus.directSlugs) {
+        const n = this.graph.notes[s]
+        if (n) subjSet.add(getNoteSubject(n))
+      }
+      querySubjects = Array.from(subjSet).sort(compareSubjects)
+      const subjLabel =
+        querySubjects.length === 1 ? "1 subject" : `${querySubjects.length} subjects`
+      sub =
+        querySubjects.length > 0
+          ? `${pluralNotes(this.focus.directSlugs.length)} · ${subjLabel}`
+          : `${this.focus.directSlugs.length} direct · ${this.focus.relatedItems.length} related`
     } else {
       icon = ICONS.vault
       badge = "Knowledge Vault"
@@ -1866,13 +2114,28 @@ export class BranchingTreeView {
       sub = `${pluralNotes(Object.keys(this.graph.notes).length)} published`
     }
 
+    const focalSubjectPill = focalSubject
+      ? `<span class="kt-subj-pill kt-subj-pill-focal" data-subject="${focalSubject}"><span class="kt-subj-dot"></span>${getSubjectMeta(focalSubject).shortLabel}</span>`
+      : ""
+    const queryDotsHtml =
+      querySubjects.length > 1
+        ? `<div class="kt-focal-subj-dots" aria-hidden="true">${querySubjects
+            .map(
+              (s) =>
+                `<span class="kt-subj-dot" data-subject="${s}" title="${getSubjectMeta(s).label}"></span>`,
+            )
+            .join("")}</div>`
+        : ""
+
     card.innerHTML = `
       <div class="kt-focal-head">
         <span class="kt-focal-icon">${icon}</span>
         <span class="kt-focal-badge"></span>
+        ${focalSubjectPill}
       </div>
       <div class="kt-focal-title"></div>
       ${sub ? '<div class="kt-focal-sub"></div>' : ""}
+      ${queryDotsHtml}
       <div class="kt-focal-actions"></div>
     `
     card.querySelector(".kt-focal-badge")!.textContent = badge
@@ -1893,6 +2156,7 @@ export class BranchingTreeView {
           this.focus = prev
           this.expandedLanes.clear()
           this.expandedNodeIds.clear()
+          this.activeSubjectFilter = null
           this.hoverPreview = null
           this.depth = 1
           this.manualDepthOverride = false
@@ -1952,7 +2216,10 @@ export class BranchingTreeView {
 
       const head = document.createElement("div")
       head.className = "kt-peek-head"
-      head.innerHTML = `<span class="kt-peek-label">Quick Peek</span><span class="kt-peek-title"></span><span class="kt-peek-badge"></span>`
+      const peekSubjPill = peek.subject
+        ? `<span class="kt-subj-pill" data-subject="${peek.subject}"><span class="kt-subj-dot"></span>${getSubjectMeta(peek.subject).shortLabel}</span>`
+        : ""
+      head.innerHTML = `<span class="kt-peek-label">Quick Peek</span>${peekSubjPill}<span class="kt-peek-title"></span><span class="kt-peek-badge"></span>`
       head.querySelector(".kt-peek-title")!.textContent = peek.title
       head.querySelector(".kt-peek-badge")!.textContent = peek.badge
       leftWrap.appendChild(head)
@@ -2030,6 +2297,7 @@ export class BranchingTreeView {
           this.focus = target
           this.expandedLanes.clear()
           this.expandedNodeIds.clear()
+          this.activeSubjectFilter = null
           this.hoverPreview = null
           this.depth = 1
           this.manualDepthOverride = false
@@ -2167,6 +2435,7 @@ export class BranchingTreeView {
       fromId: string,
       toId: string,
       isStub = false,
+      edgeSubject?: string,
     ) => {
       const dx = Math.max(28, Math.abs(x2 - x1) * 0.52)
       const c1x = x1 < x2 ? x1 + dx : x1 - dx
@@ -2180,8 +2449,9 @@ export class BranchingTreeView {
       const animClass = animate ? (isDashed ? " kt-edge-anim-fade" : " kt-edge-anim-draw") : ""
       path.setAttribute(
         "class",
-        `kt-edge kt-edge-${edgeKind}${isStub ? " kt-edge-planned" : ""}${animClass}`,
+        `kt-edge kt-edge-${edgeKind}${edgeSubject ? " kt-edge-subj" : ""}${isStub ? " kt-edge-planned" : ""}${animClass}`,
       )
+      if (edgeSubject) path.dataset.subject = edgeSubject
       path.dataset.from = fromId
       path.dataset.to = toId
 
@@ -2230,6 +2500,7 @@ export class BranchingTreeView {
         entry.id,
         "focal",
         entry.node.dataset.isStub === "true",
+        entry.node.dataset.edgeSubject,
       )
     })
 
@@ -2252,6 +2523,7 @@ export class BranchingTreeView {
         "focal",
         entry.id,
         entry.node.dataset.isStub === "true",
+        entry.node.dataset.edgeSubject,
       )
     })
 
@@ -2270,6 +2542,7 @@ export class BranchingTreeView {
         id,
         targetId,
         node.dataset.isStub === "true",
+        node.dataset.edgeSubject,
       )
     })
 
@@ -2288,7 +2561,12 @@ export class BranchingTreeView {
         parentId,
         id,
         node.dataset.isStub === "true",
+        node.dataset.edgeSubject,
       )
     })
+
+    if (this.activeSubjectFilter) {
+      this.applySubjectHighlight()
+    }
   }
 }
