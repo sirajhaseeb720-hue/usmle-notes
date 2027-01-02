@@ -68,7 +68,7 @@ The abdomen is divided into **9 regions** by **2 vertical planes** (right and le
 
 | Nine Abdominal Regions & Four Quadrants | Nerves & Arteries of Anterior Abdominal Wall |
 | :---: | :---: |
-| ![[Abdominal Wall - Nine Regions and Quadrants.png\|320]] | ![[Abdominal Wall - Nerves and Arteries.png\|320]] |
+| ![[Abdominal Wall - Nine Regions and Quadrants.webp\|320]] | ![[Abdominal Wall - Nerves and Arteries.webp\|320]] |
 | *Surface lines dividing the abdomen into 9 regions and 4 quadrants (Snell Fig. 6.2).* | *Segmental nerves (T7–L1) and epigastric vessels of the anterior abdominal wall (Snell Fig. 6.17).* |
 
 ### Contents of All Nine Abdominal Regions
@@ -105,7 +105,7 @@ The **rectus sheath** is a strong fibrous envelope enclosing the rectus abdomini
 
 | Rectus Abdominis & Posterior Sheath (Arcuate Line) | Transverse Sections of Rectus Sheath at 4 Levels |
 | :---: | :---: |
-| ![[Abdominal Wall - Rectus Abdominis and Sheath.png\|320]] | ![[Abdominal Wall - Rectus Sheath Cross Sections.png\|320]] |
+| ![[Abdominal Wall - Rectus Abdominis and Sheath.webp\|320]] | ![[Abdominal Wall - Rectus Sheath Cross Sections.webp\|320]] |
 | *Rectus abdominis with tendinous intersections and the crescentic arcuate line on the posterior wall (Snell Fig. 6.10).* | *Arrangement of aponeuroses forming the rectus sheath at costal, umbilical, arcuate, and pubic levels (Snell Fig. 6.13).* |
 
 ### Composition of Rectus Sheath at Different Levels

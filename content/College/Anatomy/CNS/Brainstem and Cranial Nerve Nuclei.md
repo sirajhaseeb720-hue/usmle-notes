@@ -68,7 +68,7 @@ Transversely, a coronal line through the **cerebral aqueduct (of Sylvius)** divi
      - ==**Middle 3/5: Corticospinal & corticobulbar fibers**==
      - Lateral 1/5: **Temporopontine / parietopontine / occipitopontine fibers**
 
-![[CNS - Midbrain Cross Section.png|360]]
+![[CNS - Midbrain Cross Section.webp|360]]
 *Cross-section of midbrain at the superior colliculus level showing tectum, cerebral aqueduct, tegmentum (CN III, red nucleus, medial lemniscus), substantia nigra, and crus cerebri (First Aid 2025).*
 
 ---
@@ -82,7 +82,7 @@ Transversely, a coronal line through the **cerebral aqueduct (of Sylvius)** divi
   - **Exact Composition:** Formed by the ==**internal genu (looping motor axons) of the facial nerve (CN VII) wrapping dorsally around the underlying abducens nucleus (CN VI)**==!
   - *Clinical Viva Pearl:* A lesion of the facial colliculus produces **ipsilateral lateral rectus palsy (CN VI)** + **ipsilateral LMN facial paralysis (CN VII)**!
 
-![[CNS - Pons Cross Section.png|360]]
+![[CNS - Pons Cross Section.webp|360]]
 *Cross-section of the pons showing the 4th ventricle, MLF, superior & middle cerebellar peduncles, CN V, medial lemniscus, and corticospinal bundles (First Aid 2025).*
 
 ---
@@ -103,7 +103,7 @@ Transversely, a coronal line through the **cerebral aqueduct (of Sylvius)** divi
 | **2. Level of Sensory Decussation** *(Mid closed medulla)* | **Internal arcuate fibers** cross anteriorly to form **medial lemniscus** | Nucleus gracilis & cuneatus, **pyramids** anteriorly, **CN XII nucleus**, **nucleus tractus solitarius**, **spinal nucleus & tract of CN V** |
 | **3. Level of Olives (Open Medulla)** *(Upper medulla)* | Crumpled bag-like **inferior olivary nucleus**; cavity opens as **4th ventricle** | **CN XII nucleus** (medial), **dorsal motor nucleus of CN X**, **nucleus tractus solitarius (NTS)**, **vestibular & cochlear nuclei**, **nucleus ambiguus** (CN IX, X, XI), **inferior cerebellar peduncle**, **medial lemniscus**, **MLF**, **pyramids** |
 
-![[CNS - Medulla Cross Section.png|360]]
+![[CNS - Medulla Cross Section.webp|360]]
 *Cross-section of the open medulla at the olivary level showing 4th ventricle, inferior olivary nucleus, CN IX/X/XII nuclei, spinal V nucleus, medial lemniscus, and pyramids (First Aid 2025).*
 
 ---
@@ -131,7 +131,7 @@ The **rhomboid fossa** is the **diamond-shaped dorsal surface of the pons (upper
 | ==**Vagal trigone**== | Small lateral triangle inferolateral to hypoglossal trigone | **Dorsal motor nucleus of vagus (CN X)** |
 | **Area postrema** | Narrow strip at inferior apex (above obex), separated by funiculus separans | **Chemoreceptor trigger zone (vomiting center)** — lacks a blood-brain barrier! |
 
-![[CNS - Rhomboid Fossa.png|420]]
+![[CNS - Rhomboid Fossa.webp|420]]
 *Posterior surface of the brainstem (cerebellum removed) illustrating the diamond-shaped rhomboid fossa, facial colliculus, sulcus limitans, substantia ferruginea, vestibular area, striae medullares, dorsal CN IV exit, and all three cerebellar peduncles (Snell's Clinical Neuroanatomy Fig. 16-10).*
 
 ---

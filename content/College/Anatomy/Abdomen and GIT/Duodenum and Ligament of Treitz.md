@@ -41,7 +41,7 @@ The **duodenum** *(Latin: duodeni = "12 fingerbreadths")* is the **first, shorte
 
 | Duodenum Parts & Posterior Relations | Entrance of Bile & Pancreatic Ducts (2nd Part) |
 | :---: | :---: |
-| ![[Duodenum - Parts and Posterior Relations.png\|320]] | ![[Duodenum - Major and Minor Papillae.png\|320]] |
+| ![[Duodenum - Parts and Posterior Relations.webp\|320]] | ![[Duodenum - Major and Minor Papillae.webp\|320]] |
 | *The four parts of the duodenum and their posterior retroperitoneal relations (Snell Fig. 7.27).* | *Opening of the common bile duct and main pancreatic duct at the major duodenal papilla and accessory duct at the minor papilla (Snell Fig. 7.28).* |
 
 ### Summary of All Four Parts (Lengths, Vertebral Levels & Core Relations)

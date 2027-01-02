@@ -39,7 +39,7 @@ The tongue is a mobile mass of striated muscle covered by mucous membrane, divid
 ### A. Dorsal Surface — Oral (Anterior ⅔) vs. Pharyngeal (Posterior ⅓)
 A V-shaped groove, the **sulcus terminalis** (apex pointing backward), divides the dorsum into two embryologically and functionally distinct regions. At the apex sits a small midline pit, the **foramen cecum** — the embryological site of origin of the **thyroglossal duct** (thyroid gland descent).
 
-![[Tongue - Dorsum Papillae and Tonsils.png|420]]
+![[Tongue - Dorsum Papillae and Tonsils.webp|420]]
 *Dorsal surface of the tongue showing the V-shaped **sulcus terminalis**, **foramen cecum**, vallate and fungiform papillae anteriorly, nodular **lingual tonsil** on the posterior third, palatoglossal/palatopharyngeal folds, palatine tonsils, valleculae, and piriform fossae (Snell Fig. 12.79).*
 
 | Feature | Anterior ⅔ (Oral Part / Body) | Posterior ⅓ (Pharyngeal Part / Root) |
@@ -88,7 +88,7 @@ Originate from the median fibrous septum and submucosa, inserting into the mucou
 
 ### C. Unilateral Hypoglossal Nerve (CN XII) Palsy — "Licks the Lesion"
 
-![[Tongue - Genioglossus Action and CN XII Palsy.png|360]]
+![[Tongue - Genioglossus Action and CN XII Palsy.webp|360]]
 *Action of genioglossus (Snell Fig. 12.80): (A–B) Equal bilateral contraction protrudes tongue in midline; (C) right CN XII transection causes ipsilateral hemi-atrophy and wrinkling; (D) on protrusion, the intact left genioglossus pushes the tip **toward the paralyzed right side** ("licks the lesion"); (E) fan-shaped fibers of genioglossus.*
 
 - **Mechanism:** Each genioglossus pushes the tongue forward and toward the *contralateral* side. When the **right CN XII** is injured, the **unopposed intact left genioglossus** pushes the tongue tip **to the RIGHT (ipsilateral side of the lesion)**.

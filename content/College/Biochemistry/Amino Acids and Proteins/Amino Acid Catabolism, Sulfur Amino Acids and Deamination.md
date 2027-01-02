@@ -88,7 +88,7 @@ flowchart TD
    - *Key Viva Fact:* In cysteine synthesis, the **sulfur atom comes from methionine**, while the **carbon skeleton and amino group come from serine**.
    - $\alpha$-Ketobutyrate is oxidatively decarboxylated to **propionyl-CoA** $\rightarrow$ methylmalonyl-CoA $\rightarrow$ **succinyl-CoA** (glucogenic).
 
-![[Biochem - Sulfur Amino Acids Metabolism.png|420]]
+![[Biochem - Sulfur Amino Acids Metabolism.webp|420]]
 *Figure 1: Overview of methionine, homocysteine, cysteine, and cystine metabolism, showing sites of metabolic blocks in cystinosis (1) and homocystinuria (2). Source: Chatterjea Medical Biochemistry, Fig. 27.11 (p. 528).*
 
 ---
@@ -135,7 +135,7 @@ L-Glutamate is the **only** amino acid that undergoes rapid oxidative deaminatio
   - **Allosteric Activators (Low-energy signals):** ==ADP== and ==GDP== (stimulate amino acid oxidation to fuel the TCA cycle).
   - **Allosteric Inhibitors (High-energy signals):** ==ATP==, ==GTP==, and **NADH** (spare amino acids when cellular energy is abundant).
 
-![[Biochem - Transdeamination.png|420]]
+![[Biochem - Transdeamination.webp|420]]
 *Figure 2: Oxidative deamination of L-glutamate catalyzed by mitochondrial L-glutamate dehydrogenase via the unstable $\alpha$-iminoglutaric acid intermediate. Source: Chatterjea Medical Biochemistry, Fig. 27.2 (p. 495).*
 
 #### 2. Minor Oxidative Deamination Enzymes: Amino Acid Oxidases
@@ -199,7 +199,7 @@ flowchart LR
   2. **Sodium Cyanide-Nitroprusside Test (Brand / Lewis test):** Urine is alkalinized with $NH_4OH$ and treated with **sodium cyanide** (which reduces the disulfide bond of cystine $\rightarrow$ free `–SH` groups of **cysteine**); addition of **sodium nitroprusside** produces a deep ==magenta-red / purple color==. *(Also positive in homocystinuria!)*
   3. **Confirmatory Tests:** Quantitative **urine amino acid chromatography** (shows selective COLA elevation) or proton NMR spectroscopy; imaging (cystine stones are **faintly radiopaque** on X-ray due to their sulfur content and easily seen on CT).
 
-![[Biochem - Hexagonal Cystine Crystal.png|300]]
+![[Biochem - Hexagonal Cystine Crystal.webp|300]]
 *Figure 3: Pathognomonic flat hexagonal cystine crystals seen on urine microscopy in cystinuria. Source: First Aid 2025, Renal Pathology (p. 638).*
 
 ---

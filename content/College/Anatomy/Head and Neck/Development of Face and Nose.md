@@ -108,12 +108,12 @@ flowchart LR
 
 | Face & Nose Prominences at 7 & 10 Weeks (Fig. 17.23) | Intermaxillary Segment Components (Fig. 17.24) |
 | :---: | :---: |
-| ![[Embryo HN - Face and Nose Prominences.png\|360]] | ![[Embryo HN - Intermaxillary Segment and Palate.png\|340]] |
+| ![[Embryo HN - Face and Nose Prominences.webp\|360]] | ![[Embryo HN - Intermaxillary Segment and Palate.webp\|340]] |
 | *Color-coded facial prominences at 7 weeks (A) and 10 weeks (B): frontonasal (peach), medial nasal (yellow — crest/tip of nose & philtrum), lateral nasal (blue — alae), maxillary (orange — cheeks & lateral upper lip), and nasolacrimal groove (Langman Fig. 17.23).* | *Merged medial nasal prominences form the intermaxillary segment: labial philtrum, upper jaw carrying the 4 incisors, and triangular primary palate (Langman Fig. 17.24).* |
 
 | Nasal Cavities, Oronasal Membrane & Choanae (Fig. 17.31) | Anterior vs. Posterior Cleft Deformities (Fig. 17.28) |
 | :---: | :---: |
-| ![[Embryo HN - Nasal Cavities and Choanae.png\|350]] | ![[Embryo HN - Facial and Palatal Clefts.png\|350]] |
+| ![[Embryo HN - Nasal Cavities and Choanae.webp\|350]] | ![[Embryo HN - Facial and Palatal Clefts.webp\|350]] |
 | *Sagittal progression (weeks 6–9): intact oronasal membrane (A) → breakdown (B) → primitive choana behind primary palate (C) → secondary palate shifts opening to definitive choana (D) (Langman Fig. 17.31).* | *Classification around the incisive foramen: (A) normal, (B–D) anterior clefts (unilateral/bilateral cleft lip ± jaw), (E) isolated posterior cleft palate, (F) combined unilateral cleft lip + palate (Langman Fig. 17.28).* |
 
 ---

@@ -180,7 +180,7 @@ Phospholipids are hydrolyzed by specific **phospholipases ($A_1, A_2, B, C, D$)*
 - **Phospholipase C:** Cleaves glycerol–phosphate bond ($PIP_2 \to IP_3 + \text{DAG}$); also $\alpha$-toxin of *Clostridium perfringens* (lecithinase → myonecrosis/gas gangrene).
 - **Phospholipase D:** Cleaves phosphate–headgroup bond (yields phosphatidic acid + free base).
 
-![[Biochem - Phospholipase Sites of Action.png|420]]
+![[Biochem - Phospholipase Sites of Action.webp|420]]
 *Figure 1: Sites of cleavage of phosphatidylcholine (lecithin) by phospholipases $A_1$, $A_2$, B, C, and D (Chatterjea's Textbook of Medical Biochemistry, Ch. 4, Fig. 4.12, p. 74).*
 
 ---
@@ -196,7 +196,7 @@ Phospholipids are hydrolyzed by specific **phospholipases ($A_1, A_2, B, C, D$)*
   - Lysosomal **==sphingomyelinase==** hydrolyzes sphingomyelin into ceramide + phosphocholine.
   - **Autosomal recessive** deficiency of sphingomyelinase causes massive sphingomyelin buildup in macrophages and neurons: **hepatosplenomegaly**, progressive **neurodegeneration**, **cherry-red spot** on the macula, and lipid-laden **foam cells** in bone marrow/spleen.
 
-![[Biochem - Sphingomyelin Structure.png|420]]
+![[Biochem - Sphingomyelin Structure.webp|420]]
 *Figure 2: Chemical structure of sphingomyelin showing the ceramide core (sphingosine + fatty acid) esterified to phosphocholine (Chatterjea's Textbook of Medical Biochemistry, Ch. 4, Fig. 4.17, p. 75).*
 
 ---

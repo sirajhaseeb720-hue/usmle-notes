@@ -38,7 +38,7 @@ publish: true
 
 ## 1. Female Pelvis Model — Sagittal Orientation & Peritoneal Pouches
 
-![[GU Female - Sagittal Pelvis.png|400]]
+![[GU Female - Sagittal Pelvis.webp|400]]
 *Sagittal section of the female pelvis showing the anteverted/anteflexed uterus resting on the urinary bladder, vesicouterine pouch, deep rectouterine pouch (of Douglas), vagina, and perineal body (Snell Fig. 9.5).*
 
 ### Two Peritoneal Pouches in the Female Pelvis
@@ -58,7 +58,7 @@ publish: true
   3. **Cervix (~2.5 cm):** Cylindrical lower neck piercing the anterior vaginal wall → divided into **supravaginal** and **vaginal** parts. Communicates with uterine cavity via **internal os** and with vagina via **external os** *(circular in nulliparous vs. transverse slit with anterior & posterior lips in parous women)*.
 - **Wall Layers:** **Endometrium** (mucosa directly applied to muscle — **no submucosa!**), thick smooth-muscle **myometrium**, and peritoneal **perimetrium**.
 
-![[GU Female - Uterine Tube and Positions.png|420]]
+![[GU Female - Uterine Tube and Positions.webp|420]]
 *Parts of the uterine tube and uterus with uterine-ovarian arterial anastomosis (A), nulliparous vs. parous external os (B), anteversion (C), and combined anteversion + anteflexion (D) (Snell Fig. 9.24).*
 
 ### Normal Positions of the Uterus (High-Yield Viva!)
@@ -85,7 +85,7 @@ publish: true
 
 ## 3. Supports of the Uterus, Prolapse & Hysterectomy Risks
 
-![[GU Female - Ligamentous Supports of Uterus.png|380]]
+![[GU Female - Ligamentous Supports of Uterus.webp|380]]
 *Visceral pelvic fascia condensations forming the primary ligamentous supports of the cervix: pubocervical, transverse cervical (cardinal), and sacrocervical (uterosacral) ligaments (Snell Fig. 9.28).*
 
 ### Primary vs. Secondary Supports of the Uterus (Core Viva Table!)
@@ -111,7 +111,7 @@ Caused by obstetric injury to **levator ani / perineal body** or postmenopausal 
 
 ## 4. Broad Ligament of the Uterus (Parts & Complete Contents)
 
-![[GU Female - Uterus Broad Ligament Ovary.png|420]]
+![[GU Female - Uterus Broad Ligament Ovary.webp|420]]
 *Posterior coronal view of the uterus, broad ligament, uterine tubes, ovaries, and mesonephric remnants (A), and lateral sagittal profile showing contents within the broad ligament and the uterine artery crossing over the ureter (B) (Snell Fig. 9.21).*
 
 - **Definition:** Double-layered wing-like sheet of peritoneum draping over the uterus and uterine tubes from the **lateral uterine margins to the lateral pelvic walls**.

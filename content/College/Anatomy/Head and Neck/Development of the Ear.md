@@ -111,12 +111,12 @@ flowchart TD
 
 | Otocyst Ventral & Dorsal Divisions (Fig. 19.3) | Tubotympanic Recess & Meatal Plug (Fig. 19.7) |
 | :---: | :---: |
-| ![[Embryo Ear - Otocyst Ventral and Dorsal Divisions.png\|360]] | ![[Embryo Ear - Tubotympanic Recess and Meatal Plug.png\|350]] |
+| ![[Embryo Ear - Otocyst Ventral and Dorsal Divisions.webp\|360]] | ![[Embryo Ear - Tubotympanic Recess and Meatal Plug.webp\|350]] |
 | *Otic vesicle dividing into dorsal utricular (+ endolymphatic duct) and ventral saccular portions (A–B), with cochlear duct spiraling 2.5 turns across weeks 6–8 connected via ductus reuniens (C–E) (Langman Fig. 19.3).* | *7-week section (A) showing tubotympanic recess & ossicular condensation, and later stage (B) showing solid meatal plug in the EAM and ossicles embedded in mesenchyme before 8th-month dissolution (Langman Fig. 19.7).* |
 
 | Arch Ossicles & Trilaminar Eardrum (Fig. 19.9) | Six Auricular Hillocks & Pinna (Fig. 19.10) |
 | :---: | :---: |
-| ![[Embryo Ear - Ossicles and Trilaminar Eardrum.png\|360]] | ![[Embryo Ear - Auricular Hillocks and Pinna.png\|320]] |
+| ![[Embryo Ear - Ossicles and Trilaminar Eardrum.webp\|360]] | ![[Embryo Ear - Auricular Hillocks and Pinna.webp\|320]] |
 | *1st-arch malleus/incus and 2nd-arch stapes (A), and definitive middle ear showing the trilaminar tympanic membrane: outer ectoderm (blue), middle mesoderm/mesenchyme, and inner endoderm (yellow) (B) (Langman Fig. 19.9).* | *6-week embryo with 6 auricular hillocks along 1st (red) and 2nd (yellow) arches (A–B), and fusion into the definitive auricle (C–E: 1st arch = tragus; 2nd arch = bulk of pinna) (Langman Fig. 19.10).* |
 
 ---

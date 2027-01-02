@@ -59,7 +59,7 @@ The orbit is a **four-sided pyramidal cavity**:
 | **Medial wall** *(THINNEST!)* | *(Anteroposteriorly — 4 bones):*<br/>1. **Frontal process of maxilla**<br/>2. **Lacrimal bone**<br/>3. **Orbital plate of ethmoid** (**lamina papyracea**)<br/>4. **Body of sphenoid** (posteriorly) | - Separates orbit from **ethmoid air cells** & nasal cavity<br/>- **Lacrimal groove/fossa** anteriorly (leads into nasolacrimal canal)<br/>- **Anterior & posterior ethmoidal foramina** along frontoethmoidal suture | **Paper-thin lamina papyracea** allows **ethmoid sinusitis** to spread rapidly into the orbit (**orbital cellulitis**) |
 | **Lateral wall** *(THICKEST!)* | 1. **Zygomatic bone** (anteriorly)<br/>2. **Greater wing of sphenoid** (posteriorly) | - Separates orbit from **temporal fossa** (anteriorly) & **middle cranial fossa** (posteriorly)<br/>- **Zygomaticotemporal & zygomaticofacial foramina** | Thickest and strongest wall, protecting against lateral trauma |
 
-![[Orbit - Walls and Openings.png|420]]
+![[Orbit - Walls and Openings.webp|420]]
 *A. Right eyeball in situ. B. Extraocular muscles and nerves from the front. C. Color-coded bones forming the four orbital walls. D. Apex of the left orbit showing the optic canal, superior and inferior orbital fissures, and structures passing inside vs. outside the common tendinous ring (Snell Fig. 12.36).*
 
 ---
@@ -99,7 +99,7 @@ Examiners routinely ask you to divide the structures passing through the **super
 
 ## 3. Contents of the Orbital Cavity
 
-![[Orbit - Superior View Nerves and Vessels.png|380]]
+![[Orbit - Superior View Nerves and Vessels.webp|380]]
 *Superior view of both orbits after removing the frontal orbital plate; on the left side, levator palpebrae superioris and superior rectus are removed to reveal CN II, nasociliary nerve, ophthalmic artery, and ciliary ganglion (Snell Fig. 12.38).*
 
 1. **Eyeball & Fascial Support:**

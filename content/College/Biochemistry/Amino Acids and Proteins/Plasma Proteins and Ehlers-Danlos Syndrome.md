@@ -64,7 +64,7 @@ At alkaline buffer pH **8.6**, all plasma proteins carry a **net negative charge
 
 *(Other classical separation methods: **Salting-out** with ammonium sulfate and **Cohn's cold ethanol fractionation** [Fractions I–V: I = fibrinogen, II = $\gamma$-globulins, V = albumin] used industrially for therapeutic blood products.)*
 
-![[Biochem - Serum Protein Electrophoresis.png|420]]
+![[Biochem - Serum Protein Electrophoresis.webp|420]]
 *Figure 1: Normal serum protein electrophoresis (SPEP) pattern and classic diagnostic alterations in multiple myeloma, nephrotic syndrome, cirrhosis, infection, and $\alpha_1$-antitrypsin deficiency. Source: Chatterjea Medical Biochemistry, Fig. 7.1 (p. 117).*
 
 **Classic Disease Patterns on SPEP:**
@@ -117,7 +117,7 @@ Hepatic synthesis shifts rapidly during infection, trauma, or inflammation under
 7. **Nutritive / Dynamic Protein Reserve:**
    - Plasma proteins stand in dynamic equilibrium with tissue proteins (**Whipple's dynamic equilibrium**), supplying amino acids to tissues during starvation or hypoproteinemic states.
 
-![[Biochem - Capillary Fluid Exchange Starling Forces.png|420]]
+![[Biochem - Capillary Fluid Exchange Starling Forces.webp|420]]
 *Figure 2: Starling forces across a capillary bed showing how plasma colloid osmotic pressure (~25 mmHg, driven predominantly by albumin) counterbalances hydrostatic pressure to reabsorb interstitial fluid at the venous end. Source: Chatterjea Medical Biochemistry, Fig. 7.3 (p. 123).*
 
 ---
@@ -175,7 +175,7 @@ flowchart TD
 - **Musculoskeletal:** ==Generalized joint hypermobility== (assessed by **Beighton score**), recurrent joint subluxations/dislocations, flat feet, kyphoscoliosis.
 - **Vascular & Visceral Complications:** Easy bruising/bleeding tendency (fragile vessel walls), **mitral valve prolapse**, **aortic root dilation/dissection**, **cerebral berry aneurysms** (subarachnoid hemorrhage), and hollow organ rupture (colon, gravid uterus in Vascular EDS).
 
-![[Biochem - Ehlers-Danlos Hyperextensible Skin.png|280]]
+![[Biochem - Ehlers-Danlos Hyperextensible Skin.webp|280]]
 *Figure 3: Classic hyperextensible skin in Ehlers–Danlos syndrome caused by defective collagen fibril assembly and tensile strength. Source: First Aid 2025, Biochemistry — Cellular (p. 70).*
 
 ---

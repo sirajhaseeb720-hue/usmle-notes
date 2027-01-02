@@ -114,7 +114,7 @@ Glucose contains **4 asymmetric (chiral) carbon atoms** (C2, C3, C4, C5), giving
 - **Cellular Site:** ==Cytosol== of **all** human cells.
 - **Unique Feature:** The **only** metabolic pathway capable of generating ATP **both aerobically and anaerobically**. Essential for **RBCs** (which lack mitochondria and rely 100% on anaerobic glycolysis), renal medulla, cornea/lens, and intensely contracting skeletal muscle.
 
-![[Biochem - Glycolysis Pathway.png|420]]
+![[Biochem - Glycolysis Pathway.webp|420]]
 *Embden–Meyerhof pathway of glycolysis showing all 10 reactions, key regulatory enzymes, aerobic vs. anaerobic NADH fate, and reciprocal gluconeogenic bypasses. (Chatterjea's Textbook of Medical Biochemistry, Ch. 23, Fig. 23.1, p. 346)*
 
 ### Overview of All 10 Reactions
@@ -245,7 +245,7 @@ $$2\text{ Pyruvate} + 4\text{ ATP} + 2\text{ GTP} + 2\text{ NADH} + 2\text{ H}^+
 
 ### Hormonal & Allosteric Regulation of Glycogenolysis
 
-![[Biochem - Glycogen Metabolism Regulation.png|420]]
+![[Biochem - Glycogen Metabolism Regulation.webp|420]]
 *Coordinated reciprocal regulation of glycogenolysis and glycogenesis via the cAMP–PKA cascade, phosphorylase kinase, protein phosphatase-1 (PP-1), and Inhibitor-1. (Chatterjea's Textbook of Medical Biochemistry, Ch. 23, Fig. 23.7, p. 370)*
 
 - **Glucagon (liver) & Epinephrine (liver + muscle via $\beta$-receptors):** Activate adenylyl cyclase → **↑ cAMP** → activates **PKA** →

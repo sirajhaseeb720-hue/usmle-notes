@@ -49,10 +49,10 @@ In viva, examiners hand you a dried skull and point to each part from the **late
 
 | Lateral View (Squamous, Tympanic, Mastoid, Styloid, Zygomatic) | Inferior View (Mandibular Fossa, Carotid Canal, Stylomastoid & Jugular) |
 | :---: | :---: |
-| ![[Skull - Lateral Aspect and Temporal Bone.png\|340]] | ![[Skull - Inferior Base.png\|340]] |
+| ![[Skull - Lateral Aspect and Temporal Bone.webp\|340]] | ![[Skull - Inferior Base.webp\|340]] |
 | *Lateral skull showing squamous temporal, supramastoid crest, suprameatal triangle/spine, EAM, tympanic plate, mastoid & styloid processes (Snell Fig. 12.3).* | *Inferior base showing mandibular fossa, articular tubercle, styloid/mastoid processes, stylomastoid foramen, carotid canal, and jugular foramen (Snell Fig. 12.5).* |
 
-![[Skull - Internal Base and Cranial Fossae.png|360]]
+![[Skull - Internal Base and Cranial Fossae.webp|360]]
 *Internal cranial base highlighting the squamous and petrous temporal parts, arcuate eminence, hiatus for greater petrosal nerve, internal acoustic meatus, and grooves for the superior petrosal and sigmoid sinuses (Snell Fig. 12.6).*
 
 ---

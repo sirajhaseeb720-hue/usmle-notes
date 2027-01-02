@@ -55,7 +55,7 @@ publish: true
   - **Filum terminale internum** *(~15 cm, pial)*: Inside the dural sac from L1 to **S2**.
   - **Filum terminale externum** *(~5 cm, coccygeal ligament)*: Pierces the dural sac at S2, acquires a dural investment, and attaches to the **dorsum of the 1st coccygeal vertebra**.
 
-![[CNS - Spinal Cord and Cauda Equina.png|380]]
+![[CNS - Spinal Cord and Cauda Equina.webp|380]]
 *Dissection of the vertebral canal showing the conus medullaris, elongated lumbosacral roots forming the cauda equina, and dural sac extending to S2 (Snell Fig. 2.22).*
 
 > [!warning] Cauda Equina Syndrome (Surgical Emergency)

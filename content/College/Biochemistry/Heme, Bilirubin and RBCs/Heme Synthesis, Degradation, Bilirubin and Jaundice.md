@@ -68,7 +68,7 @@ flowchart TD
 | **7** | **Mito** | **Protoporphyrinogen Oxidase** | Protoporphyrinogen IX $\to$ Protoporphyrin IX | Defect $\to$ Variegate porphyria. |
 | **8** | **Mito** | **Ferrochelatase** *(Heme synthase)* | Protoporphyrin IX + $Fe^{2+} \to \textbf{Heme}$ | **Inhibited by ==Lead==**; genetic defect $\to$ Erythropoietic protoporphyria. |
 
-![[Biochem - Heme and Porphyrin Biosynthesis.png|420]]
+![[Biochem - Heme and Porphyrin Biosynthesis.webp|420]]
 *Figure 1: Cytosolic condensation of porphobilinogen into uroporphyrinogen III (major physiological series) and decarboxylation to coproporphyrinogen III (Chatterjea's Textbook of Medical Biochemistry, Ch. 30, Fig. 30.2, p. 560).*
 
 ### Regulation, Lead Poisoning & Key Porphyrias
@@ -96,7 +96,7 @@ Approximately **85%** of bilirubin (~250–300 mg/day; `1 g Hb → 35 mg bilirub
    - **~80%** is oxidized in the colon to **==Stercobilin==**, giving **feces their normal brown color** (normal fecal urobilinogen: `50–250 mg/day`).
    - **~20%** is reabsorbed into portal blood (**enterohepatic urobilinogen cycle**); most is re-excreted by the liver into bile, while a tiny fraction (`0–4 mg/24 h`) bypasses the liver, filters at the kidney, and oxidizes to **==Urobilin==** (giving urine its yellow color).
 
-![[Biochem - Bilirubin Metabolism and Jaundice.png|420]]
+![[Biochem - Bilirubin Metabolism and Jaundice.webp|420]]
 *Figure 2: Overview of heme catabolism, plasma albumin transport, hepatic glucuronidation, intestinal stercobilinogen formation, enterohepatic circulation, and renal urobilinogen excretion (Chatterjea's Textbook of Medical Biochemistry, Ch. 31, Fig. 31.1, p. 567).*
 
 ---

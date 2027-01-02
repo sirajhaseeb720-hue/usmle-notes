@@ -58,7 +58,7 @@ publish: true
 | **Primary Function** | Increases basal metabolic rate, mitochondrial size/number, and cellular protein synthesis | Triggered by **↑ blood Ca²⁺** → **inhibits osteoclast bone resorption** → lowers serum Ca²⁺ *(minor role vs. PTH/Vit D in humans)* |
 | **Classic Neoplasm / Clinical Link** | Papillary / follicular thyroid carcinoma; Graves' disease; goiter | **Medullary Thyroid Carcinoma (MTC)** — secretes calcitonin forming pink extracellular **amyloid** (MEN 2A/2B, `RET` mutation) |
 
-![[Histology Thyroid - Follicular and Parafollicular C Cells.png|540]]
+![[Histology Thyroid - Follicular and Parafollicular C Cells.webp|540]]
 *Thyroid gland histology (Junqueira Fig. 20–19): **(a)** Low power (×12, H&E) showing thin fibrous capsule (`C`), septa (`S`), and densely packed variable-sized pink colloid follicles. **(b)** Medium power (×200, H&E) showing colloid lumen (`L`) lined by simple cuboidal thyrocytes plus a large pale parafollicular C-cell (`C`, arrow). **(c–e)** High power (×400; `c,d` H&E, `e` Mallory trichrome) contrasting smaller darker thyrocytes (`T`) lining colloid with larger pale parafollicular C-cells (`C`) situated basally/interfollicularly without touching the lumen.*
 
 ---
@@ -76,7 +76,7 @@ Uniquely, the **same thyrocyte** carries out an **exocrine phase** (apical secre
 | **Endocrine Phase** *(Apical → Basal into Capillaries)* | **5. Colloid Endocytosis & Lysosomal Digestion** | Apical microvilli/pseudopodia engulf iodinated thyroglobulin via pinocytosis/endocytosis → vesicles fuse with **lysosomes** → lysosomal proteases cleave free **T₃ and T₄** *(creates peripheral colloid scalloping!)*. |
 | | **6. Basolateral Endocrine Release** | Free **T₄** (~90%) and **T₃** (~10%) cross the basolateral membrane and enter adjacent **fenestrated capillaries** (carried in plasma bound to **TBG** or albumin). |
 
-![[Histology Thyroid - Hormone Synthesis Pathway.png|540]]
+![[Histology Thyroid - Hormone Synthesis Pathway.webp|540]]
 *Multistep thyroid hormone synthesis in a single thyrocyte (Junqueira Fig. 20–21): Exocrine steps `(1–4)` build and iodinate colloidal thyroglobulin via `NIS`, `pendrin`, and apical `thyroid peroxidase`; endocrine steps `(5–6)` reabsorb colloid droplets, digest them in lysosomes, and release free `T₃` and `T₄` into the capillary lumen.*
 
 ---
@@ -109,7 +109,7 @@ Examiners frequently pivot from a thyroid slide straight to the **four small par
 | **Primary Endocrine Cell** | **Follicular cells (thyrocytes)** → **T₃ & T₄** | **Principal (Chief) cells** — small polygonal cells, round central nuclei, pale slightly acidophilic cytoplasm with irregular granules → secrete **PTH** *(raises serum Ca²⁺ via osteoblasts→osteoclasts, renal DCT Ca²⁺ reabsorption / PCT PO₄³⁻ loss, and Vit D activation)* |
 | **Secondary Cell Type** | **Parafollicular C-cells** *(pale cytoplasm, neural crest)* → **Calcitonin** *(↓ Ca²⁺)* | **Oxyphil cells** — **much larger**, intensely **acidophilic/eosinophilic cytoplasm** packed with **abundant abnormal mitochondria**; appear singly or in clumps increasing with age *(degenerated chief-cell derivatives with minimal/no PTH output)* |
 
-![[Histology Parathyroid - Chief and Oxyphil Cells.png|300]]
+![[Histology Parathyroid - Chief and Oxyphil Cells.webp|300]]
 *Parathyroid gland histology (Junqueira Fig. 20–23, H&E): **(a, ×60)** Thin septum (`S`) framing dense cords of small basophilic/pale **principal (chief) cells (`P`)** alongside a prominent eosinophilic cluster of much larger mitochondria-rich **oxyphil cells (`O`)**. **(b, ×200)** High power of chief cells with round central nuclei arranged around capillaries (`C`).*
 
 ---

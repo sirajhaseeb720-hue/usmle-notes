@@ -71,7 +71,7 @@ publish: true
 
 ### Step-by-Step DNA Replication Process
 
-![[Biochem - DNA Replication Fork.png|460]]
+![[Biochem - DNA Replication Fork.webp|460]]
 *Figure 1: Replication fork showing polarity of continuous leading-strand synthesis and discontinuous lagging-strand synthesis with DNA helicase, primase, RNA primers, SSB, and DNA polymerase (Chatterjea Medical Biochemistry, Fig. 16.7, p. 270).*
 
 1. **Initiation & Unwinding:** DnaA (or ORC) binds `ori`, melting the A+T-rich segment. **DNA helicase** unwinds the helix bidirectionally; **SSB / RPA** stabilizes single strands; **Topoisomerase II (DNA gyrase)** relieves torsional positive supercoiling ahead of the fork.
@@ -128,7 +128,7 @@ flowchart LR
     C -->|"Repeat 25-35 cycles (2^n copies)"| A
 ```
 
-![[Biochem - PCR Thermal Cycles.png|400]]
+![[Biochem - PCR Thermal Cycles.webp|400]]
 *Figure 2: First and second thermal cycles of PCR illustrating strand separation, primer annealing (A & B), and polymerase extension to exponentially amplify the target DNA segment (Chatterjea Medical Biochemistry, Fig. 18.1, p. 306).*
 
 ### Key PCR Variants & Medical Applications

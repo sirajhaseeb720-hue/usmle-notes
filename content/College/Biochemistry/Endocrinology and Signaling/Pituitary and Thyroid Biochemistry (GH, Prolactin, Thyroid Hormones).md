@@ -67,7 +67,7 @@ A favorite viva question is separating GH's **direct metabolic actions** from it
 
 | Acromegaly (Guyton) | Graves' Ophthalmopathy / Exophthalmos (Guyton) |
 | :---: | :---: |
-| ![[Biochem - Acromegaly Clinical Features.png\|400]] | ![[Biochem - Graves Disease Exophthalmos.png\|260]] |
+| ![[Biochem - Acromegaly Clinical Features.webp\|400]] | ![[Biochem - Graves Disease Exophthalmos.webp\|260]] |
 | *Classic acromegalic facies: coarse features, frontal bossing, enlarged nose, thick lips, and prognathism after epiphyseal closure (Guyton Medical Physiology, Fig. 76-8, p. 897).* | *Exophthalmos and lid retraction characteristic of autoimmune Graves' disease due to retro-orbital glycosaminoglycan accumulation (Guyton Medical Physiology, Fig. 77-8, p. 910).* |
 
 ---
@@ -95,7 +95,7 @@ A favorite viva question is separating GH's **direct metabolic actions** from it
 ### A. Seven-Step Biosynthesis of Thyroid Hormones (Follicular Cell & Colloid)
 Thyroid hormones are iodinated derivatives of ==tyrosine== synthesized on a large 660-kDa dimeric glycoprotein scaffold called ==thyroglobulin (Tg)== (~115–140 tyrosine residues) stored in the follicular lumen (**colloid** — holds ~2–3 months' hormone reserve).
 
-![[Biochem - Thyroid Hormone Biosynthesis.png|460]]
+![[Biochem - Thyroid Hormone Biosynthesis.webp|460]]
 *Role of thyroid peroxidase (TPO) in iodide oxidation, tyrosine iodination (MIT/DIT), and coupling to form T3, reverse T3, and T4 within thyroglobulin (Chatterjea Medical Biochemistry, Fig. 33.4, p. 592).*
 
 1. **Iodide Trapping (Active Uptake):** Basolateral ==$\text{Na}^+/\text{I}^-$ symporter (NIS)== actively concentrates dietary $\text{I}^-$ from plasma into follicular cells (25:1 thyroid-to-serum ratio; secondary active transport driven by $\text{Na}^+/\text{K}^+$-ATPase; stimulated by **TSH**; competitively inhibited by **perchlorate** & **thiocyanate**).

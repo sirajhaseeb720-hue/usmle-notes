@@ -83,7 +83,7 @@ flowchart LR
 
 ### Congenital Anomalies of Kidney & Ureter (Core Viva!)
 
-![[GU Embryo - Pelvic and Horseshoe Kidney.png|400]]
+![[GU Embryo - Pelvic and Horseshoe Kidney.webp|400]]
 *Congenital positional anomalies of the kidney: unilateral pelvic kidney with normal adrenal position (A) and horseshoe kidney with fused lower poles arrested beneath the inferior mesenteric artery (B, C) (Langman Fig. 16.11).*
 
 | Anomaly | Embryological Mechanism | Classic Viva & Clinical Features |
@@ -111,7 +111,7 @@ flowchart LR
 
 ### Origin of the Trigone of the Urinary Bladder (Classic Examiner Question!)
 
-![[GU Embryo - Bladder Trigone Formation.png|400]]
+![[GU Embryo - Bladder Trigone Formation.webp|400]]
 *Dorsal views showing progressive absorption of the caudal mesonephric ducts into the posterior bladder wall, separating the ureteric orifices cranially and forming the triangular trigone (Langman Fig. 16.14).*
 
 - **Step 1 (Mesodermal Incorporation):** Initially, each ureteric bud opens into the **mesonephric duct**. As the bladder expands, the caudal ends of the **mesonephric ducts are absorbed (incorporated) into the posterior wall of the bladder**.
@@ -122,7 +122,7 @@ flowchart LR
 
 ### Congenital Defects of the Bladder & Urachus
 
-![[GU Embryo - Urachal Defects.png|360]]
+![[GU Embryo - Urachal Defects.webp|360]]
 *Three anomalies caused by incomplete obliteration of the intraembryonic allantois (urachus): urachal fistula (A), urachal cyst (B), and urachal sinus (C) (Langman Fig. 16.15).*
 
 | Defect | Mechanism | Clinical Presentation |

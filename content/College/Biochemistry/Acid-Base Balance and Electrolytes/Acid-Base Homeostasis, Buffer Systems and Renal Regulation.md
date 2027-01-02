@@ -87,7 +87,7 @@ A **buffer** is a mixture of a **weak acid** ($HA$) and its **conjugate base sal
 
 ### Hemoglobin & Isohydric Transport of $CO_2$ (Viva Favorite!)
 
-![[Biochem - Hemoglobin Buffer Isohydric CO2 Transport.png|430]]
+![[Biochem - Hemoglobin Buffer Isohydric CO2 Transport.webp|430]]
 *Isohydric buffering of metabolic $CO_2$ by hemoglobin: in peripheral tissues, unloading $O_2$ converts $HbO_2^-$ into weaker acid deoxy-$Hb$ ($HHb$) which avidly absorbs $H^+$ from $H_2CO_3$ dissociation; in the lungs, oxygenation releases $H^+$ to regenerate $CO_2$ for exhalation (Chatterjea Fig. 41.1).*
 
 - **Why venous blood pH changes by only ~0.04 despite carrying massive $CO_2$:**
@@ -113,7 +113,7 @@ Every day, the glomeruli filter **~4,320 mEq of $HCO_3^-$** ($180\text{ L/day} \
 
 ### Mechanism 1: Proximal Tubular Reabsorption of Filtered $HCO_3^-$
 
-![[Biochem - Renal Bicarbonate Reabsorption.png|430]]
+![[Biochem - Renal Bicarbonate Reabsorption.webp|430]]
 *Reabsorption of filtered $NaHCO_3$ in proximal convoluted tubular cells: intracellular carbonic anhydrase generates $H^+$ (secreted via $Na^+/H^+$ exchange) and $HCO_3^-$ (returned to blood); luminal $H_2CO_3$ dehydrates to $CO_2 + H_2O$ which diffuse back into the cell (Chatterjea Fig. 41.2).*
 
 - **Why $HCO_3^-$ cannot cross directly:** The apical membrane is impermeable to $HCO_3^-$. Instead:
@@ -130,7 +130,7 @@ Every day, the glomeruli filter **~4,320 mEq of $HCO_3^-$** ($180\text{ L/day} \
 
 ### Mechanism 3: Ammoniagenesis & $NH_4^+$ Excretion (Adaptive Acidosis Defense)
 
-![[Biochem - Renal Ammonia Mechanism.png|430]]
+![[Biochem - Renal Ammonia Mechanism.webp|430]]
 *Renal ammonia buffering mechanism showing enzymatic cleavage of glutamine by glutaminase to produce $NH_3$, diffusion into tubular filtrate to trap secreted $H^+$ as impermeant $NH_4^+$ (excreted as $NH_4Cl$), and simultaneous generation of new $NaHCO_3$ into blood (Chatterjea Fig. 41.4).*
 
 - **Primary Biochemistry (in PCT Mitochondria):** Each molecule of plasma **==glutamine==** is deaminated by **==glutaminase==** (to glutamate + $NH_4^+$) and **glutamate dehydrogenase** (to $\alpha$-ketoglutarate + $NH_4^+$); metabolism of $\alpha$-ketoglutarate yields **$2\,HCO_3^-$** returned to blood:

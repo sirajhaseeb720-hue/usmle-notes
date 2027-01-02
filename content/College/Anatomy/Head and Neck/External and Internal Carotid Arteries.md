@@ -51,7 +51,7 @@ publish: true
 
 | Main Carotid System & Scalp/Face Branches | Carotid Bifurcation, Styloid Muscles & Nerve Relations |
 | :---: | :---: |
-| ![[Neck - External and Internal Carotid Arteries.png\|350]] | ![[Neck - Carotid Bifurcation and Branches.png\|330]] |
+| ![[Neck - External and Internal Carotid Arteries.webp\|350]] | ![[Neck - Carotid Bifurcation and Branches.webp\|330]] |
 | *Course of common, external, and internal carotid arteries and major ECA branches across the neck, face, and scalp (Snell Fig. 12.56).* | *Carotid bifurcation, carotid sinus, carotid body, ECA branches, CN IX, CN X, CN XII, ansa cervicalis, and styloid structures passing between ECA and ICA (Snell Fig. 12.57).* |
 
 ---
@@ -108,7 +108,7 @@ flowchart LR
 
 ### B. Major Intracranial Branches & Circle of Willis Contribution
 
-![[Brain - Circle of Willis and ICA Branches.png|360]]
+![[Brain - Circle of Willis and ICA Branches.webp|360]]
 *Inferior surface of the brain showing the terminal intracranial branches of the internal carotid artery (ACA, MCA, PCom) anastomosing with the vertebrobasilar system to form the **Circle of Willis** (Snell Fig. 12.33).*
 
 | Intracranial Branch | Course & Territory Supplied | Clinical Significance |

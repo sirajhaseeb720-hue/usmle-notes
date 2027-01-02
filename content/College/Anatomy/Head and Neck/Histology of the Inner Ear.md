@@ -68,7 +68,7 @@ A mid-modiolar histological section of the cochlea cuts through its 2¾ spiral t
 | **Lateral Wall** *(Overlies Spiral Ligament)* | **Stria Vascularis** | **Stratified epithelium permeated by an intraepithelial capillary plexus** overlying thickened periosteum (**spiral ligament**) | **ONLY truly vascularized epithelium in the human body!** Actively pumps **K⁺** to secrete **endolymph** and maintain the positive endocochlear potential |
 | **Floor** *(Separates from Scala Tympani)* | **Basilar Membrane** | Fibroelastic acellular connective tissue sheet spanning osseous spiral lamina → spiral ligament | Supports the **Organ of Corti**; varies progressively in width & stiffness for **tonotopic frequency mapping**:<br/>• **Base (near oval window):** Narrow & stiff → **High frequencies (up to 20,000 Hz)**<br/>• **Apex (near helicotrema):** Wide & flexible → **Low frequencies (down to 20 Hz)** |
 
-![[Histology Ear - Cochlear Duct and Spiral Ganglion.png|360]]
+![[Histology Ear - Cochlear Duct and Spiral Ganglion.webp|360]]
 *Single turn of the cochlea (Junqueira Fig. 23–30, ×25, H&E): Bony wall (`B`), **scala vestibuli (`SV`)**, thin diagonal **vestibular/Reissner's membrane (`VM`)**, triangular **cochlear duct (`CD`)**, lateral **stria vascularis (`STV`)**, **spiral organ of Corti (`SO`)** sitting on basilar membrane, **scala tympani (`ST`)**, and bipolar neuronal cell bodies of the **spiral ganglion (`SG`)** inside the modiolus.*
 
 ---
@@ -96,7 +96,7 @@ Sitting directly atop the **basilar membrane** inside the cochlear duct, the **O
 
 | Cochlea & Organ of Corti (Junqueira Fig. 23–29) | Cochlear Hair Cells SEM (Junqueira Fig. 23–31) |
 | :---: | :---: |
-| ![[Histology Ear - Cochlea and Organ of Corti.png\|420]] | ![[Histology Ear - Cochlear Hair Cells SEM.png\|260]] |
+| ![[Histology Ear - Cochlea and Organ of Corti.webp\|420]] | ![[Histology Ear - Cochlear Hair Cells SEM.webp\|260]] |
 | *Sectioned cochlea `(a)`, single turn close-up `(b)`, detailed Organ of Corti diagram `(c)`, and H&E micrograph `(d, ×75)` highlighting tectorial membrane, inner tunnel (pillar cells), inner & outer hair cells, phalangeal supporting cells, basilar membrane, and cochlear nerve fibers.* | *Scanning electron micrograph (×3,000, tectorial membrane removed) displaying the iconic **3 rows of V-shaped outer hair cell (`OHC`) stereocilia** and **1 linear row of inner hair cell (`IHC`) stereocilia** projecting through the apical plate.* |
 
 ---
@@ -131,7 +131,7 @@ flowchart LR
 
 | Vestibular Macula (Junqueira Fig. 23–25) | Crista Ampullaris (Junqueira Fig. 23–28) |
 | :---: | :---: |
-| ![[Histology Ear - Vestibular Macula.png\|420]] | ![[Histology Ear - Crista Ampullaris.png\|260]] |
+| ![[Histology Ear - Vestibular Macula.webp\|420]] | ![[Histology Ear - Crista Ampullaris.webp\|260]] |
 | *Vestibular complex `(a)`, macular epithelium `(b)` with hair cells, supporting cells, gelatinous **otolithic membrane**, and SEM inset of **CaCO₃ otoliths**, plus generalized vestibular hair cell `(c)` showing stereocilia + single kinocilium.* | *Semicircular duct ampullae with cross-section of a **crista ampullaris**: sensory ridge of hair cells & supporting cells embedded in the tall dome-shaped **cupula** (note: **NO otoliths**).* |
 
 ---

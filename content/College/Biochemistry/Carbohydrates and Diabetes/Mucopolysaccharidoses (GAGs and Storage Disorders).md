@@ -48,10 +48,10 @@ publish: true
   2. **Highly Hydrophilic & Compressible ("Molecular Sponges"):** Polyanionic chains repel one another (forming extended, rod-like conformations) and attract cations ($\text{Na}^+$, $\text{K}^+$) + massive shells of water → produces **tissue turgor**, **viscous lubrication**, and **elastic resilience** in cartilage (squeezes out water under load, rebounds when pressure is released).
   3. **Proteoglycan Organization:** All GAGs **except hyaluronic acid** are covalently attached to a **core protein** (typically via a unique ==Gal–Gal–Xyl–Ser link trisaccharide== O-glycosidic bond) to form **proteoglycans** (e.g., **aggrecan** in cartilage, where many proteoglycans bind non-covalently via link proteins onto a central hyaluronic acid backbone like a **bottle-brush**).
 
-![[Biochem - Chondroitin Sulfate Structure.png|420]]
+![[Biochem - Chondroitin Sulfate Structure.webp|420]]
 *Repeating disaccharide structures of Chondroitin 4-sulfate (A), Dermatan sulfate / Chondroitin sulfate B (containing L-iduronic acid), and Chondroitin 6-sulfate (C). (Chatterjea's Textbook of Medical Biochemistry, Ch. 3, Fig. 3.21, p. 57)*
 
-![[Biochem - Heparin Structure.png|420]]
+![[Biochem - Heparin Structure.webp|420]]
 *Repeating disaccharide unit of Heparin showing heavily sulfated D-glucosamine and L-iduronic acid (90% of uronic acid residues). (Chatterjea's Textbook of Medical Biochemistry, Ch. 3, Fig. 3.22, p. 57)*
 
 ### Master Table of All Major Glycosaminoglycans

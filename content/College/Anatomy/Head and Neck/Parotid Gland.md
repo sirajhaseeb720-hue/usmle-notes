@@ -70,7 +70,7 @@ Examiners ALWAYS ask for the **structures embedded within the parotid gland in e
 | **3. Deepest** | ==**External Carotid Artery (ECA)**== | Enters posteromedial surface → ascends deepest inside gland → gives **posterior auricular artery** → terminates behind the neck of the mandible into **2 terminal branches**:<br/>- **Maxillary artery** (runs forward into infratemporal fossa)<br/>- **Superficial temporal artery** (ascends over zygomatic arch, giving transverse facial artery) |
 | **4. Scattered** | **Parotid Lymph Nodes** *(superficial & deep)* | Drain scalp above parotid, lateral eyelids, auricle, external meatus, and parotid gland itself → drain to **deep cervical lymph nodes**. |
 
-![[Parotid Gland - Relations and Horizontal Section.png|380]]
+![[Parotid Gland - Relations and Horizontal Section.webp|380]]
 *A. Lateral view of parotid gland, Stensen's duct crossing masseter to pierce buccinator, and emerging CN VII branches. B. Horizontal section showing superficial-to-deep arrangement of CN VII, retromandibular vein, and ECA (Snell Fig. 12.87).*
 
 ---
@@ -90,7 +90,7 @@ flowchart LR
     ATN --> Parotid["PAROTID GLAND<br/>(Watery Serous Saliva)"]
 ```
 
-![[Glossopharyngeal Nerve - Parotid Secretomotor Pathway.png|350]]
+![[Glossopharyngeal Nerve - Parotid Secretomotor Pathway.webp|350]]
 *Course of the glossopharyngeal nerve, tympanic nerve/plexus, lesser petrosal nerve, otic ganglion, and auriculotemporal nerve supplying secretomotor innervation to the parotid gland (Snell Fig. 12.64B).*
 
 - **Sympathetic Supply (Vasoconstrictor / Thick Secretion):** Superior cervical ganglion → plexus around **external carotid & middle meningeal arteries** → passes through otic ganglion without synapsing → gland.

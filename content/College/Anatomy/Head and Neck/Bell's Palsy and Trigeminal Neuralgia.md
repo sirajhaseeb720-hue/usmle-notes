@@ -37,7 +37,7 @@ publish: true
 
 Understanding the branches given off **inside the petrous temporal bone (facial canal)** lets you pinpoint the exact site of any CN VII lesion in viva!
 
-![[Facial Nerve - Course and Petrous Branches.png|380]]
+![[Facial Nerve - Course and Petrous Branches.webp|380]]
 *Intrapetrous course and branches of the facial nerve (CN VII) showing the geniculate ganglion, greater petrosal nerve, nerve to stapedius, chorda tympani, and exit via stylomastoid foramen (Snell Fig. 12.63).*
 
 ```mermaid
@@ -97,7 +97,7 @@ flowchart TD
   - The **Ophthalmic (CN V₁)** division is **usually spared** (<5% of cases).
   - Strictly **unilateral** and respects the anatomical sensory boundaries of CN V divisions (spares the angle of the jaw, which is supplied by great auricular nerve C2–C3!).
 
-![[CN V - Facial Sensory Distribution.png|340]]
+![[CN V - Facial Sensory Distribution.webp|340]]
 *Cutaneous sensory territories of the ophthalmic (V₁), maxillary (V₂), and mandibular (V₃) divisions of CN V on the face — note sparing of the angle of the mandible (great auricular nerve, C2–C3) (Snell Ch. 12).*
 
 ### Pathophysiology, Triggers & Management

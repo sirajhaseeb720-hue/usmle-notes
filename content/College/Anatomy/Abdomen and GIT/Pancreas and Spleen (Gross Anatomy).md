@@ -38,7 +38,7 @@ publish: true
 The **pancreas** is a soft, lobulated, elongated **exocrine and endocrine gland** (~12–15 cm) lying obliquely across the posterior abdominal wall in the epigastrium and left hypochondrium at **L1–L2 (transpyloric plane)**.
 - **Peritoneal Status:** **Secondarily retroperitoneal** (head, uncinate process, neck, body) **EXCEPT the tail**, which is **intraperitoneal** inside the **splenorenal ligament**.
 
-![[Pancreas - Parts and Duct System.png|380]]
+![[Pancreas - Parts and Duct System.webp|380]]
 *Gross parts of the pancreas (head, uncinate process, neck, body, tail) and the main (Wirsung) and accessory (Santorini) pancreatic ducts joining the duodenum (Snell Fig. 7.57).*
 
 | Part of Pancreas | Location & Key Anatomical Relations | High-Yield Viva Landmark |
@@ -76,7 +76,7 @@ The **pancreas** is a soft, lobulated, elongated **exocrine and endocrine gland*
 
 The **spleen** is the **largest lymphoid organ** in the body—a soft, dark purplish-red, vascular, wedge-shaped **intraperitoneal** organ situated in the **left hypochondrium** deep to **left ribs 9, 10, and 11**, with its **long axis parallel to the 10th rib** *(Harris's odd-number rule: **1 × 3 × 5 inches**, **~7 oz**, ribs **9–11**)*.
 
-![[Spleen - Visceral Surface and Relations.png|360]]
+![[Spleen - Visceral Surface and Relations.webp|360]]
 *Visceral surface of the spleen showing the notched superior border, hilum with splenic vessels, and gastric, renal, colic, and pancreatic impressions (Snell Fig. 7.60).*
 
 ### Surfaces, Borders & Visceral Impressions (Model Identification)

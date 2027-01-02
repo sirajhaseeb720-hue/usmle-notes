@@ -43,7 +43,7 @@ The pharynx is a funnel-shaped musculomembranous tube (~12–14 cm long) extendi
 | **2. Oropharynx** *(Digestive + Respiratory)* | **Soft palate** → **upper border of epiglottis** (C2–C3 level) | **Oropharyngeal isthmus** (between palatoglossal arches) | Palatoglossal & palatopharyngeal arches, **tonsillar fossa & palatine tonsil**, **valleculae**, posterior ⅓ of tongue | **Glossopharyngeal nerve (CN IX)** |
 | **3. Laryngopharynx** *(Hypopharynx)* | **Upper border of epiglottis** → **lower border of cricoid cartilage** (C3–C6 level) | **Laryngeal inlet** (aditus) | **Piriform fossa** (recess on each side of laryngeal inlet — common site for fish bones; internal laryngeal nerve runs deep to its mucosa) | **Vagus nerve (CN X)** *(internal laryngeal branch)* |
 
-![[Pharynx - Sagittal Section Nasopharynx and Oropharynx.png|480]]
+![[Pharynx - Sagittal Section Nasopharynx and Oropharynx.webp|480]]
 *Sagittal section of the head and neck displaying the nasopharynx (pharyngeal tonsil, tubal elevation, auditory tube orifice, salpingopharyngeal fold, C1 anterior arch), oropharynx (soft palate, palatoglossal & palatopharyngeal arches, palatine tonsil, C2 body), and laryngopharynx behind the epiglottis (Snell Fig. 12.90).*
 
 ---
@@ -92,7 +92,7 @@ The **palatine tonsils** are paired almond-shaped masses of lymphoid tissue situ
 
 ### B. Tonsillar Bed — Exact Structures from Medial to Lateral
 
-![[Pharynx - Palatine Tonsil Bed and Quinsy.png|480]]
+![[Pharynx - Palatine Tonsil Bed and Quinsy.webp|480]]
 *Horizontal section through the mouth and oropharynx showing (Left) the palatine tonsil, fibrous capsule, external palatine (paratonsillar) vein, superior constrictor, tonsillar branch of facial artery, and internal carotid artery within the carotid sheath, and (Right) a **peritonsillar abscess (quinsy)** pushing the tonsil medially (Snell Fig. 12.91).*
 
 ```mermaid

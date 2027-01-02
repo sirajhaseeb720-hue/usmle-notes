@@ -36,7 +36,7 @@ publish: true
 
 ## 1. Deep Cervical Fascia: Cross-Sectional Architecture
 
-![[Neck - Deep Cervical Fascia Cross Section.png|380]]
+![[Neck - Deep Cervical Fascia Cross Section.webp|380]]
 *Transverse section of the neck at the level of **C6** illustrating the investing, pretracheal, and prevertebral layers of deep cervical fascia, the carotid sheath and its contents, the sympathetic trunk lying posterior to the sheath, and the infrahyoid strap muscles (Snell Fig. 12.47).*
 
 ```mermaid
@@ -111,7 +111,7 @@ A tubular **local condensation of all three layers** of the deep cervical fascia
 
 ## 3. Deep Fascial Spaces & Clinical Spread of Infections
 
-![[Neck - Deep Fascial Spaces.png|380]]
+![[Neck - Deep Fascial Spaces.webp|380]]
 *Key deep fascial spaces of the neck: A. Visceral space (transverse section); B. Retropharyngeal and submandibular spaces (sagittal section); C. Masticatory space (coronal section) (Snell Fig. 12.55).*
 
 - **Retropharyngeal & Danger Space Abscess:** Pus, blood, or air behind the pharynx tracks directly downward into the **superior mediastinum** (retropharyngeal space) or **posterior mediastinum down to the diaphragm** (danger space) → lethal **mediastinitis**.
@@ -124,7 +124,7 @@ A tubular **local condensation of all three layers** of the deep cervical fascia
 
 The four paired **infrahyoid (strap) muscles** lie inferior to the hyoid bone in the **muscular triangle**, enclosed by the muscular part of the **pretracheal fascia**, and arranged in **two distinct planes** (superficial vs. deep).
 
-![[Neck - Muscular Contents of Triangles.png|340]]
+![[Neck - Muscular Contents of Triangles.webp|340]]
 *Arrangement of the infrahyoid strap muscles in the muscular triangle: superficial plane (sternohyoid, omohyoid) and deep plane (sternothyroid, thyrohyoid) (Snell Fig. 12.53).*
 
 ### Master Table of Infrahyoid Muscles (Verified Against Snell Table 12.5)

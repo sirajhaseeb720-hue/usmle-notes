@@ -79,7 +79,7 @@ According to **Harper's Biochemistry (Tables 41–3 & 41–4)**, hormones are cl
 
 | GPCR & cAMP Signal Transduction (Chatterjea) | Steroid Hormone Nuclear Mechanism (Chatterjea) |
 | :---: | :---: |
-| ![[Biochem - G-Protein and cAMP Pathway.png\|360]] | ![[Biochem - Steroid Hormone Nuclear Mechanism.png\|440]] |
+| ![[Biochem - G-Protein and cAMP Pathway.webp\|360]] | ![[Biochem - Steroid Hormone Nuclear Mechanism.webp\|440]] |
 | *Heterotrimeric G-protein activation of adenylyl cyclase converting ATP into cAMP + PPi (Chatterjea Medical Biochemistry, Fig. 33.2, p. 583).* | *Lipophilic steroid diffusion across the plasma membrane, intracellular receptor binding, nuclear chromatin interaction, and mRNA/protein synthesis (Chatterjea Medical Biochemistry, Fig. 33.1, p. 582).* |
 
 > [!warning] Bacterial Toxin Viva Favorites (Harper's Ch. 42)

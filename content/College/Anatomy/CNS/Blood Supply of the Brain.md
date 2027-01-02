@@ -72,7 +72,7 @@ flowchart TD
 
 | Circle of Willis & Inferior Brain Surface | Cerebral Cortex Arterial Territories (Lateral & Medial) |
 | :---: | :---: |
-| ![[CNS - Circle of Willis and Inferior Brain.png\|340]] | ![[CNS - Cerebral Artery Territories.png\|340]] |
+| ![[CNS - Circle of Willis and Inferior Brain.webp\|340]] | ![[CNS - Cerebral Artery Territories.webp\|340]] |
 | *Inferior brain surface showing vertebral, basilar, PICA/AICA/SCA, Circle of Willis, and ICA branches (Snell Fig. 12.33).* | *Cortical territories of ACA (blue), MCA (red), and PCA (green) on lateral (B) and **medial (C)** surfaces (Snell Fig. 12.32).* |
 
 ---

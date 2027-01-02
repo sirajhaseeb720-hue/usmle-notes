@@ -59,7 +59,7 @@ publish: true
   - **Adult RDA:** ==16 mg NE/day== (males), ==14 mg NE/day== (females; Chatterjea cites 17–21 mg/day; higher in pregnancy, lactation, high-calorie intake, and maize-based diets).
   - **Urinary Excretion:** Methylated in the liver (using SAM) and excreted primarily as ==$N^1$-methylnicotinamide== and its pyridone oxidation products.
 
-![[Biochem - Niacin NAD Synthesis.png|480]]
+![[Biochem - Niacin NAD Synthesis.webp|480]]
 *Figure 1: Biosynthesis of $\text{NAD}^+$ and $\text{NADP}^+$ from dietary nicotinic acid and endogenous tryptophan (Chatterjea Medical Biochemistry, p. 200).*
 
 ### Biochemical Functions of $\text{NAD}^+$ and $\text{NADP}^+$
@@ -86,7 +86,7 @@ $$\text{Substrate-H}_2 + \text{NAD(P)}^+ \rightleftharpoons \text{Substrate (oxi
 3. **Dementia (CNS):** Early insomnia, irritability, apathy, and headache progressing to memory loss, depression, confusion, delirium, hallucinations, and severe psychosis.
 4. **Death:** Fatal if left untreated.
 
-![[Biochem - Pellagra Dermatitis.png|280]]
+![[Biochem - Pellagra Dermatitis.webp|280]]
 *Figure 2: Classic pellagra dermatitis demonstrating Casal's necklace around the C3–C4 neck dermatomes and symmetric hyperpigmented plaques on sun-exposed forearms and hands (First Aid 2025, p. 86).*
 
 #### Classic Viva Causes of Pellagra

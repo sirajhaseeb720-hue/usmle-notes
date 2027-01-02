@@ -79,7 +79,7 @@ The laryngeal skeleton consists of **9 cartilages** (**3 unpaired + 3 paired**).
 1. **Cricothyroid Joint** *(inferior cornu of thyroid ↔ lateral side of cricoid):* Allows **rotational tilting** (rocking thyroid forward/downward on cricoid) + gliding → **lengthens and tenses** vocal ligaments (raises pitch).
 2. **Cricoarytenoid Joint** *(base of arytenoid ↔ upper border of cricoid lamina):* Allows **rotation** around a vertical axis (abduction/adduction of vocal processes) and **medial-lateral gliding** (approximation of arytenoids).
 
-![[Larynx - Cartilages and Ligaments.png|420]]
+![[Larynx - Cartilages and Ligaments.webp|420]]
 *Laryngeal skeleton and ligaments: anterior (A), lateral (B), posterior (C), and internal right-sided view with left thyroid lamina removed (D) demonstrating the hyoepiglottic, thyrohyoid, vestibular, vocal, and cricothyroid ligaments (Snell Fig. 12.100).*
 
 ---
@@ -130,7 +130,7 @@ The internal fibroelastic sheet of the larynx is divided into **upper** and **lo
 
 | Intrinsic Muscles & Coronal Cavity (Snell Fig. 12.101) | Cricothyroid Tensor Mechanism (Snell Fig. 12.102) |
 | :---: | :---: |
-| ![[Larynx - Intrinsic Muscles and Glottis.png\|360]] | ![[Larynx - Cricothyroid Muscle Action.png\|260]] |
+| ![[Larynx - Intrinsic Muscles and Glottis.webp\|360]] | ![[Larynx - Cricothyroid Muscle Action.webp\|260]] |
 | *Posterior view of intrinsic muscles (A), coronal section showing vestibule, ventricle, saccule & membranes (B), rima glottidis positions (C, D), and axial muscle vectors (E).* | *Cricothyroid muscle (A) tilting thyroid forward and cricoid lamina backward to stretch the vocal ligament from relaxed (B) to tense (C).* |
 
 ---
@@ -159,7 +159,7 @@ flowchart TD
 | **At vocal folds (Glottic)** | **Recurrent (inferior) laryngeal n.** *(transition zone)* | **RLN** (all intrinsic except **cricothyroid = ELN**) | Watershed anastomosis *(relatively avascular)* | Sparse venous plexus | **SPARSE / ABSENT lymphatics** *(mucosal watershed)* |
 | **Below vocal folds (Infraglottic)** | **Recurrent (inferior) laryngeal n.** | **RLN** | **Inferior laryngeal a.** *(← inferior thyroid a. ← thyrocervical trunk; accompanies RLN)* | Inferior laryngeal v. → inferior thyroid v. → **Left brachiocephalic v.** | Pierces cricothyroid/cricotracheal membranes → **Prelaryngeal (Delphian), pretracheal, paratracheal** → **Lower deep cervical nodes** |
 
-![[Larynx - Laryngeal Nerves Course.png|400]]
+![[Larynx - Laryngeal Nerves Course.webp|400]]
 *Distribution of the superior laryngeal nerve (internal & external branches) and recurrent/inferior laryngeal nerve (Snell Fig. 12.103).*
 
 ---

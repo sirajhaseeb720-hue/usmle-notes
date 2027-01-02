@@ -67,7 +67,7 @@ Each spiral shortens the acyl-CoA chain by **2 carbons**, liberating **1 Acetyl-
 | **3** | **Oxidation (Dehydrogenation)** | **L(+)-3-Hydroxyacyl-CoA dehydrogenase** | L(+)-3-Hydroxyacyl-CoA $\to$ 3-Ketoacyl-CoA | $\text{NAD}^+ \to \textbf{NADH} + \text{H}^+$ |
 | **4** | **Thiolytic Cleavage** | **Thiolase ($\beta$-ketothiolase)** | 3-Ketoacyl-CoA + CoA-SH $\to$ Acyl-CoA ($-2$C) + **Acetyl-CoA** | Enters **TCA cycle** (or ketogenesis in liver) |
 
-![[Biochem - Beta-Oxidation Spiral.png|400]]
+![[Biochem - Beta-Oxidation Spiral.webp|400]]
 *Figure 1: Activation, carnitine entry, and the four repeating enzymatic reactions of the mitochondrial $\beta$-oxidation spiral (Chatterjea's Textbook of Medical Biochemistry, Ch. 25, Fig. 25.3, p. 428).*
 
 ### Exact ATP Yield for Palmitate ($C_{16:0}$)
@@ -138,7 +138,7 @@ flowchart LR
 5. **Stage 5 — Conversion of Lanosterol (30C) to Cholesterol (27C):**
    - Multi-step ER modification removes **3 methyl groups** (at C-14 and two at C-4), shifts the double bond to C5–C6 (via **7-dehydrocholesterol** / desmosterol), and reduces the side chain to yield **Cholesterol (27C)**.
 
-![[Biochem - Cholesterol Synthesis Stages.png|420]]
+![[Biochem - Cholesterol Synthesis Stages.webp|420]]
 *Figure 2: Stage 2 of cholesterol biosynthesis — ATP-dependent phosphorylation and decarboxylation of mevalonate to form active 5-carbon isoprenoid units (Chatterjea's Textbook of Medical Biochemistry, Ch. 25, p. 450).*
 
 ### Regulation of HMG-CoA Reductase (High-Yield Viva Table)

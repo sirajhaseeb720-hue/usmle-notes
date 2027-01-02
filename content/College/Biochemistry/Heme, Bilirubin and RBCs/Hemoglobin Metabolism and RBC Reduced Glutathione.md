@@ -63,10 +63,10 @@ publish: true
 - **Distal Histidine (His E7):** Lies opposite His F8 near the **6th coordination position** (where $O_2$ binds); sterically hinders linear carbon monoxide (CO) binding and stabilizes bound $O_2$ via hydrogen bonding.
 - **Iron Valence Rule:** Iron **must remain in the ferrous ($Fe^{2+}$) state** to bind $O_2$ reversibly; oxidation to ferric ($Fe^{3+}$) forms non-functional **methemoglobin**.
 
-![[Biochem - Hemoglobin Quaternary Structure.png|360]]
+![[Biochem - Hemoglobin Quaternary Structure.webp|360]]
 *Figure 1: Quaternary tetrameric structure of deoxyhemoglobin showing two $\alpha$ and two $\beta$ globin subunits, four heme groups (red), and central 2,3-bisphosphoglycerate (purple) bridging the $\beta$-chains (Harper's Illustrated Biochemistry, Ch. 6, Fig. 6-5, p. 56).*
 
-![[Biochem - Heme Structure in Hemoglobin.png|360]]
+![[Biochem - Heme Structure in Hemoglobin.webp|360]]
 *Figure 2: Structure of heme ($Fe^{2+}$-protoporphyrin IX) illustrating the four pyrrole rings, side chains (M, V, P), and coordination of $Fe^{2+}$ with histidine of globin (Chatterjea's Textbook of Medical Biochemistry, Ch. 11, p. 168).*
 
 | Hemoglobin Variant | Subunit Formula | Adult % | Key Physiological / Clinical Significance |

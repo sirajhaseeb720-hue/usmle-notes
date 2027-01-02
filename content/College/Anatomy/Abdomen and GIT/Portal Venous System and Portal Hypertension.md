@@ -48,7 +48,7 @@ publish: true
 
 | Formation & Tributaries of the Portal Vein | Five Sites of Portosystemic Anastomoses |
 | :---: | :---: |
-| ![[Portal Vein - Formation and Tributaries.png\|320]] | ![[Portal Vein - Portosystemic Anastomoses.png\|320]] |
+| ![[Portal Vein - Formation and Tributaries.webp\|320]] | ![[Portal Vein - Portosystemic Anastomoses.webp\|320]] |
 | *Union of superior mesenteric vein and splenic vein behind the neck of the pancreas (Snell Fig. 7.49).* | *Five classic portosystemic shunts: 1. gastroesophageal, 2. anorectal, 3. paraumbilical, 4 & 5. retroperitoneal/bare area (Snell Fig. 7.50).* |
 
 - **Formation:** Formed behind the **neck of the pancreas** at the level of **L2** (transpyloric plane) by the union of the **Superior Mesenteric Vein (SMV)** and the **Splenic Vein** *(note: the **Inferior Mesenteric Vein [IMV]** typically drains into the **splenic vein** behind the body of the pancreas!)*.

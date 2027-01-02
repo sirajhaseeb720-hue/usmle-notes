@@ -46,7 +46,7 @@ publish: true
 
 | Lateral Skull Showing Pterion (H-Shaped Suture) | Surface Relations of Pterion & Middle Meningeal Artery |
 | :---: | :---: |
-| ![[Skull - Lateral Aspect and Temporal Bone.png\|330]] | ![[Pterion - Surface Relations and Middle Meningeal Artery.png\|330]] |
+| ![[Skull - Lateral Aspect and Temporal Bone.webp\|330]] | ![[Pterion - Surface Relations and Middle Meningeal Artery.webp\|330]] |
 | *Lateral skull showing the meeting of frontal, parietal, greater wing of sphenoid, and squamous temporal bones at the pterion (Snell Fig. 12.3).* | *Surface projection of the pterion relative to the zygomatic arch, middle meningeal artery divisions, and underlying cerebral sulci (Snell Ch. 12).* |
 
 ### Key Deep Structures Directly Beneath the Pterion

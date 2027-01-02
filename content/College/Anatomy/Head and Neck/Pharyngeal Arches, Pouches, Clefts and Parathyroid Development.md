@@ -117,12 +117,12 @@ flowchart TD
 
 | Pharyngeal Arch Skeletal Derivatives (Fig. 17.9) | Pharyngeal Pouches 1–4 & Cervical Sinus (Fig. 17.10B) |
 | :---: | :---: |
-| ![[Embryo HN - Definitive Arch Skeleton.png\|320]] | ![[Embryo HN - Pharyngeal Arches Pouches and Clefts.png\|340]] |
+| ![[Embryo HN - Definitive Arch Skeleton.webp\|320]] | ![[Embryo HN - Pharyngeal Arches Pouches and Clefts.webp\|340]] |
 | *Definitive skeletal derivatives of arches 1 (orange — Meckel's, malleus, incus), 2 (blue — stapes, styloid process, stylohyoid ligament, lesser horn/upper hyoid), 3 (yellow — greater horn/lower hyoid), and 4–6 (red/green — thyroid & cricoid cartilages) (Langman Fig. 17.9).* | *Coronal view showing pouches 1–4 (tympanic cavity/auditory tube, palatine tonsil, inferior parathyroid + thymus, superior parathyroid + ultimopharyngeal body) and the buried cervical sinus (Langman Fig. 17.10B).* |
 
 | Thymus, Parathyroid & Thyroid Migration (Fig. 17.11) | Lateral Cervical Cyst & Branchial Fistulas (Fig. 17.14) |
 | :---: | :---: |
-| ![[Embryo HN - Thymus and Parathyroid Migration.png\|320]] | ![[Embryo HN - Lateral Cervical Cyst and Branchial Fistula.png\|360]] |
+| ![[Embryo HN - Thymus and Parathyroid Migration.webp\|320]] | ![[Embryo HN - Lateral Cervical Cyst and Branchial Fistula.webp\|360]] |
 | *Path of migration: 3rd-pouch thymus pulls the inferior parathyroid past the 4th-pouch superior parathyroid while the ultimobranchial body merges with the descending thyroid (Langman Fig. 17.11).* | *Sites of lateral cervical (branchial) cysts and external/internal fistulas along the anterior border of sternocleidomastoid (A–B) and internal opening at the palatine tonsillar fossa (C) (Langman Fig. 17.14).* |
 
 ---

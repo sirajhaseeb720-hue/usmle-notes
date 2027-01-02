@@ -62,7 +62,7 @@ Mesenteries are double layers of peritoneum that enclose an organ and suspend it
 
 | Dorsal & Ventral Mesenteries of Foregut | Stomach Rotation & Omental Bursa Formation |
 | :---: | :---: |
-| ![[Embryology Foregut - Dorsal and Ventral Mesenteries.png\|320]] | ![[Embryology Foregut - Omental Bursa and Dorsal Mesogastrium.png\|320]] |
+| ![[Embryology Foregut - Dorsal and Ventral Mesenteries.webp\|320]] | ![[Embryology Foregut - Omental Bursa and Dorsal Mesogastrium.webp\|320]] |
 | *Ventral mesentery (derived from septum transversum) splits around the developing liver into falciform ligament and lesser omentum; spleen develops in dorsal mesogastrium (Langman Ch. 15).* | *Clockwise 90° rotation of the stomach pulls the dorsal mesogastrium leftward to create the omental bursa (lesser sac) and greater omentum (Langman Ch. 15).* |
 
 | Feature | Dorsal Mesentery | Ventral Mesentery |

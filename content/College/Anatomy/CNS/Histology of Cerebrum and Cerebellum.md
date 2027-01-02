@@ -76,7 +76,7 @@ Unlike the cerebrum, the cerebellar cortex has a **completely uniform three-laye
 
 | Cerebral Cortex (Pyramidal Cells & Layers) | Cerebellar Folium (Low Power: ML, GL, M) | Cerebellar Cortex (High Power: Purkinje Row) |
 | :---: | :---: | :---: |
-| ![[CNS - Cerebral Cortex Histology.png\|220]] | ![[CNS - Cerebellar Cortex Histology.png\|220]] | ![[CNS - Cerebellar Purkinje Cell Histology.png\|220]] |
+| ![[CNS - Cerebral Cortex Histology.webp\|220]] | ![[CNS - Cerebellar Cortex Histology.webp\|220]] | ![[CNS - Cerebellar Purkinje Cell Histology.webp\|220]] |
 | *Cerebral cortex showing layered arrangement of pyramidal neurons & neuropil (Junqueira Fig. 9–15).* | *Cerebellar folium: pale outer Molecular Layer (ML), dark purple Granular Layer (GL), central white Medulla (M) (Junqueira Fig. 9–16a).* | *High power highlighting the single row of large flask-shaped Purkinje cells between molecular & granular layers (Junqueira Fig. 9–16b).* |
 
 ---

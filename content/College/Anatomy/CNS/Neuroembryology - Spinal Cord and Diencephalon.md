@@ -89,7 +89,7 @@ flowchart TD
 | **4. Rachischisis (Myeloschisis)** | Neural folds completely **fail to elevate or fuse** | Flat, open, raw neural plate directly exposed (necrotic) | **Markedly Elevated AFP & AChE** | Most severe spinal NTD; severe paralysis & infection risk |
 | **5. Anencephaly** | Failure of **anterior neuropore** closure (day 25) | Absent cranial vault (acrania) & exposed degenerated forebrain ("frog-like" facies) | **Markedly Elevated AFP & AChE** + **polyhydramnios** (impaired fetal swallowing) | **Incompatible with life** (stillbirth or death within hours) |
 
-![[CNS - Spina Bifida and NTDs.png|420]]
+![[CNS - Spina Bifida and NTDs.webp|420]]
 *Spectrum of spinal neural tube defects: (A) Spina bifida occulta, (B) Meningocele, (C) Meningomyelocele containing neural tissue, and (D, E) Rachischisis with exposed open neural folds (Langman Fig. 18.15).*
 
 ### Prenatal Screening, Prevention & Treatment (Explicit Viva Questions!)
@@ -127,7 +127,7 @@ The **diencephalon** arises from the posterior subdivision of the **prosencephal
 > - **Posterior Pituitary (Neurohypophysis + Infundibular Stalk):** Derived from **neuroectoderm** — downward evagination of the **diencephalon** (**infundibulum**).
 > - **Anterior Pituitary (Adenohypophysis + Pars intermedia + Pars tuberalis):** Derived from **oral surface ectoderm** — upward evagination of the roof of the primitive oral cavity (**Rathke's pouch**, appearing at week 3; remnants can form a **craniopharyngioma**!).
 
-![[CNS - Pituitary and Diencephalon Development.png|420]]
+![[CNS - Pituitary and Diencephalon Development.webp|420]]
 *Sagittal sections at 6, 11, and 16 weeks showing Rathke's pouch (oral ectoderm → anterior pituitary) meeting the downward infundibulum (diencephalon → posterior pituitary / pars nervosa) (Langman Fig. 18.26).*
 
 ---

@@ -73,7 +73,7 @@ A narrow, **slit-like midline vertical cavity** within the **diencephalon** situ
 - **Function:** Connects the **3rd ventricle** directly to the **4th ventricle**. Contains **NO choroid plexus**.
 - **Clinical Viva Significance:** Because it is the **narrowest channel in the entire ventricular system**, it is the ==**most common site of congenital non-communicating (obstructive) hydrocephalus**== (**congenital aqueductal stenosis**, often X-linked).
 
-![[CNS - Sagittal Brain and Ventricles.png|360]]
+![[CNS - Sagittal Brain and Ventricles.webp|360]]
 *Median sagittal section of the brain demonstrating the corpus callosum, septum pellucidum, fornix, 3rd ventricle, cerebral aqueduct, 4th ventricle, cerebellum, and brainstem (Snell Fig. 12.27).*
 
 ---
@@ -94,7 +94,7 @@ A **tent-shaped cavity** of the **hindbrain**, situated posterior to the **pons 
 
 | Ventricular System Overview | Fourth Ventricle Roof, Floor & Foramen of Magendie |
 | :---: | :---: |
-| ![[CNS - Ventricular System Overview.png\|260]] | ![[CNS - Fourth Ventricle Roof and Floor.png\|340]] |
+| ![[CNS - Ventricular System Overview.webp\|260]] | ![[CNS - Fourth Ventricle Roof and Floor.webp\|340]] |
 | *3D cast of the lateral ventricles (anterior, posterior, inferior horns), 3rd ventricle, cerebral aqueduct, and 4th ventricle (Snell's Clinical Neuroanatomy Fig. 16-3).* | *Posterior view of 4th ventricle showing rhomboid floor (A) and superior/inferior medullary vela, choroid plexus, and foramen of Magendie (B) (Snell's Clinical Neuroanatomy Fig. 16-11).* |
 
 ---

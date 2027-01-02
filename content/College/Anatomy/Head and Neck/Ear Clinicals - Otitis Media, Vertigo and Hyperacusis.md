@@ -48,7 +48,7 @@ publish: true
 
 ### Otoscopic Signs & Safe Myringotomy Site
 
-![[Ear - External Middle Inner Overview and Tympanic Membrane.png|360]]
+![[Ear - External Middle Inner Overview and Tympanic Membrane.webp|360]]
 *Coronal ear anatomy showing direct continuity from the nasopharynx via the auditory tube to the middle ear, and normal right tympanic membrane landmarks (umbo, cone of light, pars tensa/flaccida) (Snell Fig. 12.68).*
 
 - **Acute Otitis Media on Otoscopy:** **Bulging, erythematous (hyperemic), immobile** tympanic membrane with **loss of the anteroinferior cone of light** and obscured malleolar handle.
@@ -57,7 +57,7 @@ publish: true
 
 ### Anatomical Complications Mapped Wall-by-Wall (Viva Master Table)
 
-![[Ear - Middle Ear Cavity and Walls.png|420]]
+![[Ear - Middle Ear Cavity and Walls.webp|420]]
 *Six walls of the middle ear showing every direct spread pathway: superiorly through tegmen tympani to temporal lobe, posteriorly via mastoid antrum to sigmoid sinus, medially to facial nerve and labyrinth, and inferiorly to internal jugular bulb (Snell Fig. 12.70).*
 
 | Middle Ear Wall Involved | Adjacent Anatomical Structure | Resulting Clinical Complication |
@@ -76,7 +76,7 @@ publish: true
 - **Definition:** An **illusion or hallucination of rotational (spinning) movement** of oneself or the environment while stationary. *(Strictly distinguish from **lightheadedness / presyncope**, which is cardiovascular/orthostatic rather than vestibular.)*
 - **Anatomical Basis:** Sudden asymmetry in tonic firing between the left and right vestibular systems — either **peripheral** (inner ear semicircular ducts/otolith organs or vestibular division of CN VIII) or **central** (vestibular nuclei in pons/medulla, brainstem tracts, or cerebellum).
 
-![[Ear - Bony and Membranous Labyrinth.png|380]]
+![[Ear - Bony and Membranous Labyrinth.webp|380]]
 *Bony (A) and membranous (B) labyrinths: dislodged otoconia enter the posterior semicircular canal in BPPV, while excess endolymph causes endolymphatic hydrops in Ménière's disease (Snell Fig. 12.73).*
 
 ### Peripheral vs. Central Vertigo (High-Yield Comparison)

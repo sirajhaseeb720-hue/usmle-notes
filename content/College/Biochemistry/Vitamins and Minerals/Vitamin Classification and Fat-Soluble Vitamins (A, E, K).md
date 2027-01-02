@@ -120,7 +120,7 @@ Vitamin A activity resides in two groups of compounds sharing a ==trimethyl cycl
 
 Discovered by Nobel laureate **George Wald**, this photochemical cycle explains how rods convert a single light photon into a neural signal and regenerate visual pigment in the dark.
 
-![[Biochem - Walds Visual Cycle.png|480]]
+![[Biochem - Walds Visual Cycle.webp|480]]
 *Figure 1: Wald's visual cycle (Rhodopsin cycle) showing photobleaching of rhodopsin and regeneration of 11-cis-retinal (Chatterjea Medical Biochemistry, Fig. 12.2, p. 183).*
 
 #### Step-by-Step Biochemical Mechanism
@@ -187,7 +187,7 @@ The earliest functional symptom is impaired dark adaptation progressing to ==nig
 | **XS** | **Corneal scar** | Dense healed leukoma impairing vision | Permanent |
 | **XF** | **Xerophthalmic fundus** | Small white retinal dots along retinal vessels | Reversible |
 
-![[Biochem - Vitamin A Bitot Spots.png|280]]
+![[Biochem - Vitamin A Bitot Spots.webp|280]]
 *Figure 2: Bitot's spot (arrow) — foamy, keratinized debris on the temporal bulbar conjunctiva characteristic of WHO Stage X1B xerophthalmia (First Aid 2025, p. 85).*
 
 #### Extra-Ocular Deficiency Manifestations
@@ -222,7 +222,7 @@ Vitamin E is the body's **most potent lipid-soluble ==chain-breaking antioxidant
    This stops the chain reaction because the resulting **tocopheroxyl radical ($\text{Toc-O}^\bullet$)** is resonance-stabilized and unreactive.
 3. **Regeneration Cycle (Vitamin C & Glutathione Network):** At the lipid–water membrane interface, ==Vitamin C (ascorbate)== (or reduced glutathione, ==GSH==) reduces $\text{Toc-O}^\bullet$ back to active $\text{Toc-OH}$. Meanwhile, phospholipase $\text{A}_2$ releases $\text{PUFA-OOH}$ into the cytosol where ==Selenium-dependent glutathione peroxidase== detoxifies it to harmless $\text{PUFA-OH}$ (this is why **Vitamin E and Selenium spare each other**).
 
-![[Biochem - Vitamin E Antioxidant Cycle.png|400]]
+![[Biochem - Vitamin E Antioxidant Cycle.webp|400]]
 *Figure 3: Chain-breaking antioxidant mechanism of Vitamin E (α-tocopherol) in membrane lipid peroxidation and its regeneration by Vitamin C and GSH (Chatterjea Medical Biochemistry, Fig. 12.5, p. 189).*
 
 ### Vitamin E Deficiency

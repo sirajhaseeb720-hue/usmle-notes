@@ -98,7 +98,7 @@ flowchart TD
 
 | Laryngeal Nerve Anatomy (Snell Fig. 12.103) | Vocal Fold Positions in Nerve Lesions (Snell Fig. 12.104 A–E) |
 | :---: | :---: |
-| ![[Larynx - Laryngeal Nerves Course.png\|360]] | ![[Larynx - Vocal Cord Nerve Palsy Positions.png\|260]] |
+| ![[Larynx - Laryngeal Nerves Course.webp\|360]] | ![[Larynx - Vocal Cord Nerve Palsy Positions.webp\|260]] |
 | *Course of superior (internal & external) and recurrent/inferior laryngeal nerves (Snell Fig. 12.103).* | *Vocal fold positions: A. Bilateral external laryngeal palsy (slack/wavy); B. Unilateral complete RLN (midway + contralateral compensation); C. Bilateral complete RLN (both midway); D. Unilateral partial RLN (adducted midline); E. Bilateral partial RLN (both adducted → stridor!).* |
 
 ---

@@ -40,7 +40,7 @@ The **midgut** (distal 2nd part of duodenum → proximal 2/3 of transverse colon
 - **Apex:** Communicates with the yolk sac via the **vitelline (omphalomesenteric) duct**.
 - **Caudal (Distal) Limb:** Distal ileum, **cecal bud (cecum & appendix)**, **ascending colon**, and **proximal 2/3 of transverse colon**.
 
-![[Embryology Midgut - 270 Degree Midgut Rotation.png|380]]
+![[Embryology Midgut - 270 Degree Midgut Rotation.webp|380]]
 *Anterior views of the midgut after completing 270° counterclockwise rotation around the SMA (A) and final caudal descent of the cecum and appendix into the right iliac fossa (B) (Langman Fig. 15.27).*
 
 ### Chronological Steps of Midgut Development (Core Viva!)
@@ -65,7 +65,7 @@ flowchart LR
 
 ## 2. Physiological Hernia Defect — Omphalocele vs. Gastroschisis (Master Viva Table!)
 
-![[Embryology Midgut - Omphalocele vs Gastroschisis.png|380]]
+![[Embryology Midgut - Omphalocele vs Gastroschisis.webp|380]]
 *A–B. Omphalocele: bowel herniating through the umbilical ring covered by a translucent amniotic sac. C. Gastroschisis: uncovered bowel loops protruding lateral (right) to an intact umbilical cord (Langman Fig. 15.31).*
 
 | Feature | Omphalocele (Exomphalos) | Gastroschisis |
@@ -94,7 +94,7 @@ flowchart LR
 
 ## 4. Congenital Indirect Inguinal Hernia (Embryology — Core Viva!)
 
-![[Embryology Midgut - Congenital Indirect Inguinal Hernia and Hydrocele.png|360]]
+![[Embryology Midgut - Congenital Indirect Inguinal Hernia and Hydrocele.webp|360]]
 *Fate of the processus vaginalis during testicular descent: normal obliteration leaving tunica vaginalis vs. patent processus vaginalis producing congenital indirect inguinal hernia, communicating hydrocele, or encysted cord hydrocele (Langman Fig. 16.38).*
 
 ### Step-by-Step Embryological Mechanism

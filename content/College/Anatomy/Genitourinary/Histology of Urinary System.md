@@ -53,7 +53,7 @@ publish: true
 
 ## 2. Glomerular Filtration Barrier, GBM & Podocytes (Core Viva!)
 
-![[GU Histo - Glomerular Filtration Barrier TEM.png|420]]
+![[GU Histo - Glomerular Filtration Barrier TEM.webp|420]]
 *Transmission electron micrographs of the glomerular filtration barrier showing podocyte cell bodies (PC), interdigitating pedicels (P), filtration slits (FS) bridged by slit diaphragms (SD), thick fused glomerular basement membrane (BM), and fenestrated capillary endothelium (E, F) (Junqueira Fig. 19–6).*
 
 ### Three Layers of the Glomerular Filtration Barrier (Blood → Urinary Space)
@@ -101,7 +101,7 @@ publish: true
 
 ### Urinary Bladder Histology & Urothelium as an Osmotic Barrier (Core Viva!)
 
-![[GU Histo - Bladder Wall and Urothelium.png|420]]
+![[GU Histo - Bladder Wall and Urothelium.webp|420]]
 *Urinary bladder wall layers (a) and high-power micrographs comparing contracted empty urothelium with dome-shaped bulbous umbrella cells (b) vs. stretched full urothelium with flattened umbrella cells (c) (Junqueira Fig. 19–17).*
 
 - **Mucosa — Urothelium (Transitional Epithelium, 6–8 layers when empty → 2–3 layers when distended):**

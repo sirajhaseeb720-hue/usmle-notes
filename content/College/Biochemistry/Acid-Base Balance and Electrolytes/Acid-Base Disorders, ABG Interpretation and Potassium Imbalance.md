@@ -37,7 +37,7 @@ publish: true
 
 ## 1. Master Overview of Primary Acid-Base Disorders
 
-![[Biochem - Acid-Base Disorders Algorithm.png|500]]
+![[Biochem - Acid-Base Disorders Algorithm.webp|500]]
 *Complete diagnostic algorithm for acid-base disorders showing arterial pH triage, anion gap subclassification (GOLDMARK vs. SHARDS), urine $Cl^-$ workup of metabolic alkalosis, and the Davenport $[HCO_3^-]$-vs.-pH nomogram (First Aid 2025, p. 610).*
 
 | Disorder | Arterial pH | Primary Defect | Compensatory Response | Expected Compensation Rule (High-Yield!) |
@@ -139,7 +139,7 @@ $$\text{Anion Gap (AG)} = [\text{Na}^+] - ([\text{Cl}^-] + [\text{HCO}_3^-])$$
 | **Base Excess (BE)** | **$-2$ to $+2\text{ mEq/L}$** | Positive ($> +2$) = metabolic base excess; Negative ($< -2$) = metabolic base deficit |
 | **Anion Gap (AG)** | **8 – 12 mEq/L** | Calculate in every metabolic acidosis ($Na^+ - [Cl^- + HCO_3^-]$) |
 
-![[Biochem - Simple Acid-Base Disorders Flowchart.png|360]]
+![[Biochem - Simple Acid-Base Disorders Flowchart.webp|360]]
 *Systematic flowchart for analyzing simple acid-base disorders from arterial pH, $P\text{CO}_2$, and $[HCO_3^-]$ (Guyton Fig. 31-10).*
 
 ### 5-Step Viva ABG Interpretation Algorithm

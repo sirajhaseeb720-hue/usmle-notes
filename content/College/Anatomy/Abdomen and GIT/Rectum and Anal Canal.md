@@ -50,7 +50,7 @@ The **anal canal** is the terminal **~4 cm (1.5 in.)** of the GIT passing downwa
 
 | Coronal Section of Anal Canal & Sphincters | Embryology, Blood, Lymph & Nerve Transition |
 | :---: | :---: |
-| ![[Anal Canal - Coronal Section and Sphincters.png\|320]] | ![[Anal Canal - Upper vs Lower Half Comparison.png\|320]] |
+| ![[Anal Canal - Coronal Section and Sphincters.webp\|320]] | ![[Anal Canal - Upper vs Lower Half Comparison.webp\|320]] |
 | *Internal mucosa (anal columns, valves, pectinate line), internal/external anal sphincters, and puborectalis anorectal ring (Snell Fig. 10.7).* | *Comparison of embryologic origin/epithelium (A), arterial (B), venous (C), lymphatic (D), and sphincter innervation (E) above vs. below the pectinate line (Snell Fig. 10.6).* |
 
 ### Internal Mucosal Landmarks (Top → Bottom)
@@ -90,7 +90,7 @@ The **anal canal** is the terminal **~4 cm (1.5 in.)** of the GIT passing downwa
 
 ## 5. Clinical Correlations: Hemorrhoids, Anal Fissure & Perianal Abscesses
 
-![[Anal Canal - Internal Hemorrhoids.png|360]]
+![[Anal Canal - Internal Hemorrhoids.webp|360]]
 *A. Normal superior rectal venous tributary in an anal column. B. Varicosed internal hemorrhoid bulging into the anal canal above the pectinate line (Snell Fig. 10.9).*
 
 ### Internal vs. External Hemorrhoids (Piles)

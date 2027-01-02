@@ -49,7 +49,7 @@ Free ammonia is highly neurotoxic; peripheral blood levels are kept extremely lo
   - **Most peripheral tissues (including brain):** $NH_4^+$ + Glutamate $\xrightarrow{\text{Glutamine synthetase (ATP)}}$ ==L-Glutamine== $\rightarrow$ blood $\rightarrow$ liver/kidney **glutaminase** releases $NH_4^+$.
   - **Skeletal muscle (Glucose–Alanine / Cahill Cycle):** Pyruvate + Glutamate $\xrightarrow{\text{ALT}}$ ==L-Alanine== $\rightarrow$ liver $\rightarrow$ reconverted to pyruvate (gluconeogenesis) + glutamate (urea cycle).
 
-![[Biochem - Ammonia Sources and Transport.png|420]]
+![[Biochem - Ammonia Sources and Transport.webp|420]]
 *Figure 1: Major metabolic sources of ammonia ($NH_3$), transdeamination, and primary fates of ammonia including hepatic urea synthesis. Source: Chatterjea Medical Biochemistry, Fig. 27.3 (p. 496).*
 
 ---
@@ -93,7 +93,7 @@ flowchart TD
 | **4** | **Cytosol** | ==Argininosuccinate lyase (ASL / Argininosuccinase)== | **Argininosuccinate** $\rightarrow$ **L-Arginine** + **Fumarate** | Cold-labile enzyme; **fumarate** links urea cycle to TCA cycle |
 | **5** | **Cytosol** | ==Arginase== | **L-Arginine** + $H_2O \rightarrow$ **Urea** + **L-Ornithine** | **Liver-specific**; activated by $Mn^{2+}$/$Co^{2+}$; competitively inhibited by **ornithine & lysine** |
 
-![[Biochem - Urea Cycle.png|420]]
+![[Biochem - Urea Cycle.webp|420]]
 *Figure 2: The Krebs–Henseleit urea cycle showing mitochondrial (Steps 1–2) and cytosolic (Steps 3–5) compartments and the fumarate–malate–oxaloacetate–aspartate link to the TCA cycle. Source: Chatterjea Medical Biochemistry, Fig. 27.4 (p. 497).*
 
 > [!note] Viva Comparison: CPS-I vs. CPS-II

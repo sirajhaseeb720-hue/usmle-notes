@@ -84,7 +84,7 @@ flowchart LR
 | **Postganglionic Neurotransmitter** | **Norepinephrine (NE)** *(Exceptions: **ACh** at eccrine **sweat glands** and some skeletal muscle vasodilator vessels; **adrenal medulla** is a modified sympathetic ganglion secreting Epinephrine/NE directly into blood)* | **Acetylcholine (ACh)** → muscarinic ($M$) receptors |
 | **Distribution** | **Widespread** (body wall, limbs, blood vessels, sweat glands, arrector pili, plus all viscera) — high divergence (1:10–20) | **Localized / discrete** (head, thoracic, abdominal, and pelvic viscera — **NO supply to limbs or body wall skin/vessels**) |
 
-![[CNS - ANS Sympathetic and Parasympathetic Outflow.png|420]]
+![[CNS - ANS Sympathetic and Parasympathetic Outflow.webp|420]]
 *Efferent organization of the autonomic nervous system showing craniosacral parasympathetic (CN III, VII, IX, X & S2–S4, blue) and thoracolumbar sympathetic (T1–L2, red) outflows and ganglia (Snell's Clinical Neuroanatomy Fig. 14-2).*
 
 ### High-Yield Anatomical Pathways (Viva Favorites)

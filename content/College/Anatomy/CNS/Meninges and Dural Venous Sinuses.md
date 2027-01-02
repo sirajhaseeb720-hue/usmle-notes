@@ -63,7 +63,7 @@ The inner **meningeal layer** reflects inward to create **four partitions** that
 
 | Falx Cerebri & Tentorium Cerebelli | Dural Venous Sinuses (Sagittal View) |
 | :---: | :---: |
-| ![[CNS - Falx Cerebri and Tentorium Cerebelli.png\|340]] | ![[CNS - Dural Venous Sinuses.png\|340]] |
+| ![[CNS - Falx Cerebri and Tentorium Cerebelli.webp\|340]] | ![[CNS - Dural Venous Sinuses.webp\|340]] |
 | *Oblique cranial interior showing falx cerebri, tentorium cerebelli, tentorial notch, and trigeminal cave (Snell Fig. 12.30).* | *Interior of skull displaying superior/inferior sagittal, straight, transverse, sigmoid, and petrosal sinuses (Snell Fig. 12.28).* |
 
 ---
@@ -133,7 +133,7 @@ flowchart LR
 > **Lateral Wall (top → bottom):** **O**culomotor (III) · **T**rochlear (IV) · **O**phthalmic (V₁) · **M**axillary (V₂).
 > **Inside Lumen:** **C**arotid artery (ICA) · **A**bducens (VI) · *(**T**hrough the sinus!)*
 
-![[CNS - Cavernous Sinus and Sella Turcica.png|360]]
+![[CNS - Cavernous Sinus and Sella Turcica.webp|360]]
 *Superior view of sella turcica (A), sagittal pituitary (B), and coronal section through the sphenoid body & cavernous sinuses highlighting the ICA, CN VI inside the lumen, and CN III, IV, V₁, V₂ in the lateral wall (Snell Fig. 12.31).*
 
 ### Tributaries, Drainage & Clinical Correlation

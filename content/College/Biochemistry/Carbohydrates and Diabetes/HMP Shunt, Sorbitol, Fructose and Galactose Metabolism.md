@@ -52,7 +52,7 @@ publish: true
 2. Uses ==$\text{NADP}^+$== (NOT $\text{NAD}^+$) as hydrogen acceptor to generate **NADPH**.
 3. Liberates ==$\text{CO}_2$== (from C1 of glucose) — never produced in glycolysis.
 
-![[Biochem - HMP Shunt Pathway.png|420]]
+![[Biochem - HMP Shunt Pathway.webp|420]]
 *Complete Hexose Monophosphate (HMP) shunt showing the irreversible oxidative phase (generating NADPH and $\text{CO}_2$) and reversible non-oxidative phase (transketolase and transaldolase reactions). (Chatterjea's Textbook of Medical Biochemistry, Ch. 23, Fig. 23.9, p. 374)*
 
 ### Two Phases of the HMP Shunt
@@ -98,7 +98,7 @@ Converts 5-carbon pentoses back into 6C and 3C glycolytic intermediates (**Fruct
 
 | Bite Cells (Degmacytes) | Heinz Bodies (Supravital Stain) |
 | :---: | :---: |
-| ![[Biochem - G6PD Bite Cells.png|220]] | ![[Biochem - G6PD Heinz Bodies.png|220]] |
+| ![[Biochem - G6PD Bite Cells.webp|220]] | ![[Biochem - G6PD Heinz Bodies.webp|220]] |
 | *Splenic macrophage removal of Heinz bodies produces characteristic "bite cells." (First Aid 2025, p. 441)* | *Denatured, precipitated hemoglobin inclusions visible on crystal violet/methylene blue stain. (First Aid 2025, p. 442)* |
 
 ---
@@ -165,7 +165,7 @@ flowchart LR
     GAL -->|"Aldose Reductase (Excess Gal)"| GALAC["Galactitol (Lens Cataracts)"]
 ```
 
-![[Biochem - Galactose and Lactose Metabolism.png|420]]
+![[Biochem - Galactose and Lactose Metabolism.webp|420]]
 *Hepatic conversion of galactose to glucose via the Leloir pathway (showing the enzymatic block in classic galactosemia) and mammary lactose synthesis. (Chatterjea's Textbook of Medical Biochemistry, Ch. 23, Fig. 23.15, p. 388)*
 
 1. **Galactokinase:** $\text{Galactose} + \text{ATP} \xrightarrow{\text{Mg}^{2+}} \text{Galactose-1-P} + \text{ADP}$ *(irreversible)*.

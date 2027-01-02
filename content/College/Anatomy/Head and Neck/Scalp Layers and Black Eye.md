@@ -36,7 +36,7 @@ publish: true
 - **Boundaries of the Scalp:** Extends from the **superciliary arches (eyebrows)** anteriorly to the **external occipital protuberance & superior nuchal lines** posteriorly, and to the **superior temporal lines / zygomatic arches** laterally.
 - **The Surgical Scalp (`S-C-A`):** The first three layers (**Skin, Connective tissue, Aponeurosis**) are firmly bound together by dense fibrous septa and **move as a single unit** over the underlying skull.
 
-![[Scalp - Five Layers and Emissary Veins.png|380]]
+![[Scalp - Five Layers and Emissary Veins.webp|380]]
 *Coronal section of the scalp and cranial vault showing all five layers (S-C-A-L-P), fibrous septa in layer 2, valveless emissary veins traversing layer 4 to the superior sagittal sinus, and sutural continuity of the pericranium (Snell Fig. 12.2).*
 
 | Layer | Name | Key Structural Characteristics | High-Yield Clinical & Viva Significance |
@@ -73,7 +73,7 @@ Blood or fluid accumulating in the **4th layer (subaponeurotic / loose areolar s
 | **Laterally** | Epicranial aponeurosis blends into the **temporal fascia** (and zygomatic arch) | **YES** — blocks spread laterally below the zygomatic arch |
 | **Anteriorly** | ==**Frontal bellies have NO bony attachment**== — they insert directly into the **skin of the eyebrows** and blend with **orbicularis oculi** | ==**NO!**== Blood/fluid tracks freely downward by gravity into the **root of the nose and upper eyelids** → **Black Eye**! |
 
-![[Scalp - Occipitofrontalis and Aponeurosis.png|360]]
+![[Scalp - Occipitofrontalis and Aponeurosis.webp|360]]
 *Occipitofrontalis muscle and epicranial aponeurosis showing firm posterior bony attachment at the superior nuchal line vs. anterior muscular insertion into eyebrow skin/orbicularis oculi (Snell Fig. 12.14).*
 
 ```mermaid
@@ -93,7 +93,7 @@ flowchart TD
 
 ## 4. Quick Reference: Blood & Nerve Supply of the Scalp (5 Pairs Each!)
 
-![[Scalp - Sensory Nerves and Arteries.png|360]]
+![[Scalp - Sensory Nerves and Arteries.webp|360]]
 *Sensory nerves and arteries of the scalp showing the classic "4 before the ear, 4 behind the ear" (plus motor CN VII) pattern (Snell Ch. 12).*
 
 | Region | Sensory Nerves *(All run in Layer 2)* | Arteries *(All run in Layer 2)* |

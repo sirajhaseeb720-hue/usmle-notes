@@ -43,7 +43,7 @@ publish: true
 - **Components:** Paired **levator ani** muscles (larger anterior/main portion) + paired **coccygeus (ischiococcygeus)** muscles (smaller posterior portion) + superior and inferior fasciae of the pelvic diaphragm.
 - **Anterior defect (**urogenital hiatus**):** Incomplete anteriorly between the medial edges of the levator ani to permit passage of the **urethra** (males) or **urethra and vagina** (females) — reinforced from below by the **urogenital diaphragm / perineal membrane**.
 
-![[GU Perineum - Levator Ani and Pelvic Diaphragm.png|400]]
+![[GU Perineum - Levator Ani and Pelvic Diaphragm.webp|400]]
 *Inferior aspect of the pelvic diaphragm showing the subdivisions of the levator ani (levator prostatae/sphincter vaginae, puborectalis, pubococcygeus, iliococcygeus) and coccygeus muscle (Snell Fig. 8.12).*
 
 ### Levator Ani Muscle — Origin, Parts, Insertion & Innervation
@@ -93,7 +93,7 @@ publish: true
 >   3. **Superior fascia of urogenital diaphragm**
 > - **Contemporary view (Snell p. 1197):** Recognizes the **perineal membrane** as the strong inferior fibrous boundary of the **deep perineal pouch**, while the superior boundary is open to the inferior fascia of the pelvic diaphragm (no separate flat "superior fascia"), and the external urethral sphincter is oriented vertically rather than purely flat.
 
-![[GU Perineum - Perineal Pouches Coronal.png|400]]
+![[GU Perineum - Perineal Pouches Coronal.webp|400]]
 *Coronal section of the female pelvis showing the pelvic diaphragm (levator ani), perineal membrane, and the superficial vs. deep perineal spaces (Snell Fig. 10.15).*
 
 ### Superficial vs. Deep Perineal Pouches — Boundaries & Contents (Core Viva Table!)
@@ -116,7 +116,7 @@ publish: true
 
 - **Location & Structure:** A wedge-shaped **fibromuscular node** located in the midline at the center of the perineum (attached to the center of the posterior margin of the perineal membrane), lying between the **bulb of penis / lower posterior vaginal wall** anteriorly and the **anal canal** posteriorly. Much **larger and more clinically vital in females**.
 
-![[GU Perineum - Perineal Body and Muscles.png|380]]
+![[GU Perineum - Perineal Body and Muscles.webp|380]]
 *Inferior view of the male urogenital triangle illustrating the bulb and crura of the penis, superficial perineal muscles, and their convergence on the perineal body (Snell Fig. 10.17).*
 
 ### Muscles Converging on the Perineal Body (Classic Viva List — "6–8 Muscles")

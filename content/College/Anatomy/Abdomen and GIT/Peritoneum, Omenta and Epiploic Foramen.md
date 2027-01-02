@@ -71,7 +71,7 @@ The **peritoneum** is a thin, translucent serous membrane (simple squamous mesot
 
 | Sagittal Section: Greater & Lesser Sacs and Omenta | Transverse Section: Lesser Sac & Splenic Ligaments |
 | :---: | :---: |
-| ![[Peritoneum - Sagittal Section Greater and Lesser Sac.png\|320]] | ![[Peritoneum - Transverse Section Lesser Sac and Ligaments.png\|320]] |
+| ![[Peritoneum - Sagittal Section Greater and Lesser Sac.webp\|320]] | ![[Peritoneum - Transverse Section Lesser Sac and Ligaments.webp\|320]] |
 | *Sagittal section showing lesser omentum, 4-layered greater omentum, lesser sac behind stomach, and rectouterine pouch (Snell Fig. 7.7).* | *Transverse section through lesser sac showing epiploic foramen (arrow), lesser omentum, gastrosplenic & splenorenal ligaments (Snell Fig. 7.11).* |
 
 ### Greater Sac vs. Lesser Sac (Omental Bursa)
@@ -103,7 +103,7 @@ The **peritoneum** is a thin, translucent serous membrane (simple squamous mesot
 
 The **epiploic foramen** is a vertical slit (~3 cm / admits two fingers) located at the level of **T12** connecting the **greater sac** to the **lesser sac**.
 
-![[Peritoneum - Epiploic Foramen Boundaries.png|360]]
+![[Peritoneum - Epiploic Foramen Boundaries.webp|360]]
 *Sagittal section through the epiploic foramen showing its four anatomical boundaries and the portal triad inside the free border of the lesser omentum (Snell Fig. 7.8).*
 
 | Boundary | Exact Anatomical Structure | Viva Notes / Contents |

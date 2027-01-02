@@ -51,7 +51,7 @@ publish: true
 
 | Pelvic Inlet, Outlet & Sciatic Foramina | Male vs. Female Pelvis & Pelvic Axis |
 | :---: | :---: |
-| ![[GU Pelvis - Inlet Outlet and Sciatic Foramina.png\|340]] | ![[GU Pelvis - Male vs Female Pelvis.png\|340]] |
+| ![[GU Pelvis - Inlet Outlet and Sciatic Foramina.webp\|340]] | ![[GU Pelvis - Male vs Female Pelvis.webp\|340]] |
 | *Right hemipelvis illustrating pelvic inlet, pelvic outlet, sacrospinous and sacrotuberous ligaments converting sciatic notches into foramina (Snell Fig. 8.2).* | *Obstetric diameters, axis of pelvis, and key sexual dimorphisms comparing male and female pelvis (Snell Fig. 8.13).* |
 
 ---
@@ -91,7 +91,7 @@ publish: true
 - Triangular wedge formed by fusion of **5 sacral vertebrae (S1–S5)**; concave anteriorly (pelvic surface) with **4 pairs of anterior & posterior sacral foramina** (transmitting anterior and posterior rami of S1–S4).
 - **Key landmarks:** **Sacral promontory** (upper anterior margin of S1), **alae** (lateral wings), **auricular surface** (articulates with ilium), **median/intermediate/lateral sacral crests** posteriorly, and the inverted U-shaped **sacral hiatus** (formed by failure of the **laminae of S5 — and sometimes S4 — to fuse in the midline**), flanked by paired **sacral cornua**.
 
-![[GU Pelvis - Sacral Canal Contents.png|360]]
+![[GU Pelvis - Sacral Canal Contents.webp|360]]
 *Posterior view of sacrum with laminae removed displaying the cauda equina, dural sac terminating at S2, and sacral nerve roots inside the sacral canal (Snell Fig. 8.8).*
 
 ### Contents of the Sacral Canal (High-Yield Viva List!)

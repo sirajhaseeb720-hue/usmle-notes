@@ -41,7 +41,7 @@ Looking down into the lateral part of the **middle cranial fossa** (just behind 
 
 | Internal View (Middle Cranial Fossa — R, O, S) | Inferior View (Base of Skull — O & S Visible) |
 | :---: | :---: |
-| ![[Skull - Internal Base and Cranial Fossae.png\|340]] | ![[Skull - Inferior Base.png\|340]] |
+| ![[Skull - Internal Base and Cranial Fossae.webp\|340]] | ![[Skull - Inferior Base.webp\|340]] |
 | *Internal base showing foramen rotundum, ovale, and spinosum in sequence along the greater wing of sphenoid (Snell Fig. 12.6).* | *Inferior base showing foramen ovale and foramen spinosum posterolateral to the lateral pterygoid plate. Note: foramen rotundum is NOT visible here (Snell Fig. 12.5).* |
 
 > [!warning] Classic Viva Trap — Why Can't You See Foramen Rotundum on the Inferior Base?

@@ -38,7 +38,7 @@ The **clinoid processes** *(Greek: kline = "bedpost", framing the "Turkish saddl
 - **Posterior Clinoid Process (PCP):** Formed by the two superolateral tubercles/angles of the **dorsum sellae** (the square vertical plate of bone bounding the sella turcica posteriorly).
 - *(Optional viva bonus — Middle Clinoid Process):* Small inconsistent paired bony elevation on the anterolateral body of the sphenoid near the tuberculum sellae; may connect to the ACP via the **caroticoclinoid ligament** (forming a caroticoclinoid foramen around the ICA).
 
-![[Cranial Cavity - Tentorium Cerebelli and Clinoid Processes.png|380]]
+![[Cranial Cavity - Tentorium Cerebelli and Clinoid Processes.webp|380]]
 *Superior view of the cranial base showing the tentorium cerebelli borders crossing anteriorly toward the clinoid processes, diaphragma sellae, cavernous sinus, and CN III, IV, VI (Snell Fig. 12.29).*
 
 ---

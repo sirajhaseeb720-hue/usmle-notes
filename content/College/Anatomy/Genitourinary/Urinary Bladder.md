@@ -50,7 +50,7 @@ publish: true
 
 | Bladder Distention & Interior Trigone | Lateral & Posterior Views (Male Bladder) |
 | :---: | :---: |
-| ![[GU Bladder - Distention and Interior Trigone.png\|340]] | ![[GU Bladder - Lateral and Posterior Views.png\|340]] |
+| ![[GU Bladder - Distention and Interior Trigone.webp\|340]] | ![[GU Bladder - Lateral and Posterior Views.webp\|340]] |
 | *Peritoneal stripping during filling (A) and interior mucosal rugae vs. smooth trigone (B) (Snell Fig. 9.12).* | *Empty pyramidal shape, seminal vesicles, vasa deferentia, and prostate at base/neck (Snell Fig. 9.13).* |
 
 ---
@@ -98,7 +98,7 @@ publish: true
 
 ## 5. Clinical Correlations & Neurogenic Bladder
 
-![[GU Bladder - Neurogenic Bladder Pathways.png|380]]
+![[GU Bladder - Neurogenic Bladder Pathways.webp|380]]
 *Disruption of bladder innervation in spinal cord injury: automatic reflex bladder (lesion above S2–S4, A) vs. autonomous bladder (destruction of S2–S4 sacral center, B) (Snell Fig. 9.15).*
 
 ### Neurogenic Bladder Patterns After Spinal Cord Injury (Core GU-I Objective!)

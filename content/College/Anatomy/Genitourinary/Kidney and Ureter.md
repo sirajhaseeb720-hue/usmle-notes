@@ -60,7 +60,7 @@ To hold a kidney model in anatomical position:
 - **Inner light brown medulla:** Composed of **~8–12 conical renal pyramids** whose bases face the cortex (sending **medullary rays** into cortex) and whose apices (**renal papillae**) project medially.
 - **Collecting system (in renal sinus):** Each renal papilla indents a cup-shaped **minor calyx** → 2–3 minor calyces unite into **2–3 major calyces** → unite to form the funnel-shaped **renal pelvis** → tapers into the **ureter**.
 
-![[GU Kidney - Coronal Section and Coverings.png|420]]
+![[GU Kidney - Coronal Section and Coverings.webp|420]]
 *Right kidney: external anterior view (A), coronal section showing coverings, cortex, pyramids, papillae, and calyces (B), and intrarenal vascular/nephron architecture (C) (Snell Fig. 7.64).*
 
 ---
@@ -80,7 +80,7 @@ From **deep (inner) to superficial (outer)**:
 
 ## 3. Anterior & Posterior Relations (Right vs. Left Kidney)
 
-![[GU Kidney - Anterior Relations.png|420]]
+![[GU Kidney - Anterior Relations.webp|420]]
 *Anterior visceral relations of the right and left kidneys; brown zones indicate direct retroperitoneal contact, blue areas are separated by peritoneum (Snell Fig. 7.65).*
 
 | Relation | Right Kidney | Left Kidney |
@@ -117,7 +117,7 @@ From **deep (inner) to superficial (outer)**:
 
 ## 5. Ureter — Course, Three Constrictions & Segmental Blood Supply
 
-![[GU Kidney - Posterior Abdominal Wall and Ureter Constrictions.png|420]]
+![[GU Kidney - Posterior Abdominal Wall and Ureter Constrictions.webp|420]]
 *Posterior abdominal wall showing kidneys, renal vessels, and the three normal anatomical constrictions of the ureter (arrows) (Snell Fig. 7.63).*
 
 ### Gross Course & Parts

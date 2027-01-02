@@ -81,7 +81,7 @@ flowchart LR
 
 | Superior Mesenteric Artery (Midgut — L1) | Inferior Mesenteric Artery (Hindgut — L3) |
 | :---: | :---: |
-| ![[GIT Vessels - Superior Mesenteric Artery.png\|320]] | ![[GIT Vessels - Inferior Mesenteric Artery.png\|320]] |
+| ![[GIT Vessels - Superior Mesenteric Artery.webp\|320]] | ![[GIT Vessels - Inferior Mesenteric Artery.webp\|320]] |
 | *SMA arising at L1 and supplying distal duodenum, jejunum, ileum, cecum, appendix, ascending colon, and proximal 2/3 transverse colon (Snell Fig. 7.32).* | *IMA arising at L3 and supplying distal 1/3 transverse colon, descending colon, sigmoid colon, and upper rectum (Snell Fig. 7.36).* |
 
 ### Superior Mesenteric Artery (SMA — Midgut Arterial Supply, L1)
@@ -111,7 +111,7 @@ flowchart LR
 
 ## 4. Nerve Supply of the GIT (Autonomic, Enteric & Somatic)
 
-![[GIT Vessels - Vagal Trunks Innervation.png|360]]
+![[GIT Vessels - Vagal Trunks Innervation.webp|360]]
 *Distribution of the anterior (left) and posterior (right) vagal trunks to the stomach, liver, and abdominal viscera via the celiac plexus (Snell Fig. 7.24).*
 
 ### Comprehensive GIT Autonomic & Somatic Innervation Table

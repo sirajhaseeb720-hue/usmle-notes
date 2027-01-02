@@ -48,7 +48,7 @@ publish: true
   1. **Valveless Emissary Veins:** Small veins traverse the loose areolar layer and pierce the skull bones (such as parietal and mastoid emissary veins) to link superficial scalp veins with **diploic veins** (in the spongy diploë) and **intracranial dural venous sinuses**. Because they **lack valves**, blood—and bacteria—can flow **retrograde** into the cranium whenever superficial pressure increases.
   2. **Unrestricted Potential Space:** Pus or blood easily spreads across the entire cranial vault inside the subaponeurotic plane (limited only by the superior nuchal line behind and temporal lines laterally, while open into the eyelids anteriorly).
 
-![[Scalp - Five Layers and Emissary Veins.png|360]]
+![[Scalp - Five Layers and Emissary Veins.webp|360]]
 *Coronal diagram illustrating the valveless emissary vein bridging the 4th layer (loose areolar tissue) directly through the cranial bone into the superior sagittal sinus (Snell Fig. 12.2).*
 
 ---
@@ -74,7 +74,7 @@ flowchart TD
 
 | Venous Drainage & Danger Triangle of the Face | Cavernous Sinus & Ophthalmic Venous Connections |
 | :---: | :---: |
-| ![[Face - Venous Drainage and Danger Area.png\|330]] | ![[Cranial Cavity - Dural Venous Sinuses and Facial Connections.png\|330]] |
+| ![[Face - Venous Drainage and Danger Area.webp\|330]] | ![[Cranial Cavity - Dural Venous Sinuses and Facial Connections.webp\|330]] |
 | *Facial vein communicating directly with the angular and superior ophthalmic veins at the medial canthus, and via the deep facial vein to the pterygoid venous plexus (Snell Fig. 12.19D).* | *Intracranial venous drainage showing the superior ophthalmic vein and pterygoid plexus draining directly into the cavernous sinus (Snell Fig. 12.28).* |
 
 ### Clinical Features of Cavernous Sinus Thrombosis
@@ -93,7 +93,7 @@ In a sagittal section behind the pharynx (posterior to the **buccopharyngeal fas
 | **True Retropharyngeal Space** | **Buccopharyngeal fascia** (covering pharynx/esophagus) | **Alar fascia** | Base of skull → **T1–T4** *(where alar fascia fuses with buccopharyngeal fascia in **superior mediastinum**)* | Contains retropharyngeal lymph nodes *(nodes of Rouvière)* — common site of retropharyngeal abscess in children. |
 | ==**Danger Space of the Neck**== | **Alar fascia** | **Prevertebral fascia** | Base of skull → **diaphragm (T12)** in the ==**posterior mediastinum**== | Contains **loose areolar tissue only** (almost zero resistance) → infection rupturing backward through the thin alar fascia descends rapidly into the **posterior mediastinum**, causing **acute fatal mediastinitis**! |
 
-![[Neck - Deep Fascial Spaces and Retropharyngeal Space.png|360]]
+![[Neck - Deep Fascial Spaces and Retropharyngeal Space.webp|360]]
 *Sagittal and cross-sectional views of the deep cervical fascial planes illustrating the visceral, retropharyngeal, and submandibular spaces leading downward into the mediastinum (Snell Fig. 12.55).*
 
 > [!important] Snell Exam Distinction — Retropharyngeal vs. Danger Space

@@ -40,7 +40,7 @@ The pharyngeal wall contains **two muscular coats** arranged in reverse order co
 - **Telescoping ("Flower-Pot") Overlap:** The three constrictors overlap from below upward like **three stacked flower pots** — the **inferior constrictor** overlaps the outer surface of the lower **middle constrictor**, which in turn overlaps the outer surface of the lower **superior constrictor**.
 - **Posterior Midline Insertion:** All three constrictors sweep backward and insert into the **pharyngeal raphe**, a midline fibrous band suspended superiorly from the **pharyngeal tubercle** on the basilar part of the occipital bone down to the esophagus.
 
-![[Pharynx - Constrictor Muscles Posterior View.png|480]]
+![[Pharynx - Constrictor Muscles Posterior View.webp|480]]
 *Posterior view of the pharynx (A) demonstrating the overlapping superior, middle, and inferior constrictors inserting into the midline pharyngeal raphe, the horizontal **cricopharyngeus** fibers at the lower border (site of **Killian's dehiscence**), and stylopharyngeus entering between superior and middle constrictors; (B) opened posterior wall showing subdivisions and piriform fossae (Snell Fig. 12.92).*
 
 ### A. Outer Circular Layer — 3 Pharyngeal Constrictors
@@ -65,7 +65,7 @@ The pharyngeal wall contains **two muscular coats** arranged in reverse order co
 
 Because the constrictors have curved free upper and lower margins anteriorly, **four anatomical gaps** exist in the lateral muscular wall through which critical nerves, vessels, and muscles pass into the pharynx and larynx.
 
-![[Pharynx - Constrictor Muscles Lateral View and Gaps.png|500]]
+![[Pharynx - Constrictor Muscles Lateral View and Gaps.webp|500]]
 *Lateral view of the pharyngeal constrictors (A) illustrating all four gaps: above superior constrictor (auditory tube, levator veli palatini), between superior & middle constrictors (stylopharyngeus), between middle & inferior constrictors (internal laryngeal nerve piercing thyrohyoid membrane), and below inferior constrictor (recurrent laryngeal nerve) (Snell Fig. 12.82).*
 
 | Gap Location | Anatomical Name / Boundary | Exact Structures Passing Through |

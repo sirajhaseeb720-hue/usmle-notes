@@ -82,7 +82,7 @@ flowchart LR
 
 | Internal View (Posterior Cranial Fossa) | Inferior View (Occipital Condyles, Jugular & Magnum) |
 | :---: | :---: |
-| ![[Skull - Internal Base and Cranial Fossae.png\|340]] | ![[Skull - Inferior Base.png\|340]] |
+| ![[Skull - Internal Base and Cranial Fossae.webp\|340]] | ![[Skull - Inferior Base.webp\|340]] |
 | *Internal base showing foramen magnum, hypoglossal canal, jugular foramen, and grooves for the sigmoid and transverse sinuses (Snell Fig. 12.6).* | *Inferior base showing foramen magnum flanked by occipital condyles, hypoglossal canal, and jugular foramen medial to the styloid process (Snell Fig. 12.5).* |
 
 ---

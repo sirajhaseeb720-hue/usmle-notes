@@ -47,7 +47,7 @@ publish: true
   - **Macular Representation:** The **posterior pole** of the calcarine cortex is devoted disproportionately to the **macula (central sharp vision)** and receives **dual blood supply (PCA + collateral MCA branches)** → explains **macular sparing** in PCA occlusion!
 - **Visual Association Cortex (Brodmann Areas 18 & 19):** Surrounds area 17; interprets visual color, motion, depth, and object recognition.
 
-![[CNS - Cerebral Artery Territories.png|380]]
+![[CNS - Cerebral Artery Territories.webp|380]]
 *Functional cortical areas (A) including motor, sensory, motor speech, auditory, and visual areas, plus lateral (B) and medial (C) arterial supply showing the occipital visual territory (Snell Fig. 12.32).*
 
 ---
@@ -89,7 +89,7 @@ Cerebral white matter consists of myelinated axons grouped into **three function
 | **4. Retrolentiform Part** *(posterior to lentiform)* | - **Optic radiation** (LGN → calcarine visual cortex)<br/>- Parietopontine & occipitopontine fibers | **Anterior choroidal artery** (branch of ICA) |
 | **5. Sublentiform Part** *(inferior to lentiform)* | - **Auditory radiation** (MGB → Heschl's gyrus, areas 41/42)<br/>- **Meyer's loop** (inferior optic radiation) & temporopontine fibers | **Anterior choroidal artery** |
 
-![[CNS - Internal Capsule.png|380]]
+![[CNS - Internal Capsule.webp|380]]
 *Horizontal section of the cerebral hemisphere illustrating the V-shaped internal capsule (anterior limb, genu, posterior limb) wedged between caudate/thalamus medially and lentiform nucleus laterally (Snell's Clinical Neuroanatomy Fig. 7-19).*
 
 > [!warning] High-Yield Clinical Viva: Internal Capsule Stroke
@@ -118,7 +118,7 @@ Cerebral white matter consists of myelinated axons grouped into **three function
 - **Anatomical Course / Parts:**
   **Alveus** → **Fimbria** → **Crura of fornix** *(united across midline by **hippocampal commissure**)* → **Body of fornix** *(suspended beneath septum pellucidum, forming roof of 3rd ventricle)* → **Columns of fornix** *(arch anterior to interventricular foramen of Monro; split around anterior commissure into **postcommissural fibers** → **mammillary bodies**, anterior thalamic nuclei, & midbrain tegmentum, and **precommissural fibers** → **septal nuclei**, preoptic area, anterior hypothalamus, & stria medullaris thalami — Snell Neuroanatomy p. 333)*.
 
-![[CNS - Limbic System and Hippocampus Connections.png|380]]
+![[CNS - Limbic System and Hippocampus Connections.webp|380]]
 *Afferent and efferent connections of the hippocampus, fornix, mammillary bodies, anterior thalamic nucleus, and cingulate gyrus forming the Papez limbic circuit (Snell's Clinical Neuroanatomy Fig. 9-7).*
 
 ```mermaid

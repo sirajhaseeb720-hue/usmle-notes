@@ -41,7 +41,7 @@ The internal ear lies **medial to the middle ear** and **lateral to the internal
 | **Fluid Composition** | **Na⁺-rich** (resembles ECF / CSF) | **K⁺-rich** (resembles ICF — essential for hair-cell K⁺ depolarization!) |
 | **Production / Drainage** | Communicates with **subarachnoid space** via the **cochlear aqueduct** | Secreted by **stria vascularis** (in cochlear duct); drained/resorbed via **endolymphatic duct → endolymphatic sac** (under dura on posterior petrous surface) |
 
-![[Ear - Bony and Membranous Labyrinth.png|420]]
+![[Ear - Bony and Membranous Labyrinth.webp|420]]
 *A. Bony labyrinth showing the three semicircular canals (superior, posterior, lateral) with ampullae, vestibule with fenestra vestibuli (oval window) and fenestra cochleae (round window), and spiral cochlea. B. Suspended membranous labyrinth showing semicircular ducts, utricle, saccule, ductus & saccus endolymphaticus, and cochlear duct (Snell Fig. 12.73).*
 
 ---
@@ -77,7 +77,7 @@ The cochlea resembles a **snail shell** opening into the anterior vestibule, mak
   - **Sound Wave Mechanics:** Inward movement of stapes at the oval window sends a compression wave through incompressible perilymph up **scala vestibuli** → deflects basilar membrane (stimulating organ of Corti) / passes around **helicotrema** → descends **scala tympani** → produces compensatory outward bulging of the **secondary tympanic membrane** at the **round window**.
   - **Tonotopy:** **Base** of cochlea (narrow, stiff basilar membrane) detects **high-frequency** sounds; **apex** near helicotrema (wide, flexible) detects **low-frequency** sounds.
 
-![[Ear - Cochlear Sound Transmission and Helicotrema.png|400]]
+![[Ear - Cochlear Sound Transmission and Helicotrema.webp|400]]
 *A. Ossicular lever movement. B & C. Perilymph pressure wave transmitted from stapes footplate at fenestra vestibuli → scala vestibuli → helicotrema → scala tympani → outward bulge of secondary tympanic membrane at fenestra cochleae, vibrating the basilar membrane (Snell Fig. 12.72).*
 
 ---

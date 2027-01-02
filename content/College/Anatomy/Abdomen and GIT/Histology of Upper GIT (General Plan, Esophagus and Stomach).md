@@ -36,7 +36,7 @@ publish: true
 
 From the esophagus to the anal canal, the alimentary tube shares **four concentric tunics** (lumen → outward):
 
-![[Histology Upper GIT - Four Layers of GI Tract.png|340]]
+![[Histology Upper GIT - Four Layers of GI Tract.webp|340]]
 *Schematic four-layer wall of the gastrointestinal tract showing mucosa, submucosa with Meissner's plexus, muscularis externa with Auerbach's plexus, and serosa (Junqueira Ch. 15).*
 
 | Layer | Sub-Components | Classic Viva Highlights & Regional Exceptions |
@@ -82,7 +82,7 @@ From the esophagus to the anal canal, the alimentary tube shares **four concentr
 
 The stomach mucosa is lined by **surface mucous cells** invaginating into **gastric pits (foveolae gastricae)** into which **branched tubular gastric glands** open.
 
-![[Histology Upper GIT - Gastric Gland and Cells.png|380]]
+![[Histology Upper GIT - Gastric Gland and Cells.webp|380]]
 *Diagram and H&E micrographs of a fundic gastric gland illustrating surface mucous cells, mucous neck cells, eosinophilic parietal cells (P), and basophilic chief cells (C) (Junqueira Fig. 15–17).*
 
 ### Regional Comparison of Stomach Mucosa (Cardia vs. Fundus/Body vs. Pylorus)

@@ -70,7 +70,7 @@ flowchart TD
 
 | Internal Surface of the Base of the Skull | Inferior Surface of the Base of the Skull |
 | :---: | :---: |
-| ![[Skull - Internal Base and Cranial Fossae.png\|340]] | ![[Skull - Inferior Base.png\|340]] |
+| ![[Skull - Internal Base and Cranial Fossae.webp\|340]] | ![[Skull - Inferior Base.webp\|340]] |
 | *Internal base showing the three cranial fossae, sphenoid wings, petrous ridges, and foramina (Snell Fig. 12.6).* | *External base showing palate, sphenoid foramina, temporal bone, and occipital condyles (Snell Fig. 12.5).* |
 
 ---

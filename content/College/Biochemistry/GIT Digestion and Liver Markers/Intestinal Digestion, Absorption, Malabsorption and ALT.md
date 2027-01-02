@@ -66,14 +66,14 @@ publish: true
 | **Intracellular Processing & Basolateral Exit** | **==GLUT-2==** (facilitated diffusion) exports all 3 monosaccharides | Facilitated AA transporters export free amino acids | **Long-chain FAs + 2-MAG** re-esterified to **TAG** in smooth ER $\to$ packaged with **==ApoB-48==** (via **MTP**) into **==Chylomicrons==** $\to$ exocytosis |
 | **Absorption Route** | **Portal vein** $\to$ Liver | **Portal vein** $\to$ Liver | **Long-chain lipids (chylomicrons):** **==Intestinal lacteals (lymphatics)==** $\to$ thoracic duct $\to$ left subclavian vein *(bypasses liver initially)*<br/>**Short/medium-chain FAs ($< 10\text{–}12$ C) & glycerol:** **Direct to portal vein** *(bound to albumin)* |
 
-![[Biochem - Lipid Digestion and Micelle Absorption.png|430]]
+![[Biochem - Lipid Digestion and Micelle Absorption.webp|430]]
 *Hydrolysis of dietary triacylglycerols in the intestinal lumen by pancreatic lipase showing the major absorbable product 2-monoacylglycerol ($\beta$-monoglyceride, ~72%) entering enterocytes vs. glycerol (~22%) passing to portal blood (Chatterjea Fig. 24.1).*
 
 ---
 
 ## 3. Intestinal Glucose Absorption & Oral Rehydration Therapy (ORS)
 
-![[Biochem - Glucose Absorption SGLT1 GLUT5 GLUT2.png|360]]
+![[Biochem - Glucose Absorption SGLT1 GLUT5 GLUT2.webp|360]]
 *Transport of dietary monosaccharides across the intestinal enterocyte: apical SGLT-1 ($Na^+$-coupled secondary active transport for glucose & galactose driven by basolateral $Na^+/K^+$-ATPase), apical GLUT-5 (facilitated diffusion for fructose), and basolateral GLUT-2 exit into portal capillaries (Harper's Fig. 43-1).*
 
 ### Step-by-Step Mechanism

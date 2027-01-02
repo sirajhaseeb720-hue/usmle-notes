@@ -58,7 +58,7 @@ In **Histology Viva**, examiners show a coronal H&E slide of the larynx (Junquei
 
 | Coronal Histology of Larynx (Junqueira Fig. 17–4) | Indirect & Direct Laryngoscopy (Snell Fig. 12.105) |
 | :---: | :---: |
-| ![[Larynx - Vocal and Vestibular Folds Histology.png\|380]] | ![[Larynx - Laryngoscopic View.png\|350]] |
+| ![[Larynx - Vocal and Vestibular Folds Histology.webp\|380]] | ![[Larynx - Laryngoscopic View.webp\|350]] |
 | *Coronal H&E section showing laryngeal vestibule (LV), seromucous glands (G), lymphoid nodule (L), vestibular folds (VF), ventricle (V), true vocal cords (VC), and striated vocalis muscle (VM) (Junqueira Fig. 17–4, ×15).* | *Indirect laryngeal mirror (A) and direct laryngoscope (B) views showing the epiglottis anteriorly, pink vestibular folds laterally, pearly white true vocal folds medially, and corniculate/cuneiform tubercles posteriorly.* |
 
 ---
@@ -97,7 +97,7 @@ flowchart LR
     P --> V["Valsalva & Cough: Tight Complete Seal (True + False Cords; sudden PCA blast in cough)"]
 ```
 
-![[Larynx - Intrinsic Muscles and Glottis.png|420]]
+![[Larynx - Intrinsic Muscles and Glottis.webp|420]]
 *Coronal laryngeal compartments (B), triangular rima glottidis during quiet breathing (C), diamond-shaped rima glottidis during deep inspiration (D), and axial vectors of the muscles moving the vocal ligaments (E) (Snell Fig. 12.101).*
 
 ---

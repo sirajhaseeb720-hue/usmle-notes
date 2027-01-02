@@ -59,7 +59,7 @@ publish: true
 | **4** | **Descemet's Membrane** *(Posterior limiting membrane)* | Thick, homogeneous **basement membrane** secreted by corneal endothelium | - Strong elastic collagenous sheet (Type IV/VIII collagen)<br/>- **Maintained and regenerated** by the underlying corneal endothelium |
 | **5** | **Corneal Endothelium** | **Simple squamous epithelium** lining the anterior chamber | - **Most metabolically active cells** of the cornea<br/>- Basolateral **Na⁺/K⁺-ATPase pumps** actively pump water out of the stroma (**deturgescence**) to keep it dehydrated and optically transparent |
 
-![[Histology Eye - Cornea Five Layers.png|520]]
+![[Histology Eye - Cornea Five Layers.webp|520]]
 *Cornea histology (Junqueira Fig. 23–3, H&E): **(a)** Full-thickness section (×100) showing stratified squamous corneal epithelium (`E`), thick lamellar stroma (`S`, 90% of thickness) with flattened keratocytes, and simple squamous endothelium (`EN`). **(b)** Anterior cornea (×400) highlighting thick acellular Bowman's membrane (`B`) between `E` and `S`. **(c)** Posterior cornea (×400) showing Descemet's membrane (`D`) beneath `S` and lining endothelium (`EN`).*
 
 ### B. Sclera & Corneoscleral Limbus
@@ -81,7 +81,7 @@ publish: true
 
 | Corneoscleral Limbus & Ciliary Body (Junqueira Fig. 23–4) | Iris Histology (Junqueira Fig. 23–10a) |
 | :---: | :---: |
-| ![[Histology Eye - Limbus and Ciliary Body.png\|320]] | ![[Histology Eye - Iris.png\|400]] |
+| ![[Histology Eye - Limbus and Ciliary Body.webp\|320]] | ![[Histology Eye - Iris.webp\|400]] |
 | *Limbus (`CSJ`) showing conjunctiva (`C`), sclera (`S`), scleral venous sinus (`SVS`), anterior chamber (`AC`), iris (`I`), posterior chamber (`PC`), smooth ciliary muscle (`CM`), ciliary processes (`CP`), zonular fiber (`CZ`, arrow), lens (`L`), and vitreous chamber (`VC`) (×12.5; H&E).* | *Central iris near pupil (`P`) showing nonepithelial anterior surface facing `AC`, pigmented stroma (`S`), circular smooth **sphincter pupillae (`SPM`)**, thin myoepithelial **dilator pupillae (`DPM`)**, and black posterior **pigmented epithelium (`PE`)** facing `PC` (×140; H&E).* |
 
 ```mermaid
@@ -105,7 +105,7 @@ The **lens** is an avascular, highly elastic, biconvex structure derived from **
 
 - **Vitreous Body:** Fills the posterior vitreous chamber; transparent gel of **99% water**, fine collagen fibrils, and hyaluronate enclosed by the vitreous membrane. Contains sparse peripheral mesenchymal cells called **hyalocytes** (synthesize hyaluronate/collagen) and rare macrophages.
 
-![[Histology Eye - Lens.png|300]]
+![[Histology Eye - Lens.webp|300]]
 *Anterior lens histology (Junqueira Fig. 23–11, ×200, H&E): Thick homogeneous lens capsule (`LC`), anterior simple cuboidal/columnar subcapsular lens epithelium (`LE`), nucleated differentiating lens fibers (`DLF`), and densely packed anucleate mature lens fibers (`MLF`).*
 
 ---
@@ -137,7 +137,7 @@ The retina develops from the two walls of the embryonic **optic cup**: an outer 
 
 | Sclera, Choroid & Full Retina (Junqueira Fig. 23–6) | High-Power 10 Layers of Retina (Junqueira Fig. 23–15) |
 | :---: | :---: |
-| ![[Histology Eye - Sclera Choroid and Retina.png\|360]] | ![[Histology Eye - Retina Ten Layers.png\|300]] |
+| ![[Histology Eye - Sclera Choroid and Retina.webp\|360]] | ![[Histology Eye - Retina Ten Layers.webp\|300]] |
 | *Lateral eyeball wall showing dense sclera (`S`), melanocyte-rich suprachoroidal lamina (`SCL`), choriocapillaris (`CCL`), **Bruch's membrane (`B`)**, pigmented layer (`P`), and all 9 neural retinal layers bordering vitreous body (`VB`) (×200; H&E).* | *Classic H&E retina plate oriented from vitreous (`VB`, top) to choroid (`C`, bottom) with every layer labeled: `ILM` → `NFL` → `GL` → `IPL` → `INL` → `OPL` → `ONL` → `OLL` → `RCL` → `PL` (×150; H&E).* |
 
 ---
@@ -151,7 +151,7 @@ The retina develops from the two walls of the embryonic **optic cup**: an outer 
 | **Retinal Layer Modification** | **Inner layers (INL, IPL, GL, NFL) and retinal capillaries are displaced laterally/peripherally** → wall thins into a shallow pit | **ALL neural layers terminate abruptly** except the **Nerve Fiber Layer (NFL)**; central retinal artery & vein enter/exit here |
 | **Functional Significance** | **Highest visual acuity & sharpest color detail** (light strikes cones directly with virtually zero light scatter; requires bright light) | **Physiological blind spot** (cannot detect light) |
 
-![[Histology Eye - Optic Disc and Fovea Centralis.png|480]]
+![[Histology Eye - Optic Disc and Fovea Centralis.webp|480]]
 *Specialized retinal areas (Junqueira Fig. 23–14c & d, H&E): **(c) Optic disc (`OD`, ×40):** Retina (`R`) and sclera (`S`) are interrupted as ganglion axons converge with central retinal vessels (`CA`, `BV`) to exit as the optic nerve (`ON`). **(d) Fovea centralis (`F`, ×100):** Shallow pit where inner retinal layers are displaced laterally so light hits the thickened cone-only photoreceptor layer directly over choroid (`C`) and sclera (`S`).*
 
 ---

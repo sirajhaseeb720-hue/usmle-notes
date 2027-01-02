@@ -62,7 +62,7 @@ flowchart TD
 
 | Anterior & Posterior Triangles (Deep Dissection) | Muscular Boundaries & Floor of Triangles |
 | :---: | :---: |
-| ![[Neck - Anterior and Posterior Triangles.png\|340]] | ![[Neck - Muscular Contents of Triangles.png\|340]] |
+| ![[Neck - Anterior and Posterior Triangles.webp\|340]] | ![[Neck - Muscular Contents of Triangles.webp\|340]] |
 | *Anterior and posterior triangles showing SCM, digastric, omohyoid, carotid vessels, ansa cervicalis, hypoglossal nerve, and CN XI (Snell Fig. 12.52).* | *Subdivisions and muscular floor of the anterior and posterior triangles: mylohyoid, strap muscles, splenius capitis, levator scapulae, and scalenes (Snell Fig. 12.53).* |
 
 ---
@@ -107,7 +107,7 @@ flowchart TD
 
 ## 5. Posterior Triangle: Subdivisions & Dissection
 
-![[Neck - Posterior Triangle Dissection.png|360]]
+![[Neck - Posterior Triangle Dissection.webp|360]]
 *Dissection of the posterior triangle showing the spinal accessory nerve (CN XI), cervical plexus cutaneous branches emerging at Erb's point, brachial plexus trunks, and 3rd part of subclavian artery (Snell Fig. 12.48).*
 
 | Subdivision | Boundaries | Key Contents |

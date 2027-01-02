@@ -94,7 +94,7 @@ Blood glucose is maintained within remarkably narrow physiological limits (~70�
 ### Oral Glucose Tolerance Test (OGTT) Curve Patterns
 Standard adult load: ==75 g anhydrous glucose== dissolved in 250–300 mL water after an 8–12 hour fast (with normal carbohydrate intake ≥150 g/day for 3 days prior).
 
-![[Biochem - Glucose Tolerance Curves.png|420]]
+![[Biochem - Glucose Tolerance Curves.webp|420]]
 *Classic Glucose Tolerance Test (GTT) curves comparing Normal, Moderate/Severe Diabetes Mellitus, Renal Glycosuria, and Lag (Oxyhyperglycemic) curves relative to the renal threshold (~180 mg/dL). (Chatterjea's Textbook of Medical Biochemistry, Ch. 23, Fig. 23.18, p. 404)*
 
 - **Normal Curve:** Fasting <100 mg/dL → peaks at 30–60 min (<160 mg/dL, below renal threshold → **no glycosuria**) → returns to <140 mg/dL (near fasting) by **2 hours**.
@@ -165,7 +165,7 @@ flowchart LR
 
 ### Chronic Complications & Biochemical Mechanisms
 
-![[Biochem - Sorbitol Polyol Pathway.png|420]]
+![[Biochem - Sorbitol Polyol Pathway.webp|420]]
 *Biochemical cascade linking chronic hyperglycemia to sorbitol accumulation, myoinositol depletion, reduced phosphoinositide/PKC signaling, and depressed $\text{Na}^+/\text{K}^+$-ATPase activity in diabetic complications. (Chatterjea's Textbook of Medical Biochemistry, Ch. 23, Fig. 23.17, p. 401)*
 
 #### 3 Core Biochemical Pathways of Chronic Hyperglycemic Injury

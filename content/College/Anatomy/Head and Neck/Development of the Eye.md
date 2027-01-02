@@ -93,12 +93,12 @@ Examiners **constantly** fire rapid-fire germ-layer origin questions on the eye�
 
 | Optic Grooves, Vesicle & Lens Placode (Fig. 20.1) | Optic Cup, Choroid Fissure & Lens Vesicle (Fig. 20.2A–C) |
 | :---: | :---: |
-| ![[Embryo Eye - Optic Vesicle and Lens Placode.png\|340]] | ![[Embryo Eye - Optic Cup and Choroid Fissure.png\|360]] |
+| ![[Embryo Eye - Optic Vesicle and Lens Placode.webp\|340]] | ![[Embryo Eye - Optic Cup and Choroid Fissure.webp\|360]] |
 | *Day 22 optic grooves in forebrain (B) → week 4 optic vesicles contacting surface ectoderm to induce lens placode (C) → simultaneous invagination of optic vesicle & lens placode (D) (Langman Fig. 20.1).* | *6-week optic cup and optic stalk showing the inferior choroid fissure transmitting the hyaloid artery (A–B) and the detaching lens vesicle with intraretinal space (C) (Langman Fig. 20.2A–C).* |
 
 | 15-Week Fetal Eye Layers & Chambers (Fig. 20.6) | Optic Stalk → Optic Nerve Transformation (Fig. 20.7) |
 | :---: | :---: |
-| ![[Embryo Eye - Fetal Eye Layers and Chambers.png\|360]] | ![[Embryo Eye - Optic Stalk to Optic Nerve.png\|350]] |
+| ![[Embryo Eye - Fetal Eye Layers and Chambers.webp\|360]] | ![[Embryo Eye - Optic Stalk to Optic Nerve.webp\|350]] |
 | *Fetal eye showing cornea, anterior & posterior chambers, iridopupillary membrane, iris, ciliary body, suspensory ligament, pigment & neural retina, choroid, sclera, hyaloid artery, and optic nerve dura (Langman Fig. 20.6).* | *Weeks 6–9 transformation of optic stalk into CN II: choroid fissure closes around the hyaloid artery (→ central retinal artery) as retinal axons obliterate the stalk lumen (Langman Fig. 20.7).* |
 
 ---

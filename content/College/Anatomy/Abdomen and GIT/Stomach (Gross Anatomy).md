@@ -39,7 +39,7 @@ The stomach is the widest, J-shaped muscular dilatation of the GIT (~1.5 L adult
 
 | External & Internal Gross Anatomy of Stomach | Arterial Supply of the Stomach (Celiac Trunk) |
 | :---: | :---: |
-| ![[Stomach - Gross Anatomy and Interior.png\|320]] | ![[Stomach - Celiac Trunk and Arterial Supply.png\|320]] |
+| ![[Stomach - Gross Anatomy and Interior.webp\|320]] | ![[Stomach - Celiac Trunk and Arterial Supply.webp\|320]] |
 | *A. Parts and curvatures. B. Three smooth muscle coats (outer longitudinal, middle circular, inner oblique). C. Gastric rugae and pyloric sphincter (Snell Fig. 7.21).* | *Arterial arches along the lesser and greater curvatures derived entirely from the celiac trunk (Snell Fig. 7.20).* |
 
 - **Two Orifices:**

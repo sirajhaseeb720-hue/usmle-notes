@@ -47,7 +47,7 @@ publish: true
   4. **Storage & C-Peptide Clinical Pearl ★:** Insulin is stored as zinc-stabilized hexamers and **co-secreted in equimolar (1:1) amounts with C-peptide**. Because exogenous pharmaceutical insulin lacks C-peptide, ==serum C-peptide distinguishes endogenous insulin secretion (↑ in insulinoma / sulfonylurea use) from exogenous insulin injection (↓ C-peptide)==!
 - **Catabolism:** Short plasma half-life (**3–5 minutes**); ~50% cleared on first pass through the **liver** (plus kidneys & placenta) by ==glutathione-insulin transhydrogenase (insulinase)== (reductively cleaves –S–S– bonds using reduced glutathione, GSH) followed by proteolysis.
 
-![[Biochem - Insulin Molecular Structure.png|460]]
+![[Biochem - Insulin Molecular Structure.webp|460]]
 *Primary structure of mature human insulin showing the 21-AA A-chain, 30-AA B-chain, two interchain disulfide bridges (A7–B7, A20–B19), and one intrachain disulfide bridge (A6–A11) (Chatterjea Medical Biochemistry, Fig. 33.7, p. 600).*
 
 ### B. Glucose-Stimulated Insulin Secretion (Coupling Mechanism ★)
@@ -178,7 +178,7 @@ flowchart LR
 2. Androgens diffuse across the basement membrane into **granulosa cells**.
 3. **FSH** induces ==Aromatase (CYP19A1)== in **granulosa cells** (requires NADPH + $\text{O}_2$), converting **androstenedione → estrone ($E_1$)** and **testosterone → 17$\beta$-estradiol ($E_2$)** (removing the C19 methyl group to aromatize ring A).
 
-![[Biochem - Estrogen Biosynthesis Pathway.png|460]]
+![[Biochem - Estrogen Biosynthesis Pathway.webp|460]]
 *Steroidogenic conversion of cholesterol via DHEA, androstenedione, and testosterone through aromatase to estrone (E1), 17β-estradiol (E2), and 16α-hydroxylated estriol (E3) (Chatterjea Medical Biochemistry, Fig. 33.13, p. 620).*
 
 ### C. Mechanism of Action & Functions of Estrogen

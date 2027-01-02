@@ -32,7 +32,7 @@ publish: true
 
 ## 1. Three Coats (Tunics) of the Eyeball (Eye Model Identification)
 
-![[Eye - Structure and Ora Serrata.png|420]]
+![[Eye - Structure and Ora Serrata.webp|420]]
 *A. Horizontal section of the eyeball and optic nerve showing the three coats, ==ora serrata==, anterior and posterior chambers, ciliary body, suspensory ligaments, lens, vitreous body, hyaloid canal, optic disc, and fovea centralis. B. Check ligaments and suspensory ligament of the eyeball (Snell Fig. 12.43).*
 
 | Coat (Tunic) | Subdivisions | Key Anatomical Features & Model Landmarks | Viva / Clinical Highlights |
@@ -50,7 +50,7 @@ publish: true
 > - **Exact location:** Approximately **6 mm posterior to the corneoscleral junction (limbus)**, at the junction of the choroid and ciliary body.
 > - **Significance:** Marks the exact transition where the **multilayered neural retina ends** and continues anteriorly as the thin, non-photosensitive two-layered epithelium covering the ciliary body and posterior iris.
 
-![[Eye - Ocular Fundus.png|300]]
+![[Eye - Ocular Fundus.webp|300]]
 *Left ocular fundus on ophthalmoscopy showing the pale pink optic disc (medial) with emerging central retinal vessels and the yellowish macula lutea with central fovea centralis (lateral) (Snell Fig. 12.44).*
 
 ---
@@ -111,10 +111,10 @@ Six skeletal muscles move the eyeball (**4 recti + 2 obliques**), plus **levator
 
 | Recti Actions (Snell Fig. 12.39) | Oblique Actions (Snell Fig. 12.40) |
 | :---: | :---: |
-| ![[Eye - Extraocular Recti Muscles.png|330]] | ![[Eye - Extraocular Oblique Muscles.png|330]] |
+| ![[Eye - Extraocular Recti Muscles.webp|330]] | ![[Eye - Extraocular Oblique Muscles.webp|330]] |
 | *Anterior, lateral, and superior views of the four rectus muscles.* | *Anterior, lateral, and superior views of the superior (via trochlea) and inferior oblique muscles.* |
 
-![[Eye - Cardinal Positions of Gaze.png|400]]
+![[Eye - Cardinal Positions of Gaze.webp|400]]
 *Cardinal positions of gaze (H-pattern clinical testing) isolating each extraocular muscle's primary vertical or horizontal pull (Snell Fig. 12.42).*
 
 ---

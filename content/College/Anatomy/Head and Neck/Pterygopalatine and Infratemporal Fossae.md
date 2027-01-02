@@ -57,7 +57,7 @@ An irregularly shaped deep space lying **inferior and medial to the zygomatic ar
 
 | Superficial Infratemporal Dissection | Deep Infratemporal Contents (CN V₃ & Maxillary Artery) |
 | :---: | :---: |
-| ![[Infratemporal Fossa - Superficial Dissection.png\|330]] | ![[Infratemporal Fossa - Deep Contents.png\|330]] |
+| ![[Infratemporal Fossa - Superficial Dissection.webp\|330]] | ![[Infratemporal Fossa - Deep Contents.webp\|330]] |
 | *Lateral dissection after removing zygomatic arch and ramus showing temporalis, lateral & medial pterygoids, and maxillary artery (Snell Fig. 12.45).* | *Deep infratemporal fossa exposing CN V₃ divisions (lingual, inferior alveolar, auriculotemporal), chorda tympani, and otic ganglion (Snell Fig. 12.46).* |
 
 ### Complete Contents of the Infratemporal Fossa (High-Yield Viva List!)
@@ -86,7 +86,7 @@ A small, **inverted pyramidal-shaped** space located deep in the lateral head, i
 | **Medial** | **Perpendicular plate of the palatine bone** *(forming posterolateral wall of nasal cavity — pierced by sphenopalatine foramen)* |
 | **Lateral** | **Pterygomaxillary fissure** *(opens laterally into the infratemporal fossa)* |
 
-![[Pterygopalatine Fossa - Maxillary Nerve and Ganglion.png|380]]
+![[Pterygopalatine Fossa - Maxillary Nerve and Ganglion.webp|380]]
 *Lateral view of the pterygopalatine fossa demonstrating CN V₂ entering via foramen rotundum, suspending the pterygopalatine ganglion, and branching to the orbit, nasal cavity, palate, and pharynx (Snell Fig. 12.37).*
 
 ### All 8 Communications of the Pterygopalatine Fossa (Examiner Favorite!)

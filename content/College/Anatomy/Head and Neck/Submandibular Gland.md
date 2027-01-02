@@ -44,7 +44,7 @@ flowchart LR
     SMG -.->|"Rejoin Lingual Nerve"| SLG["Sublingual Gland &<br/>Anterior Lingual Glands"]
 ```
 
-![[Submandibular Gland - Lingual Nerve and Ganglion.png|370]]
+![[Submandibular Gland - Lingual Nerve and Ganglion.webp|370]]
 *Dissection of the submandibular region showing the chorda tympani joining the lingual nerve, the suspended submandibular ganglion on hyoglossus, and the lingual nerve looping around Wharton's duct (Snell Fig. 12.63B / Ch. 12).*
 
 ### Complete Autonomic & Sensory Summary of the Submandibular Ganglion
@@ -66,7 +66,7 @@ flowchart LR
   2. **Deep Part (Smaller):** Wraps around the **posterior free border of the mylohyoid** to lie deep to it on the **hyoglossus muscle** beneath the oral floor mucosa.
 - **Capsule:** Formed by splitting of the **investing layer of the deep cervical fascia** *(superficial lamina attaches to lower border of mandible; deep lamina attaches to mylohyoid line)*.
 
-![[Submandibular Gland - Relations and Coronal Sections.png|380]]
+![[Submandibular Gland - Relations and Coronal Sections.webp|380]]
 *A. Lateral view of submandibular & sublingual glands. B. Coronal section showing superficial and deep parts curving around the mylohyoid. C. Anterior coronal section showing Wharton's duct and sublingual gland (Snell Fig. 12.88).*
 
 ### Key Relations of the Superficial & Deep Parts

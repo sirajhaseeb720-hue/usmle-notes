@@ -43,7 +43,7 @@ The **inguinal canal** is an oblique, slit-like intermuscular passage (~**4 cm**
 | **Key Vessel Relation** | **Inferior epigastric vessels** lie immediately **medial** to the deep ring | Bounded by **medial & lateral crura** (reinforced above by intercrural fibers) |
 | **Spermatic Cord Covering Attached** | Gives off the **internal spermatic fascia** | Gives off the **external spermatic fascia** |
 
-![[Inguinal Canal - Layers and Rings.png|380]]
+![[Inguinal Canal - Layers and Rings.webp|380]]
 *Dissection of the inguinal canal showing external oblique (A), internal oblique (B), transversus abdominis (C), and transversalis fascia forming the deep inguinal ring (Snell Fig. 6.15).*
 
 ---
@@ -103,7 +103,7 @@ Every abdominal wall hernia consists of a **hernial sac** (pouch of parietal per
 
 | Direct vs. Indirect Inguinal Hernia | Umbilical & Paraumbilical Hernias |
 | :---: | :---: |
-| ![[Inguinal Canal - Direct vs Indirect Hernia.png\|320]] | ![[Inguinal Canal - Umbilical and Paraumbilical Hernias.png\|320]] |
+| ![[Inguinal Canal - Direct vs Indirect Hernia.webp\|320]] | ![[Inguinal Canal - Umbilical and Paraumbilical Hernias.webp\|320]] |
 | *A. Indirect inguinal hernia entering deep ring lateral to inferior epigastric vessels. B. Direct hernia bulging medial to vessels (Snell Fig. 6.40).* | *A. Omphalocele (congenital). B. Infantile umbilical hernia. C. Adult paraumbilical hernia. D. Epigastric hernia (Snell Fig. 6.43).* |
 
 | Feature | Indirect (Oblique) Inguinal Hernia | Direct Inguinal Hernia |

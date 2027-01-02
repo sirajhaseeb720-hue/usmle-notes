@@ -40,7 +40,7 @@ publish: true
   - *(Answers the viva question **"porta hepatis histological location"** directly: the connective tissue and triad structures entering at the gross **porta hepatis** divide recursively inside the liver parenchyma and appear histologically as the **portal areas / portal triads** situated at the peripheral corners of each hexagonal hepatic lobule!)*
 - **Reticular Framework:** Delicate **Type III collagen (reticular fibers)** inside the Space of Disse supports radially arranged 1–2 cell thick plates of polygonal **hepatocytes** (large eosinophilic cells, ~25% binucleated, rich in SER, RER, glycogen, peroxisomes, and mitochondria).
 
-![[Histology Hepatobiliary - Hepatic Lobule and Portal Triad.png|380]]
+![[Histology Hepatobiliary - Hepatic Lobule and Portal Triad.webp|380]]
 *Classic hexagonal hepatic lobule centered on the central vein (C) with peripheral portal triads containing portal venule (V), hepatic arteriole (A), and bile ductule (D) (Junqueira Fig. 16–12).*
 
 ### Three Models of Hepatic Organization (Comparison Table)
@@ -96,7 +96,7 @@ flowchart LR
 
 ## 4. Gallbladder Histology & Epithelium (Core Viva!)
 
-![[Histology Hepatobiliary - Gallbladder Mucosa and Epithelium.png|360]]
+![[Histology Hepatobiliary - Gallbladder Mucosa and Epithelium.webp|360]]
 *Gallbladder wall showing deeply folded mucosa (LP), thin fibromuscular layer (M), and adventitia/serosa (A) with tall simple columnar absorptive epithelium (Junqueira Fig. 16–20).*
 
 - **Lining Epithelium:** ==**Tall simple columnar epithelium**== with **abundant apical microvilli**, numerous mitochondria, basolateral **Na⁺/K⁺-ATPase pumps**, and wide intercellular spaces (actively pump Na⁺/Cl⁻ out so water follows passively, concentrating bile 5–10×). **NO goblet cells!**
@@ -115,7 +115,7 @@ flowchart LR
 
 The pancreas is a mixed **exocrine (~98%)** and **endocrine (~2%)** gland enclosed by a thin connective tissue capsule dividing it into lobules.
 
-![[Histology Hepatobiliary - Pancreas Acini and Islets.png|300]]
+![[Histology Hepatobiliary - Pancreas Acini and Islets.webp|300]]
 *Low-power micrograph of the pancreas showing dark-staining exocrine serous acini (A), excretory ducts (D), and pale well-vascularized endocrine Islets of Langerhans (I) (Junqueira Fig. 16–8).*
 
 ### Exocrine Pancreas (Purely Serous Compound Acinar Gland)

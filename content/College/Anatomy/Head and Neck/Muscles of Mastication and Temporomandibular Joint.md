@@ -47,7 +47,7 @@ publish: true
 
 | Muscles of Mastication & TMJ Action Vectors | Deep Dissection: Lateral & Medial Pterygoids |
 | :---: | :---: |
-| ![[Mastication - Muscles and TMJ Mechanics.png\|330]] | ![[Mastication - Infratemporal Fossa and Pterygoids.png\|330]] |
+| ![[Mastication - Muscles and TMJ Mechanics.webp\|330]] | ![[Mastication - Infratemporal Fossa and Pterygoids.webp\|330]] |
 | *TMJ closed vs. open positions and directional action arrows of temporalis, masseter, and pterygoid muscles on the mandible (Snell Fig. 12.11).* | *Infratemporal fossa dissection highlighting the horizontal lateral pterygoid inserting into the TMJ disc/neck and the oblique medial pterygoid (Snell Ch. 12).* |
 
 ---
@@ -70,7 +70,7 @@ publish: true
 
 ## 3. Ligaments & Attachments of the TMJ (Examiner Favorite!)
 
-![[TMJ - Lateral and Medial Ligaments.png|380]]
+![[TMJ - Lateral and Medial Ligaments.webp|380]]
 *Lateral and medial views of the temporomandibular joint illustrating the fibrous capsule, lateral temporomandibular ligament, sphenomandibular ligament, and stylomandibular ligament (Snell Figs. 12.9–12.10).*
 
 | Ligament | Type | Superior Attachment | Inferior Attachment | Key Function & Viva Pearl |

@@ -38,7 +38,7 @@ publish: true
 
 The **liver** is the largest internal organ and gland in the body (**~1.5 kg**), wedge-shaped, reddish-brown, lying mainly in the **right hypochondrium and epigastrium** and extending into the **left hypochondrium** under cover of ribs 7–11.
 
-![[Liver - Surfaces Peritoneal Ligaments and Bare Area.png|380]]
+![[Liver - Surfaces Peritoneal Ligaments and Bare Area.webp|380]]
 *Anterior (diaphragmatic) and posterior/inferior (visceral) surfaces of the liver showing lobes, H-shaped fissures, porta hepatis, peritoneal ligaments, and the bare area (Snell Fig. 7.51).*
 
 - **Two Surfaces:**
@@ -99,7 +99,7 @@ The **main Bare Area of the Liver** is a large **triangular area on the posterio
 
 ## 5. Gallbladder & Extrahepatic Biliary Tree (Labeling, Function & Clinicals)
 
-![[Gallbladder - Extrahepatic Biliary Tree and Relations.png|380]]
+![[Gallbladder - Extrahepatic Biliary Tree and Relations.webp|380]]
 *Parts of the gallbladder (fundus, body, neck), spiral valve of cystic duct, hepatic ducts, common bile duct, and pancreatic duct entering the 2nd part of the duodenum (Snell Fig. 7.55).*
 
 ### Gross Parts & Labeling of Gallbladder

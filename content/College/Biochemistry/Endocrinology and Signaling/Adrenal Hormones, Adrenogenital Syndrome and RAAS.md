@@ -49,7 +49,7 @@ The adrenal gland consists of two functionally distinct endocrine organs: the me
 
 | Glucocorticoid Biosynthesis Pathway (Chatterjea) | Renin–Angiotensin–Aldosterone System (Chatterjea) |
 | :---: | :---: |
-| ![[Biochem - Adrenal Glucocorticoid Synthesis.png\|410]] | ![[Biochem - Renin Angiotensin Aldosterone System.png\|430]] |
+| ![[Biochem - Adrenal Glucocorticoid Synthesis.webp\|410]] | ![[Biochem - Renin Angiotensin Aldosterone System.webp\|430]] |
 | *Sequential hydroxylation of pregnenolone/progesterone at C17, C21, and C11 (requiring NADPH and molecular O2) to synthesize cortisol (Chatterjea Medical Biochemistry, Fig. 33.9, p. 608).* | *Cleavage of hepatic angiotensinogen by renal renin to Angiotensin I and pulmonary ACE conversion to Angiotensin II, stimulating zona glomerulosa aldosterone secretion with negative feedback (Chatterjea Medical Biochemistry, Fig. 33.12, p. 615).* |
 
 ---

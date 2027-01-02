@@ -110,7 +110,7 @@ Unlike pyrimidines (which degrade to water-soluble $\beta$-alanine and $\beta$-a
 - **Final Common Oxidation by ==Xanthine Oxidase== (Molybdenum & FAD flavoprotein):**
   $$\text{Hypoxanthine} \xrightarrow{\text{Xanthine oxidase } (O_2 \rightarrow H_2O_2)} \text{Xanthine} \xrightarrow{\text{Xanthine oxidase } (O_2 \rightarrow H_2O_2)} \text{Uric Acid}$$
 
-![[Biochem - Purine Catabolism Uric Acid.png|420]]
+![[Biochem - Purine Catabolism Uric Acid.webp|420]]
 *Figure 1: Catabolism of purine nucleosides (adenosine and guanosine) to uric acid via xanthine oxidase. Source: Chatterjea Medical Biochemistry, Fig. 15.5 (p. 253).*
 
 - **Normal Serum Uric Acid:**
@@ -231,7 +231,7 @@ Melanin is a complex heteropolymer synthesized from **L-tyrosine** inside specia
    - **Eumelanin (Black–Brown, insoluble, sulfur-free):** Dopaquinone spontaneously cyclizes $\rightarrow$ leucodopachrome $\rightarrow$ **dopachrome** (red) $\rightarrow$ **5,6-dihydroxyindole** $\rightarrow$ indole-5,6-quinone $\rightarrow$ polymerizes to **eumelanin**.
    - **Pheomelanin (Yellow–Red, sulfur-containing) & Trichochromes:** Dopaquinone reacts with **cysteine / glutathione** $\rightarrow$ cysteinyldopa $\rightarrow$ benzothiazine intermediates $\rightarrow$ **pheomelanin** (abundant in red hair).
 
-![[Biochem - Melanin Synthesis.png|420]]
+![[Biochem - Melanin Synthesis.webp|420]]
 *Figure 2: Biosynthetic pathways of eumelanins (non-sulfur) and pheomelanins/trichochromes (sulfur-containing) from tyrosine via copper-dependent tyrosinase. Source: Chatterjea Medical Biochemistry, Fig. 27.8 (p. 518).*
 
 ---

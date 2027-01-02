@@ -109,7 +109,7 @@ Saliva is secreted mainly by three paired major glands — **parotid** (purely s
 
 ### Mechanism of HCl Formation in Parietal Cells (High-Yield Viva!)
 
-![[Biochem - Parietal Cell HCl Secretion.png|360]]
+![[Biochem - Parietal Cell HCl Secretion.webp|360]]
 *Cellular mechanism of HCl secretion by gastric parietal cells showing intracellular carbonic anhydrase, apical $H^+/K^+$-ATPase proton pump, basolateral $Cl^-/HCO_3^-$ exchanger, and apical $Cl^-$ secretion (Guyton Fig. 65-6).*
 
 #### Step-by-Step Parietal Cell HCl Synthesis
@@ -121,7 +121,7 @@ Saliva is secreted mainly by three paired major glands — **parotid** (purely s
 
 ### Regulation of Acid Secretion & The Proton Pump
 
-![[Biochem - Gastric Acid Regulation and Proton Pump.png|460]]
+![[Biochem - Gastric Acid Regulation and Proton Pump.webp|460]]
 *Neurocrine (ACh/$M_3$), endocrine (Gastrin/$CCK_B$), and paracrine (Histamine/$H_2$) stimulation of parietal cell $H^+/K^+$-ATPase, inhibitory pathways (Somatostatin, Prostaglandins), and drug targets (First Aid 2025, p. 405).*
 
 | Pathway | Ligand & Source | Parietal Cell Receptor | Second Messenger | Effect on $H^+/K^+$-ATPase |

@@ -56,7 +56,7 @@ publish: true
 
 | Anterior & Lateral Views (Vessels, Parathyroids & Capsules) | C6 Cross-Section (Complete Fascial & Visceral Relations) |
 | :---: | :---: |
-| ![[Thyroid Gland - Anatomy and Vascular Supply.png\|360]] | ![[Neck - Deep Cervical Fascia Cross Section.png\|340]] |
+| ![[Thyroid Gland - Anatomy and Vascular Supply.webp\|360]] | ![[Neck - Deep Cervical Fascia Cross Section.webp\|340]] |
 | *Structure, capsules, parathyroid glands, levator glandulae thyroideae, pyramidal lobe, and arterial/venous supply of the thyroid gland (Snell Fig. 12.112).* | *Cross-section at C6 showing thyroid lobes, isthmus, trachea, esophagus, RLN in tracheoesophageal groove, strap muscles, and carotid sheath (Snell Fig. 12.47).* |
 
 ---
@@ -126,7 +126,7 @@ publish: true
 
 ## 7. Embryology & Clinical Correlations
 
-![[Thyroid Gland - Development and Thyroglossal Duct.png|360]]
+![[Thyroid Gland - Development and Thyroglossal Duct.webp|360]]
 *Embryologic descent of the thyroid gland from the foramen cecum of the tongue along the thyroglossal duct, passing close to the hyoid bone to its final pretracheal position (Snell Fig. 12.113).*
 
 - **Goiter & Tracheal Compression:** Any abnormal thyroid enlargement (e.g., iodine deficiency, Graves disease). Because the lobes wrap tightly around the trachea, enlargement can deviate or compress the trachea (**scabbard trachea**).

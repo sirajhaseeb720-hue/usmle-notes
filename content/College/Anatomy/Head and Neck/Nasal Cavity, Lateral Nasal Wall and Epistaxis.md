@@ -52,7 +52,7 @@ The lateral wall features three curved bony projections—the **superior, middle
 - **Superior & Middle Conchae:** Parts of the **ethmoid bone**.
 - **Inferior Nasal Concha:** A **separate, independent bone** (largest concha).
 
-![[Nose - Lateral Nasal Wall and Meati.png|520]]
+![[Nose - Lateral Nasal Wall and Meati.webp|520]]
 *A. Intact lateral wall of right nasal cavity showing the three conchae, meati, vestibule, atrium, and sphenoethmoidal recess. B. Conchae partially cut away to reveal the bulla ethmoidalis, hiatus semilunaris, infundibulum, and exact openings of all paranasal sinuses and the nasolacrimal duct (Snell Fig. 12.95).*
 
 | Space / Recess | Location on Lateral Wall | Key Anatomical Features | Exact Structures Draining Into It |
@@ -87,7 +87,7 @@ flowchart LR
 
 Nasal innervation is cleanly divided into **Special Sensory (Olfaction)**, **General Sensory (CN V₁ vs. CN V₂)**, and **Autonomic (Secretomotor & Vasomotor)**.
 
-![[Nose - Nerve Supply Lateral Wall and Septum.png|520]]
+![[Nose - Nerve Supply Lateral Wall and Septum.webp|520]]
 *Sensory innervation of the nasal mucosa on the lateral wall (A) and nasal septum (B), showing the diagonal division between anterosuperior CN V₁ (anterior ethmoidal nerve) and posteroinferior CN V₂ (sphenopalatine/nasopalatine and palatine branches), with CN I confined to the upper olfactory area (Snell Fig. 12.96).*
 
 | Modality | Region Supplied | Exact Nerve(s) & Origin | Pathway / Key Details |
@@ -104,7 +104,7 @@ Nasal innervation is cleanly divided into **Special Sensory (Olfaction)**, **Gen
 
 The nasal cavity is richly vascularized by branches of **both the Internal Carotid Artery (via ophthalmic artery)** and the **External Carotid Artery (via maxillary and facial arteries)**—making it a classic **ICA–ECA anastomotic site**.
 
-![[Nose - Blood Supply and Kiesselbach Plexus.png|520]]
+![[Nose - Blood Supply and Kiesselbach Plexus.webp|520]]
 *Arterial supply of the lateral nasal wall (A) and nasal septum (B), highlighting the rich anastomosis of **Kiesselbach's plexus (Little's area)** on the anteroinferior septum (Snell Fig. 12.97).*
 
 ### A. Little's Area & Kiesselbach's Plexus (Anteroinferior Nasal Septum)

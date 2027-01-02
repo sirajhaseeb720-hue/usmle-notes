@@ -67,7 +67,7 @@ Strictly speaking, the **basal ganglia** are deep subcortical **CNS nuclei** (te
   - **Acetylcholine (ACh) & Serotonin:** Intrinsic **cholinergic interneurons** within the putamen/striatum balance dopamine; ascending brainstem striatal fibers release inhibitory **serotonin**.
   - *Globus Pallidus Efferents (Pallidofugal — Snell p. 342):* **Ansa lenticularis** (to thalamus), **fasciculus lenticularis** (to subthalamus), **pallidotegmental**, and **pallidosubthalamic** fibers.
 
-![[CNS - Basal Nuclei Neurotransmitters.png|360]]
+![[CNS - Basal Nuclei Neurotransmitters.webp|360]]
 *Basal nuclei afferent and efferent pathways with their specific neurotransmitters (glutamate, GABA, dopamine, acetylcholine, substance P, serotonin) (Snell's Clinical Neuroanatomy Fig. 10-4).*
 
 ### Classic Basal Ganglia Lesions
@@ -148,7 +148,7 @@ flowchart TD
 - **Physiological Significance:** Delivers minuscule picogram quantities of hypothalamic hormones directly to the anterior pituitary at **high local concentration** without being diluted in the general systemic circulation.
 - **Contrast with Posterior Pituitary (Neurohypophysis):** Supplied by the **inferior hypophyseal artery** (no portal link to hypothalamus for hormone delivery); receives **ADH (vasopressin)** and **oxytocin** directly down **axons** of the **hypothalamohypophyseal tract** from the **supraoptic** and **paraventricular nuclei**.
 
-![[CNS - Hypophyseal Portal System.png|400]]
+![[CNS - Hypophyseal Portal System.webp|400]]
 *Comparison of the direct neural hypothalamohypophyseal tract to the posterior pituitary (A) and the vascular hypophyseal portal system linking the superior hypophyseal artery, median eminence capillary plexus, portal veins, and anterior pituitary sinusoids (B) (Snell's Clinical Neuroanatomy Fig. 13-7).*
 
 ---

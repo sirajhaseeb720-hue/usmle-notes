@@ -60,7 +60,7 @@ publish: true
 
 | Three Cerebellar Peduncles | Cerebellar Cortical Functional Circuit |
 | :---: | :---: |
-| ![[CNS - Cerebellar Peduncles.png\|340]] | ![[CNS - Cerebellar Cortical Circuit.png\|340]] |
+| ![[CNS - Cerebellar Peduncles.webp\|340]] | ![[CNS - Cerebellar Cortical Circuit.webp\|340]] |
 | *Superior, middle, and inferior cerebellar peduncles linking the cerebellum to midbrain, pons, and medulla (Snell's Clinical Neuroanatomy Fig. 6-9).* | *Functional circuit showing mossy & climbing fiber afferents, granule/Purkinje/interneuron processing, and deep nuclear outflow (Snell's Clinical Neuroanatomy Fig. 6-8).* |
 
 ---
