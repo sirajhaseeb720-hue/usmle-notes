@@ -54,7 +54,10 @@ publish: true
 ## 2. Glomerular Filtration Barrier, GBM & Podocytes (Core Viva!)
 
 ![[GU Histo - Glomerular Filtration Barrier TEM.webp|420]]
-*Transmission electron micrographs of the glomerular filtration barrier showing podocyte cell bodies (PC), interdigitating pedicels (P), filtration slits (FS) bridged by slit diaphragms (SD), thick fused glomerular basement membrane (BM), and fenestrated capillary endothelium (E, F) (Junqueira Fig. 19–6).*
+*Transmission electron micrographs of the glomerular filtration barrier showing podocyte cell bodies (PC), interdigitating pedicels (P), filtration slits (FS) bridged by slit diaphragms (SD), thick fused glomerular basement membrane (BM), and fenestrated capillary endothelium (E, F) (Junqueira Fig. 19–6a–b).*
+
+![[GU Histo - Glomerular Filtration Barrier Diagram.webp|420]]
+*Schematic of the three-layer glomerular filtration barrier—fenestrated capillary endothelium, glomerular basement membrane (GBM), and filtration slit diaphragms between podocyte pedicels—illustrating selective filtration vs. retention of blood cells and large proteins (Junqueira Fig. 19–6c).*
 
 ### Three Layers of the Glomerular Filtration Barrier (Blood → Urinary Space)
 
@@ -74,6 +77,10 @@ publish: true
 ## 3. Juxtaglomerular Apparatus (JGA) & Renal Tubules (H&E Identification)
 
 ### Juxtaglomerular Apparatus (at Vascular Pole)
+
+![[GU Histo - Juxtaglomerular Apparatus Diagram.webp|440]]
+*Renal corpuscle and juxtaglomerular apparatus (JGA) at the vascular pole showing the afferent and efferent arterioles, renin-secreting juxtaglomerular (JG) cells, macula densa of the distal tubule, and intervening extraglomerular mesangial (Lacis) cells (Junqueira Fig. 19–5a).*
+
 1. **Macula Densa:** Tall, densely packed columnar cells in the wall of the **distal straight/convoluted tubule** contacting the vascular pole → **chemoreceptor/osmoreceptor** sensing tubular **NaCl** concentration (tubuloglomerular feedback).
 2. **Juxtaglomerular (JG / Granular) Cells:** Modified epithelioid smooth muscle cells in the tunica media of the **afferent arteriole** → mechanoreceptors that synthesize and secrete **renin** in response to low renal perfusion pressure or sympathetic stimulation.
 3. **Extraglomerular Mesangial (Lacis / Polkissen) Cells:** Wedge of cells between macula densa and arterioles transmitting signals between them.
