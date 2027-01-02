@@ -111,10 +111,16 @@ flowchart LR
   - **Anterior:** **Primitive urogenital sinus** (endodermal).
   - *Tip of urorectal septum* fuses with cloacal membrane to form the **perineal body**!
 
+![[GU Embryo - Cloacal Division into Urogenital Sinus.webp|480]]
+*Partitioning of the cloaca by the urorectal septum into the anterior primitive urogenital sinus and posterior anorectal canal at 5 weeks (A), 7 weeks (B), and 8 weeks (C), with formation of the perineal body and separate ureteric entry (Langman Fig. 16.12).*
+
 ### Three Parts of the Primitive Urogenital Sinus (Endoderm)
 1. **Upper / Vesical Part (Largest):** Forms the ==**urinary bladder**==. Initially continuous at its apex with the **allantois**, whose intraembryonic lumen obliterates into a fibrous cord — the **urachus** → adult ==**median umbilical ligament**==!
 2. **Middle / Pelvic Part (Narrow):** Forms the **prostatic & membranous urethra** (in males) and the **entire urethra** + lower vagina (in females).
 3. **Lower / Phallic Part:** Flattened side-to-side; forms the **spongy (penile) urethra** (males) and **vestibule of vagina** (females).
+
+![[GU Embryo - Urogenital Sinus Differentiation.webp|460]]
+*Differentiation of the urogenital sinus into the urinary bladder, pelvic part, and definitive urogenital sinus (A), and male derivatives including the urachus, prostate gland, prostatic/membranous urethra, and penile urethra (B) (Langman Fig. 16.13).*
 
 ### Origin of the Trigone of the Urinary Bladder (Classic Examiner Question!)
 
