@@ -7,6 +7,9 @@ aliases:
   - Internal Capsule
   - Hippocampus and Fornix
   - Amnesia Global Aphasia Alexia Agraphia
+  - Limbic System
+  - Neuroplasticity
+  - Kluver-Bucy Syndrome
 date: 2027-01-01
 tags:
   - college
@@ -15,6 +18,7 @@ tags:
   - anatomy/limbic-system
   - viva
 sources:
+  - CNS  ANS Module - AY2025.pdf
   - Important Viva Questions (2nd Year MBBS — Anatomy: Neuroanatomy)
   - Snell's Clinical Neuroanatomy (Ch. 7, pp. 277–306; Ch. 8, pp. 307–326; Ch. 9, pp. 327–337)
   - Snell's Clinical Anatomy by Regions (Ch. 12, pp. 1561–1563)
@@ -22,17 +26,19 @@ sources:
   - First Aid 2025 (Neurology, pp. 529, 547, 736–737)
 connections:
   - "prerequisite | Basal Ganglia and Diencephalon | Internal capsule separates caudate/thalamus from lentiform; Papez circuit"
+  - "related | Cerebral Hemispheres, Functional Cortical Areas and Cortical Lesions | Complete sulci, gyri, Brodmann areas, and focal cortical lesion syndromes"
   - "related | Histology of Cerebrum and Cerebellum | Six-layered neocortex vs three-layered hippocampal allocortex"
   - "related | Blood Supply of the Brain | MCA strokes cause global aphasia; PCA strokes spare macular visual cortex"
   - "related | Ventricles, CSF Circulation and Hydrocephalus | Hippocampus forms floor of inferior horn; corpus callosum roofs lateral ventricle"
   - "related | Spinal Cord, Cauda Equina and Tracts | Corticospinal tract descends through posterior limb of internal capsule"
   - "disease | Global Aphasia | Dominant MCA lesion damaging both Broca and Wernicke areas"
+  - "disease | Kluver-Bucy Syndrome | Bilateral amygdala destruction causing placidity, hyperorality, and hypersexuality"
 publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers the **visual cortex and calcarine sulcus**, **cerebral white matter fibers (association, commissural, projection)**, **corpus callosum fiber types and parts**, **internal capsule parts and fiber types**, **hippocampus parts and relations**, **fornix role**, and **key cortical clinical syndromes (amnesia, global aphasia, alexia & agraphia)**.
-> The **primary visual cortex (area 17)** lines the banks of the **calcarine sulcus**; the **corpus callosum** carries **commissural** fibers while the **internal capsule** carries **projection** fibers; the **hippocampus** sits in the floor of the **inferior horn of the lateral ventricle** projecting via the **fornix**; and **alexia with agraphia** localizes to the dominant **angular gyrus (area 39)**.
+> Covers the **visual cortex and calcarine sulcus**, **cerebral white matter fibers (association, commissural, projection)**, **corpus callosum**, **internal capsule**, **concept of neuroplasticity**, **complete limbic system components, hippocampus, fornix & Papez circuit**, and **clinical syndromes (amnesia, Klüver–Bucy syndrome, global aphasia, alexia & agraphia)** (*CNS & ANS Module Block F — for full sulci, gyri, Brodmann areas & focal cortical lesions, see [[Cerebral Hemispheres, Functional Cortical Areas and Cortical Lesions]]*).
+> The **corpus callosum** carries **commissural** fibers while the **internal capsule** carries **projection** fibers; **neuroplasticity** enables cortical/synaptic reorganization after learning or injury; the **limbic system** integrates memory and emotion via the **Papez circuit** (hippocampus → fornix → mammillary bodies → anterior thalamus → cingulate gyrus); and bilateral **amygdala** destruction produces **Klüver–Bucy syndrome**.
 
 ---
 
@@ -95,9 +101,28 @@ Cerebral white matter consists of myelinated axons grouped into **three function
 > [!warning] High-Yield Clinical Viva: Internal Capsule Stroke
 > Because fibers are tightly packed, a tiny **lacunar infarct or hypertensive hemorrhage** (Charcot-Bouchard aneurysm of lenticulostriate arteries) in the **genu & posterior limb** causes dense **contralateral pure motor hemiplegia** affecting face, arm, and leg equally (and contralateral hemianesthesia if superior thalamic radiation is involved).
 
+### Concept of Neuroplasticity (White Matter & Cortical Reorganization)
+- ==**Definition:**== The lifelong structural and functional capacity of the central nervous system to **reorganize synaptic connections, dendritic arborization, axonal pathways, and functional cortical maps** in response to learning, experience, sensory deprivation, or neurological injury.
+- **Core Cellular & Network Mechanisms:**
+  1. **Synaptic Plasticity (LTP & LTD):** Activity-dependent strengthening (**long-term potentiation**, NMDA/AMPA receptor recruitment) or weakening (**long-term depression**) of synaptic efficacy — the cellular basis of learning and memory.
+  2. **Unmasking of Silent / Latent Synapses:** Rapid activation of pre-existing, previously inhibited horizontal intracortical connections when dominant inputs are lost.
+  3. **Axonal / Collateral Sprouting & Dendritic Remodeling:** Surviving intact axons sprout new terminals and form new dendritic spines (**synaptogenesis**) to reinnervate denervated target neurons.
+  4. **Cortical Remapping & Cross-Modal / Contralateral Recruitment:** Adjacent undamaged cortical areas (or homologous contralateral cortex via commissural fibers) expand to assume lost motor, sensory, or language functions (e.g., functional motor recovery during intensive post-stroke neurorehabilitation; expanded somatosensory finger representation in Braille readers/musicians).
+- **Developmental Window:** Neuroplasticity is **greatest during infancy and childhood** (explaining why young children recover language after dominant-hemisphere injury far better than adults), but remains active throughout adulthood with repetitive, task-specific practice.
+
 ---
 
-## 5. Hippocampus (Parts & Relations) & Fornix
+## 5. Limbic System Components, Hippocampus & Fornix
+
+### Complete Anatomical Components of the Limbic System (Snell Ch. 9, pp. 329–333)
+The word *limbic* means "border" — denoting the ring of cortical and subcortical structures encircling the upper brainstem and corpus callosum that govern **emotion, drive/motivation, visceral expression, and recent memory consolidation**:
+
+| Component Group | Specific Anatomical Structures | Primary Role |
+| :--- | :--- | :--- |
+| **Limbic Lobe Gyri** *(Cortical Rim)* | - **Subcallosal gyrus** *(paraolfactory area)*<br/>- **Cingulate gyrus** *(arches above corpus callosum)*<br/>- **Parahippocampal gyrus** *(medial temporal lobe, including **uncus** & entorhinal cortex)* | Emotional appraisal, behavioral drive, and multimodal cortical gateway to hippocampus |
+| **Hippocampal Formation** | - **Hippocampus proper** *(Cornu Ammonis, CA1–CA4 — 3-layered allocortex)*<br/>- **Dentate gyrus** *(notched 3-layered granular band between fimbria & parahippocampal gyrus; continues over corpus callosum as vestigial **indusium griseum** & longitudinal striae)*<br/>- **Subiculum** *(transitional cortex to parahippocampal gyrus)* *(Note: Snell p. 329 groups hippocampus, dentate gyrus, & parahippocampal gyrus as the hippocampal formation)* | **Converting short-term (recent) memory into long-term declarative memory** & spatial navigation |
+| **Subcortical Limbic Nuclei** | - ==**Amygdaloid nucleus (Amygdala)**== *(almond-shaped basolateral + corticomedial nuclei anterosuperior to inferior horn tip, fused with tail of caudate)*<br/>- **Septal nuclei** *(midline near anterior commissure)*<br/>- **Mammillary bodies** *(posterior hypothalamus)*<br/>- **Anterior thalamic nucleus** | - **Amygdala:** **Fear, anger, anxiety**, emotional tagging of memories, & autonomic/sexual drive<br/>- **Septal nuclei:** Pleasure/reward & cholinergic input to hippocampus<br/>- **Mammillary bodies & Anterior thalamus:** Key memory relays in Papez circuit |
+| **Connecting Tracts (Pathways)** | - **Alveus** → **Fimbria** → ==**Fornix**==<br/>- ==**Mammillothalamic tract (of Vicq d'Azyr)**== *(mammillary body → anterior thalamus)*<br/>- ==**Stria terminalis**== *(main C-shaped efferent tract of **amygdala**, arching along caudate tail in floor of lateral ventricle → hypothalamus & septal nuclei)*<br/>- **Cingulum** *(cingulate → parahippocampal/entorhinal cortex)* & **Anterior commissure** *(links bilateral temporal/amygdaloid & olfactory areas)* | Bidirectional integration of cortical emotion, memory circuits, and **hypothalamic autonomic/endocrine outflow** *(Snell emphasizes the **hypothalamus** as the major output pathway of the limbic system!)* |
 
 ### Hippocampus (Sea Horse / Ram's Horn)
 - **Location & Cortex Type:** A curved, C-shaped elevation of **3-layered allocortex (archicortex)** in the **medial temporal lobe**, bulging into the **floor of the inferior (temporal) horn of the lateral ventricle**.
@@ -132,11 +157,15 @@ flowchart LR
 
 ---
 
-## 6. Clinical Correlations: Amnesia, Global Aphasia, Alexia & Agraphia
+## 6. Clinical Correlations: Amnesia, Klüver–Bucy Syndrome, Aphasia & Alexia
+
+> [!note] Related Cortical Lesions Note
+> For complete cerebral lobes, sulci/gyri, Brodmann functional maps, and focal frontal/parietal/temporal/occipital cortical lesion syndromes (Broca's, Wernicke's, conduction aphasia, hemineglect, Gerstmann syndrome), see [[Cerebral Hemispheres, Functional Cortical Areas and Cortical Lesions]].
 
 | Clinical Syndrome | Definition & Presentation | Exact Anatomical Structure / Gyrus Affected |
 | :--- | :--- | :--- |
 | **Amnesia** | Loss of declarative memory:<br/>- **Anterograde amnesia:** Inability to form **new** long-term memories (immediate recall & old memories intact)<br/>- **Retrograde amnesia:** Loss of memories formed **prior** to injury | - **Bilateral hippocampus / medial temporal lobe** (classic severe anterograde amnesia: Alzheimer's, HSV-1 encephalitis, PCA ischemia, surgery)<br/>- **Mammillary bodies & dorsomedial thalamus** (**Wernicke-Korsakoff syndrome**, vitamin B₁ deficiency — amnesia + confabulation) |
+| ==**Klüver–Bucy Syndrome**== | Classic limbic behavioral pentad:<br/>1. ==**Placidity / docility**== (loss of fear, anger, and aggression — "taming effect")<br/>2. ==**Hypermetamorphosis**== (compulsive urge to visually/manually explore every object)<br/>3. ==**Hyperorality**== (putting objects in the mouth; hyperphagia)<br/>4. ==**Hypersexuality**== (disinhibited, indiscriminate sexual behavior)<br/>5. ==**Visual agnosia ("psychic blindness")**== (sees objects clearly but fails to recognize their meaning) | **Bilateral anterior temporal lobe destruction**, specifically ==**bilateral amygdaloid nuclei (amygdala)**== *(classic causes in humans: **HSV-1 encephalitis**, bilateral temporal lobectomy, frontotemporal dementia/Pick's disease, head trauma — Snell pp. 334–335)* |
 | **Global Aphasia** | **Most severe aphasia:** loss of **BOTH speech production (non-fluent)** and **language comprehension (impaired)**, plus **impaired repetition**, reading, and writing | **Large dominant (left) MCA territory infarct** destroying **BOTH Broca's area** (inferior frontal gyrus, areas 44 & 45), **Wernicke's area** (posterior superior temporal gyrus, area 22), and the **arcuate fasciculus** *(almost always accompanied by right hemiplegia)* |
 | ==**Alexia WITH Agraphia**== | Inability to **read (alexia)** AND inability to **write (agraphia)** (spoken speech & comprehension remain relatively preserved) | ==**Angular gyrus (Brodmann area 39)**== in the **inferior parietal lobule** of the **dominant (usually left) hemisphere** *(also causes Gerstmann syndrome: agraphia, acalculia, finger agnosia, left-right disorientation)* |
 | **Alexia WITHOUT Agraphia** *(Pure Word Blindness)* | Patient can **write normally**, but **cannot read** what they just wrote! | **Left PCA stroke** damaging BOTH the **left primary visual cortex** AND the **splenium of the corpus callosum** *(right visual field is blind; left visual field hits right visual cortex, which cannot cross the damaged splenium to reach the intact left angular gyrus!)* |
@@ -153,9 +182,13 @@ flowchart LR
 >    - **Internal capsule:** **Projection fibers** (ascending thalamocortical & descending corticospinal/corticobulbar).
 > 3. **Which fibers pass through the genu and posterior limb of the internal capsule?**
 >    **Genu:** **Corticobulbar** fibers. **Posterior limb:** **Corticospinal** tract (anterior 2/3) and **superior thalamic (somatosensory) radiation**.
-> 4. **Where is the hippocampus located, what are its main ventricular relations, and what is the role of the fornix?**
+> 4. **Enumerate the anatomical components and connecting tracts of the limbic system.**
+>    **Components:** Subcallosal, cingulate, and parahippocampal gyri; hippocampal formation (hippocampus, dentate gyrus, subiculum); amygdaloid nucleus; septal nuclei; mammillary bodies; and anterior thalamic nucleus. **Tracts:** Alveus, fimbria, fornix, mammillothalamic tract, stria terminalis, cingulum, and anterior commissure.
+> 5. **Where is the hippocampus located, what are its main ventricular relations, and what is the role of the fornix?**
 >    The hippocampus lies in the medial temporal lobe forming the **floor of the inferior horn of the lateral ventricle** (choroid plexus & caudate tail above; amygdala anteriorly; parahippocampal gyrus inferiorly). The **fornix** is its **main efferent pathway**, carrying memory signals to the **mammillary bodies** in the Papez circuit.
-> 5. **Which specific gyrus is damaged in alexia with agraphia?**
+> 6. **What causes Klüver–Bucy syndrome, and what are its cardinal features?**
+>    **Bilateral anterior temporal lobe / amygdala destruction** (e.g., HSV-1 encephalitis) → **placidity (loss of fear/anger), hypermetamorphosis, hyperorality, hypersexuality, and visual agnosia (psychic blindness)**.
+> 7. **Which specific gyrus is damaged in alexia with agraphia?**
 >    The **angular gyrus (Brodmann area 39)** in the **inferior parietal lobule of the dominant (left) hemisphere**.
-> 6. **What causes global aphasia?**
+> 8. **What causes global aphasia?**
 >    Extensive damage to **both Broca's area (inferior frontal gyrus) and Wernicke's area (superior temporal gyrus)** — typically due to occlusion of the **left middle cerebral artery (MCA)** stem.
