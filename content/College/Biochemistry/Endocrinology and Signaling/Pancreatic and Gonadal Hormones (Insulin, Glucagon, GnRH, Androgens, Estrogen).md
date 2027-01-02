@@ -14,8 +14,9 @@ tags:
   - viva
 sources:
   - Important Viva Questions (2nd Year MBBS — Biochemistry: Endocrinology & Signaling)
-  - Harper's Biochemistry (Ch. 41–42, pp. 443–445, 449–450, 463–464)
-  - Chatterjea Medical Biochemistry (Ch. 33, pp. 587–588, 600–606, 618–624)
+  - Genitourinary-I AY2025.pdf (Block 1–2 — Gonadotropic Hormones, Androgens, Ovarian Hormones)
+  - Harper's Biochemistry (Ch. 41–42, pp. 441–445, 449–450, 453–454, 463–464)
+  - Chatterjea Medical Biochemistry (Ch. 33, pp. 587–588, 600–606, 617–624)
   - Guyton Medical Physiology (Ch. 79, 81–82, pp. 931–945, 974–994)
   - First Aid 2025 (Endocrine & Reproductive Physiology, pp. 359–361, 665–668)
 connections:
@@ -29,8 +30,8 @@ publish: true
 ---
 
 > [!abstract] Study Guide Scope & Viva Snapshot
-> Covers **Insulin** (preproinsulin → proinsulin → insulin + **C-peptide** synthesis, glucose-triggered $\beta$-cell secretion, **RTK / PI3K–Akt & Ras–MAPK** mechanism, exact roles in **glucose, lipid, protein & $\text{K}^+$ metabolism**), **Glucagon** ($\alpha$-cells, $\text{G}_s$–cAMP liver actions in fasting, **Insulin vs. Glucagon** comparison), **Diabetogenic (counter-regulatory) hormones**, **Gonadotropic hormones** (pulsatile **GnRH**, **FSH & LH** glycoprotein structure, cAMP mechanism & male/female actions), **Androgens & Testosterone** (Leydig synthesis, **female androgen sources**, direct testosterone vs. **5-$\alpha$-reductase → DHT** vs. **aromatase → estradiol**), and **Ovarian Hormones** (**Estrogen** $E_2/E_1/E_3$, 2-cell 2-gonadotropin model, nuclear ER mechanism & functions, plus **Progesterone** summary).
-> **Core Viva Takeaway:** ==Insulin== is the sole **anabolic, hypoglycemic** hormone (cleaved from proinsulin with equimolar ==C-peptide==; recruits ==GLUT4==), whereas ==Glucagon== acts primarily on the **liver** via **cAMP** to defend fasting glycemia; ==FSH & LH== share a common ==$\alpha$-subunit== with TSH/hCG; ==Testosterone== requires ==5-$\alpha$-reductase== (→ **DHT**) for prostate/external genitalia and ==aromatase== (→ **estradiol**) for bone closure and ovarian estrogen production.
+> Covers **Insulin** (preproinsulin → proinsulin → insulin + **C-peptide** synthesis, glucose-triggered $\beta$-cell secretion, **RTK / PI3K–Akt & Ras–MAPK** mechanism, exact roles in **glucose, lipid, protein & $\text{K}^+$ metabolism**), **Glucagon** ($\alpha$-cells, $\text{G}_s$–cAMP liver actions in fasting, **Insulin vs. Glucagon** comparison), **Diabetogenic (counter-regulatory) hormones**, **Gonadotropic hormones** (pulsatile **GnRH**, **FSH & LH** formation, storage, unbound plasma transport, sialic-acid half-life, release, cAMP mechanism & male/female actions), **Androgens & Testosterone** ($C_{19}$ androstane structure, Leydig & female synthesis, step-by-step **nuclear AR genomic mechanism**, direct testosterone vs. **5-$\alpha$-reductase → DHT** vs. **aromatase → estradiol**, and hepatic catabolism to **urinary 17-ketosteroids**), and **Ovarian Hormones** (**Estrogen** $E_2/E_1/E_3$ & **Progesterone** $C_{21}$ synthesis, **SHBG/albumin/CBG plasma transport**, nuclear ER/PR mechanisms, metabolic roles including **natriuresis**, and catabolism to **estriol / urinary pregnanediol glucuronide**).
+> **Core Viva Takeaway:** ==Insulin== is the sole **anabolic, hypoglycemic** hormone (cleaved from proinsulin with equimolar ==C-peptide==; recruits ==GLUT4==), whereas ==Glucagon== acts primarily on the **liver** via **cAMP** to defend fasting glycemia; ==FSH & LH== share a common ==$\alpha$-subunit== with TSH/hCG and circulate unbound (**FSH $t_{1/2}$ 3–4 h > LH 20–30 min** due to higher sialic acid); ==Testosterone== ($C_{19}$, excreted as **17-ketosteroids**) requires ==5-$\alpha$-reductase== (→ **DHT**) for prostate/external genitalia and ==aromatase== (→ **estradiol**) for bone closure; ==Progesterone== ($C_{21}$, bound ~80% albumin / ~18–20% CBG, excreted as **pregnanediol glucuronide**) opposes aldosterone to promote **natriuresis**.
 
 ---
 
@@ -121,11 +122,18 @@ All hormones that **oppose insulin** and **elevate blood glucose** are termed **
   - ==Tonic pulsatile secretion== (every 60–90 min; faster pulses favor **LH**, slower pulses favor **FSH**) is **mandatory** to stimulate gonadotropin secretion (physiological puberty & fertility).
   - ==Continuous (non-pulsatile) administration== of GnRH agonists (e.g., **leuprolide**) causes GnRH receptor **desensitization & downregulation** → suppresses LH/FSH & sex steroids (used clinically in prostate cancer, endometriosis, precocious puberty!).
 
-### B. FSH & LH: Structure, Mechanism & Male/Female Functions
-- **Structure:** Anterior pituitary ==glycoprotein $\alpha\beta$ heterodimers== (~16% carbohydrate):
-  - **Identical $\alpha$-subunit:** Shared by ==TSH, FSH, LH, and hCG==!
+### B. FSH & LH: Formation, Storage, Transport, Release, Mechanism & Actions
+- **Structure:** Anterior pituitary ==glycoprotein $\alpha\beta$ heterodimers== (~16% carbohydrate: hexoses, hexosamines, and terminal **sialic acid**):
+  - **Identical $\alpha$-subunit (92 AA):** Shared by ==TSH, FSH, LH, and hCG==!
   - **Unique $\beta$-subunit:** Confers **biological and receptor specificity** (FSH-$\beta$ = 118 AA; LH-$\beta$ = 112 AA).
-- **Mechanism of Action:** Both bind ==$\text{G}_s$-coupled GPCRs → ↑ adenylyl cyclase → ↑ cAMP → PKA== on gonadal target cells.
+- **Formation, Storage, Release & Plasma Transport (GU-I Core LOs ★):**
+  1. **Formation (RER → Golgi):** The $\alpha$- and $\beta$-subunits are translated from **separate genes/mRNAs** on the **rough ER (RER)** of anterior pituitary **gonadotrophs**, fold with intrachain disulfide bonds, assemble non-covalently into $\alpha\beta$ heterodimers, and undergo **N-linked glycosylation & terminal sialylation** in the **Golgi apparatus** *(essential for full biological activity and plasma stability)*.
+  2. **Storage:** Packaged and stored inside **membrane-bound secretory granules** within anterior pituitary **gonadotrophs** (basophilic cells), allowing an immediate surge upon stimulation.
+  3. **Release:** **Pulsatile hypothalamic GnRH** binds gonadotroph $\text{G}_q$-GPCRs → PLC-$\beta$ → **$\text{IP}_3$/$\text{Ca}^{2+}$** and DAG/PKC → triggers **$\text{Ca}^{2+}$-dependent exocytosis** of FSH/LH granules into hypophyseal portal sinusoids *(high-frequency GnRH pulses favor **LH**; low-frequency pulses favor **FSH**)*.
+  4. **Transport & Plasma Half-Life:** Because FSH and LH are **water-soluble glycoproteins**, they **circulate unbound (free)** in plasma (requiring no transport carrier protein).
+     - ==FSH plasma $t_{1/2} \approx 3\text{–}4\text{ hours}$== vs. ==LH plasma $t_{1/2} \approx 20\text{–}30\text{ minutes}$==.
+     - **Biochemical Reason (Viva Gold!):** **FSH** carries a substantially **higher terminal sialic acid content** on its oligosaccharide chains than LH, which masks galactose residues from hepatic asialoglycoprotein receptors and markedly slows metabolic clearance!
+- **Mechanism of Action:** Both bind gonadal cell-surface ==$\text{G}_s$-coupled GPCRs → ↑ adenylyl cyclase → ↑ cAMP → PKA== → phosphorylate StAR, steroidogenic enzymes, and transcription factors (CREB).
 
 | Hormone | Target & Actions in MALES | Target & Actions in FEMALES |
 | :--- | :--- | :--- |
@@ -136,15 +144,37 @@ All hormones that **oppose insulin** and **elevate blood glucose** are termed **
 
 ## 4. Androgens & Testosterone
 
-### A. Synthesis in Males & Females
-- **Males (~95% Testicular):** Synthesized in ==Leydig cells== from **cholesterol** via StAR & CYP11A1 → pregnenolone → predominantly the **$\Delta^5$ pathway** (pregnenolone → 17-OH-pregnenolone → DHEA → $\Delta^5$-androstenediol → **testosterone**) or $\Delta^4$ pathway (via progesterone → 17-OH-progesterone → androstenedione → **testosterone** via **17$\beta$-hydroxysteroid dehydrogenase**). Only ~5% derives from adrenal cortex.
+### A. Chemical Structure ($C_{19}$ Androstane Nucleus) & Synthesis
+- **Chemical Structure:** All human androgens are ==$C_{19}$ steroids== built on the **androstane** cyclopentanoperhydrophenanthrene nucleus bearing angular methyl groups at **C10 and C13**. Active **testosterone** possesses a **3-keto group (=O at C3)**, a **$\Delta^4$ double bond (C4=C5)**, and a **$17\beta$-hydroxyl group (–OH at C17)**.
+
+| $C_{19}$ Androgen | Key Structural Features | Primary Source & Potency |
+| :--- | :--- | :--- |
+| **DHEA (Dehydroepiandrosterone)** | $\Delta^5$ double bond, $3\beta$-OH, **17-keto** | Adrenal **zona reticularis** (circulates mostly as DHEA-S); weak androgen |
+| **Androstenedione** | $\Delta^4$ double bond, **3,17-diketo** | Testes, adrenal cortex, ovarian theca; **immediate precursor of testosterone** |
+| **==Testosterone==** | $\Delta^4$ double bond, **3-keto**, **$17\beta$-OH** | Testicular **Leydig cells** (~95% in males); principal circulating male androgen |
+| **==$5\alpha$-Dihydrotestosterone (DHT)==** | **Saturated C4–C5 single bond** (reduced by $5\alpha$-reductase), 3-keto, $17\beta$-OH | Peripheral target tissues (prostate, skin, external genitalia); **3–5× more potent than T**; *cannot be aromatized to estrogen!* |
+
+- **Males (~95% Testicular):** Synthesized in ==Leydig cells== from **cholesterol** via StAR & CYP11A1 (rate-limiting step in mitochondria) → pregnenolone → translocated to smooth ER via the **$\Delta^5$ pathway** (pregnenolone → 17-OH-pregnenolone → DHEA → $\Delta^5$-androstenediol → **testosterone**) or **$\Delta^4$ pathway** (via progesterone → 17-OH-progesterone → androstenedione → **testosterone** via **17$\beta$-hydroxysteroid dehydrogenase**). Only ~5% derives from adrenal cortex.
 - **Females (Viva Favorite ★):** Normal women synthesize low levels of androgens from **three sources**:
   1. **~50% Peripheral conversion** (skin, liver, adipose converting androstenedione/DHEA → testosterone).
   2. **~25% Ovarian ==theca interna cells==** (androstenedione & testosterone — most is aromatized to estradiol by granulosa cells).
   3. **~25% Adrenal ==zona reticularis==** (DHEA, DHEA-S, androstenedione — responsible for female pubic/axillary hair!).
-- **Plasma Transport:** ~60% bound to ==SHBG (Sex Hormone-Binding Globulin)==, ~38% to albumin, ~2% free (active).
+- **Plasma Transport:** ~60% bound to ==SHBG (Sex Hormone-Binding Globulin)== *(higher affinity for T/DHT than for estradiol!)*, ~38% to albumin, ~2% free (biologically active).
 
-### B. Direct vs. Indirect Actions of Testosterone (5-$\alpha$-Reductase & Aromatase ★)
+### B. Nuclear Androgen Receptor (AR) Genomic Mechanism & Hepatic Catabolism
+- **Step-by-Step Intracellular Mechanism of Action (GU-I Core LO ★):**
+  1. **Passive Diffusion:** Free lipophilic **testosterone** dissociates from SHBG/albumin and diffuses across the target cell plasma membrane.
+  2. **Target Activation (where applicable):** In DHT-dependent tissues (prostate, external genitalia, hair follicles), cytosolic/ER **$5\alpha$-reductase** (NADPH-dependent) converts testosterone → **DHT** (which binds AR with higher affinity and slower dissociation).
+  3. **Cytoplasmic Receptor Binding & HSP Release:** Testosterone or DHT binds the ligand-binding domain of the **cytoplasmic Androgen Receptor (AR)** → triggers a conformational change that **releases inhibitory heat-shock protein chaperones (HSP90/HSP70)**.
+  4. **Dimerization & Nuclear Translocation:** Activated hormone–AR complexes **homodimerize** and **translocate into the nucleus** through nuclear pores.
+  5. **DNA Binding & Gene Transcription:** The AR homodimer binds specific palindromic **==Androgen Response Elements (AREs)==** in DNA promoter/enhancer regions and recruits transcriptional coactivators (e.g., SRC-1, histone acetyltransferases) → activates **RNA polymerase II** → **mRNA transcription**.
+  6. **Anabolic Protein Synthesis:** Exported mRNAs are translated on ribosomes into **structural muscle proteins, accessory sex gland enzymes** (e.g., seminal vesicle aldose reductase for fructose synthesis), and **erythropoietic/growth factors**, producing **positive nitrogen balance** (↓ hepatic urea cycle / arginine synthetase activity & ↑ muscle creatine retention).
+- **Hepatic Catabolism & Urinary Excretion as ==17-Ketosteroids== (*Chatterjea p. 618*):**
+  - Circulating androgens are inactivated in the **liver** by reduction of ring A and oxidation of the **$17\beta$-OH group → 17-keto (=O)** group, forming **==androsterone==** and **==etiocholanolone==** (plus adrenal DHEA derivatives).
+  - These metabolites are conjugated with **glucuronic acid or sulfate** (water-soluble) and excreted in urine as **==neutral 17-ketosteroids (17-oxosteroids)==**.
+  - **Normal 24-h Urinary 17-Ketosteroids:** **Males = 9–24 mg/day** *(~1/3 testicular, ~2/3 adrenal)*; **Females = 5–17 mg/day** *(almost entirely adrenal cortex — rises sharply in congenital adrenal hyperplasia & virilizing adrenal tumors!)*.
+
+### C. Direct vs. Indirect Actions of Testosterone (5-$\alpha$-Reductase & Aromatase ★)
 Testosterone acts as both a **direct hormone** (via intracellular androgen receptor, AR) and a **prohormone** converted in target tissues by two pivotal enzymes:
 
 ```mermaid
@@ -181,8 +211,12 @@ flowchart LR
 ![[Biochem - Estrogen Biosynthesis Pathway.webp|460]]
 *Steroidogenic conversion of cholesterol via DHEA, androstenedione, and testosterone through aromatase to estrone (E1), 17β-estradiol (E2), and 16α-hydroxylated estriol (E3) (Chatterjea Medical Biochemistry, Fig. 33.13, p. 620).*
 
-### C. Mechanism of Action & Functions of Estrogen
+### C. Plasma Transport, Mechanism of Action & Functions of Estrogen
+- **Plasma Transport (Compare Estrogen vs. Progesterone ★):**
+  - **Estrogen ($E_2$):** Circulates **~60% bound to ==SHBG==** *(binds SHBG ~5× less avidly than testosterone/DHT)*, **~38% loosely bound to albumin**, and **~2% free** (biologically active).
+  - **Progesterone:** Circulates **~80% bound to ==albumin==**, **~18–20% bound to ==CBG (corticosteroid-binding globulin / transcortin)==** *(negligible affinity for SHBG!)*, and **~2% free** (biologically active).
 - **Mechanism:** Diffuses into target cell nucleus → binds **Estrogen Receptors (ER$\alpha$ / ER$\beta$)** → dissociates HSP → **homodimerizes** → binds ==Estrogen Response Element (ERE)== on DNA → recruits coactivators (SRC-1/CBP) → alters gene transcription.
+- **Hepatic Catabolism & Excretion of Estrogens:** Oxidized in the liver to **catechol estrogens** (2-OH / 4-OH estrogens methylated by COMT) and **$16\alpha$-hydroxylated** from estrone → **estriol ($E_3$)** → conjugated as **glucuronides and sulfates** for renal (urine) and biliary excretion (undergoing enterohepatic circulation).
 - **Physiological & Biochemical Functions:**
   1. **Reproductive Tract:** Drives **proliferative phase** of endometrium (mitosis of glands/stroma), increases thin watery spinnbarkeit cervical mucus (sperm-friendly), thickens vaginal epithelium (glycogen deposition → acidic pH), promotes **uterine myometrial growth & oxytocin receptor expression**, and stimulates **mammary ductal system** proliferation.
   2. **Secondary Sexual Characteristics:** Female body contour (pelvic/hip fat deposition), breast development, smooth skin.
@@ -191,13 +225,18 @@ flowchart LR
   5. **Hepatic Protein Synthesis:** Induces liver synthesis of binding globulins (**↑ TBG, ↑ CBG, ↑ SHBG**), **angiotensinogen**, and **clotting factors** (II, VII, IX, X, fibrinogen → explains hypercoagulability/DVT risk of combined OCPs & pregnancy!).
   6. **Feedback on HPG Axis:** Low/moderate $E_2$ causes **negative feedback** on LH/FSH; **sustained high $E_2$ (>200 pg/mL for ~48 h)** switches to ==positive feedback== → triggers the mid-cycle **LH surge** (ovulation).
 
-### D. Companion Summary: Progesterone ($C_{21}$ Steroid)
-- **Source:** ==Corpus luteum== (luteal phase & first ~8–10 weeks of pregnancy, maintained by hCG) and ==placenta== (after ~10 weeks until term). Acts via intracellular **PR** (requires prior estrogen priming to induce PR expression!).
-- **Key Functions:**
-  - Converts estrogen-primed endometrium into the **secretory phase** (coiled glycogen-rich glands, spiral arteries) for **implantation**.
-  - **Maintains pregnancy** by **decreasing myometrial contractility** (quiescence) and thickening cervical mucus into a protective plug.
-  - Promotes **mammary alveolar/lobular** differentiation (while blocking prolactin-driven milk secretion until delivery).
-  - **Thermogenic effect:** Raises basal body temperature by **~0.3–0.5°C** after ovulation (acts on hypothalamic thermoregulatory center).
+### D. Progesterone ($C_{21}$ Pregnane Steroid): Biosynthesis, Catabolism & Metabolic Roles
+- **Chemistry & Source:** Chemically **4-pregnene-3,20-dione** (==$C_{21}$ pregnane steroid== with angular methyls at C10/C13 and keto groups at C3 & C20). Secreted by the ==corpus luteum== (luteal phase & first ~8–10 weeks of pregnancy, rescued by hCG) and ==placenta== (after ~10 weeks until term — produces 30–40× more progesterone using maternal LDL cholesterol).
+- **Biosynthesis Pathway (2 Enzymatic Steps from Cholesterol):**
+  $$\text{Cholesterol} \xrightarrow[\text{mitochondria (rate-limiting)}]{\text{StAR + CYP11A1 (Desmolase)}} \text{Pregnenolone} \xrightarrow[\text{smooth ER}]{\text{3}\beta\text{-HSD + }\Delta^{5,4}\text{-isomerase}} \text{Progesterone}$$
+- **Mechanism of Action:** Free hormone diffuses into target cells → binds intracellular **Progesterone Receptors (PR-A / PR-B)** *(estrogen priming is required first to induce PR expression!)* → HSP release → dimerization → binds **PRE** on DNA → regulates transcription.
+- **Hepatic Catabolism & Excretion:** Rapidly inactivated in the liver by ring-A and C20 reduction to **pregnanediol**, conjugated with glucuronic acid, and excreted in urine as ==urinary pregnanediol glucuronide== *(classic biochemical index of luteal phase ovulation and placental function!)*.
+- **Reproductive & Metabolic Roles (GU-I Core LO ★):**
+  - **Endometrium & Pregnancy Maintenance:** Converts estrogen-primed endometrium into the **secretory phase** (coiled glycogen-rich glands, spiral arteries) for **implantation**; **decreases myometrial contractility** (uterine quiescence) and thickens cervical mucus into a protective plug.
+  - **Mammary Glands:** Promotes **alveolar/lobular** differentiation (while inhibiting prolactin-driven milk secretion until postpartum progesterone withdrawal).
+  - **Carbohydrate Metabolism (Mildly Diabetogenic):** Exerts a **mildly anti-insulin / diabetogenic effect** in pregnancy (reduces peripheral insulin sensitivity alongside hPL & cortisol, preserving maternal glucose for fetal transfer) and promotes **endometrial epithelial glycogen & lipid deposition**.
+  - **Thermogenic Effect:** Stimulates the hypothalamic thermoregulatory center and slightly increases BMR, raising basal body temperature by **~0.3–0.5°C** after ovulation.
+  - **Electrolyte Metabolism (==Aldosterone Antagonism → Natriuresis==):** In humans, progesterone **competitively antagonizes aldosterone at renal distal tubular mineralocorticoid receptors**, promoting **$\text{Na}^+$ and water excretion (natriuresis)** *(which triggers a compensatory physiological rise in plasma aldosterone during the luteal phase and pregnancy!)*.
 
 ---
 
@@ -220,3 +259,7 @@ flowchart LR
 >    - **A:** **Testosterone directly** drives internal Wolffian duct differentiation, spermatogenesis, muscle/bone anabolism, and voice deepening. **DHT** (via **5-$\alpha$-reductase**, 3–5× more potent) drives external male genitalia differentiation, **prostate growth (BPH)**, facial/body hair, and male-pattern baldness. **Estradiol** (via **aromatase**) causes **epiphyseal plate closure** and preserves bone density.
 > 8. **Q: Why does menopause predispose women to both osteoporosis and increased cardiovascular risk?**
 >    - **A:** **Estrogen ($E_2$)** inhibits osteoclast-mediated bone resorption and maintains a favorable lipid profile (**↑ HDL, ↓ LDL**). Loss of ovarian $E_2$ at menopause removes osteoclast inhibition (accelerating bone loss → **osteoporosis**) and removes the cardioprotective HDL/LDL benefit.
+> 9. **Q: Why does FSH have a much longer plasma half-life than LH despite both circulating unbound?**
+>    - **A:** Both FSH and LH are water-soluble glycoproteins that circulate **unbound** in plasma, but **FSH ($t_{1/2} \approx 3\text{–}4\text{ h}$)** has a significantly **higher terminal sialic acid content** than **LH ($t_{1/2} \approx 20\text{–}30\text{ min}$)**, protecting it from rapid hepatic clearance.
+> 10. **Q: Name the major urinary excretion metabolites of androgens and progesterone, and state progesterone's unique renal electrolyte effect.**
+>    - **A:** **Androgens** are catabolized in the liver and excreted as conjugated **17-ketosteroids** (**androsterone** and **etiocholanolone**); **progesterone** is excreted as **urinary pregnanediol glucuronide**. In the kidney, progesterone **antagonizes aldosterone receptors**, causing **natriuresis** (with compensatory ↑ aldosterone).
