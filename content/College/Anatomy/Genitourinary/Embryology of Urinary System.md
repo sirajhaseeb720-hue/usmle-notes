@@ -39,6 +39,10 @@ publish: true
 - Both the **urinary** and **genital** systems develop intimately together from a common longitudinal ridge of ==**intermediate mesoderm**== along the posterior abdominal wall — the **urogenital ridge**, which subdivides into:
   1. **Nephrogenic cord** (lateral) → gives rise to the **urinary system** (pronephros, mesonephros, metanephros, mesonephric ducts).
   2. **Gonadal (genital) ridge** (medial) → gives rise to the **gonads** (testis or ovary).
+
+![[GU Embryo - Urogenital Ridge.webp|440]]
+*Transverse section (A) and ventral 3D view (B) of the urogenital ridge in a 5-week embryo showing the lateral mesonephros (with glomerulus, Bowman's capsule, and mesonephric/paramesonephric ducts) and the medial developing gonad (Langman Fig. 16.3).*
+
 - **Complete Germ-Layer Summary of the GU System (Viva Table!):**
 
 | Germ Layer | Embryonic Structure | Adult GU Derivatives |
@@ -53,6 +57,9 @@ publish: true
 ## 2. Three Overlapping Kidney Systems — Pronephros, Mesonephros & Metanephros
 
 Formed in a **cranial-to-caudal** temporal sequence from intermediate mesoderm:
+
+![[GU Embryo - Pronephros Mesonephros Metanephros.webp|440]]
+*Cranial-to-caudal development and regression of the three overlapping kidney systems: (A) segmented cervical pronephros, unsegmented thoracolumbar mesonephros with mesonephric duct, and sacral metanephros; (B) 5-week embryo showing the degenerating vestigial pronephros, active mesonephric excretory units, and the ureteric bud sprouting into the metanephros (Langman Fig. 16.2).*
 
 | Kidney System | Onset & Location | Functional Status | Exact Adult Derivatives (Memorize Cold!) |
 | :--- | :--- | :--- | :--- |
