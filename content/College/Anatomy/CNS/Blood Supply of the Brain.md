@@ -75,6 +75,9 @@ flowchart TD
 | ![[CNS - Circle of Willis and Inferior Brain.webp\|340]] | ![[CNS - Cerebral Artery Territories.webp\|340]] |
 | *Inferior brain surface showing vertebral, basilar, PICA/AICA/SCA, Circle of Willis, and ICA branches (Snell Fig. 12.33).* | *Cortical territories of ACA (blue), MCA (red), and PCA (green) on lateral (B) and **medial (C)** surfaces (Snell Fig. 12.32).* |
 
+![[CNS - Circle of Willis Schematic Diagram.webp|450]]
+*Labeled schematic of the Circle of Willis and vertebrobasilar system (ACA, ACom, MCA, ICA, ophthalmic & anterior choroidal arteries, PCom, PCA, SCA, pontine branches, basilar, AICA, vertebral, PICA, and anterior spinal artery).*
+
 ---
 
 ## 2. Blood Supply of the Cerebral Cortex (Including Medial Surface!)
