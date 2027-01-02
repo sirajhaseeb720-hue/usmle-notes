@@ -61,6 +61,9 @@ Located in the loose connective tissue at the corners of classic lobules:
 
 ## 2. Hepatic Sinusoids, Space of Disse & Chronic Liver Disease Cells (Core Viva!)
 
+![[Histology Hepatobiliary - Liver Sinusoid and Space of Disse.webp|580]]
+*Liver acinus & sinusoidal microarchitecture showing the portal triad (hepatic artery branch, portal vein branch, bile duct), radiating hepatocyte plates, bile canaliculi, central vein, and an enlarged view of the **fenestrated sinusoidal endothelium**, **Kupffer cell**, **Space of Disse**, and **hepatic stellate (Ito) cell**.*
+
 - **Hepatic Sinusoids:** Wide, irregular vascular channels running between radiating hepatocyte plates; lined by **discontinuous, fenestrated endothelial cells** with **NO continuous basal lamina** (allows free plasma exchange with hepatocytes).
 - **Kupffer Cells (Stellate Macrophages):** Resident macrophages sitting **inside the sinusoidal lumen** (attached to endothelium); phagocytose aged RBCs (recycling heme/iron), gut-derived bacteria, and debris.
 - **Perisinusoidal Space of Disse (Contents — GIT-I Module LO!):** Narrow microscopic gap lying **between the fenestrated sinusoidal endothelium and the hepatocyte microvilli**. Contains:
